@@ -7,6 +7,8 @@ Nur Python-Standardbibliothek, nichts muss installiert werden.
 import html
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -34,7 +36,12 @@ KATEGORIEN = [
 ]
 
 MAX_ALTER_TAGE = 21
-MAX_MELDUNGEN = 90
+MAX_MELDUNGEN = 150
+MAX_JE_QUELLE = 20  # pro Abruf höchstens so viele neue Meldungen je Quelle
+FACHPORTALE = {"kfz-betrieb", "electrive"}  # deren Meldungen bleiben auch ohne passendes Thema
+
+# Meldungen mit diesen Wörtern im Titel passen nicht zur Seite (Polizeiberichte, Unfälle usw.)
+STOERWOERTER = r"polizei|einbruch|eingebrochen|dieb|diebstahl|gestohlen|festnahme|festgenommen|\bbrand\b|brandstift|großbrand|feuer|\bunfall\b|verkehrsunfall|verletzt|\btote?\b|blitzer|raser|betrunken|alkohol am steuer|horoskop|gewinnspiel"
 ZIEL = Path(__file__).resolve().parent.parent / "news.json"
 
 
@@ -117,8 +124,14 @@ def feed_lesen(xml_bytes, quellname):
 
 def abrufen(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Kfz-News-Seite; GitHub Actions)"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    for versuch in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as fehler:
+            if fehler.code != 429 or versuch == 2:
+                raise
+            time.sleep(20 * (versuch + 1))  # Google bremst bei vielen Abrufen kurz hintereinander
 
 
 def schluessel(titel):
@@ -137,9 +150,15 @@ def main():
             alt = {}
 
     roh, status = [], []
-    for name, url in QUELLEN:
+    for nr, (name, url) in enumerate(QUELLEN):
+        if nr:
+            time.sleep(4)
         try:
             liste = feed_lesen(abrufen(url), name)
+            liste.sort(key=lambda m: m["datum"] or grenze, reverse=True)
+            liste = liste[:MAX_JE_QUELLE]
+            for m in liste:
+                m["fach"] = name in FACHPORTALE
             roh.extend(liste)
             status.append({"name": name, "ok": True, "anzahl": len(liste)})
         except Exception as fehler:  # eine kaputte Quelle soll die anderen nicht stoppen
@@ -160,7 +179,10 @@ def main():
         if m["datum"] and m["datum"] < grenze:
             continue
         k = schluessel(m["titel"])
-        if k in gesehen:
+        if k in gesehen or re.search(STOERWOERTER, m["titel"].lower()):
+            continue
+        kat = m.get("kat") or kategorie(m["titel"] + " " + m.get("text", ""))
+        if kat == "sonst" and not (m.get("fach") or m.get("quelle") in FACHPORTALE):
             continue
         gesehen.add(k)
         eintrag = {
@@ -169,14 +191,18 @@ def main():
             "url": m["url"],
             "quelle": m.get("quelle", ""),
             "datum": (m["datum"] or jetzt).isoformat(timespec="minutes"),
-            "kat": m.get("kat") or kategorie(m["titel"] + " " + m.get("text", "")),
+            "kat": kat,
         }
         if m.get("unterricht"):
             eintrag["unterricht"] = m["unterricht"]
         meldungen.append(eintrag)
 
-    meldungen = meldungen[:MAX_MELDUNGEN]
-    if not any(s["ok"] for s in status) and alt.get("meldungen"):
+    # Meldungen mit Unterrichtshinweis haben Vorrang, der Rest nach Datum
+    if len(meldungen) > MAX_MELDUNGEN:
+        wichtig = [m for m in meldungen if m.get("unterricht")]
+        rest = [m for m in meldungen if not m.get("unterricht")][: MAX_MELDUNGEN - len(wichtig)]
+        meldungen = sorted(wichtig + rest, key=lambda m: m["datum"], reverse=True)
+    if status and not any(s["ok"] for s in status) and alt.get("meldungen"):
         print("Keine Quelle erreichbar – bisheriger Stand bleibt erhalten.")
         alt["quellen"] = status
         meldungen = alt["meldungen"]
