@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-09T11:01+00:00",
+ "stand": "2026-12-09T11:02+00:00",
  "quellen": [
   {
    "name": "kfz-betrieb",
    "ok": true,
-   "anzahl": 40
+   "anzahl": 20
   },
   {
    "name": "electrive",
    "ok": true,
-   "anzahl": 30
+   "anzahl": 20
   },
   {
    "name": "Google News: Kfz-Werkstatt",
    "ok": true,
-   "anzahl": 28
+   "anzahl": 20
   },
   {
    "name": "Google News: Kfz-Gewerbe",
@@ -24,12 +24,12 @@
   {
    "name": "Google News: Autoindustrie",
    "ok": true,
-   "anzahl": 100
+   "anzahl": 20
   },
   {
    "name": "Google News: Elektromobilität",
    "ok": true,
-   "anzahl": 50
+   "anzahl": 20
   },
   {
    "name": "Google News: Hochvolt & Diagnose",
@@ -38,12 +38,19 @@
   },
   {
    "name": "Google News: Kfz-Ausbildung",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "HTTPError"
+   "ok": true,
+   "anzahl": 13
   }
  ],
  "meldungen": [
+  {
+   "titel": "CVC-Bezieher in Luxemburg erhalten 300 Euro Leasingzuschuss auf E-Autos",
+   "text": "Ab dem 1. Januar 2027 startet in Luxemburg ein neues soziales Leasing für Elektroautos mit Zuschüssen von 300 Euro pro Monat. Umweltminister Serge Wilmes möchte damit einkommensschwachen Haushalten den Zugang zu emissionsfreier Mobilität erleichtern.",
+   "url": "https://www.electrive.net/2026/12/09/cvc-bezieher-in-luxemburg-erhalten-300-euro-leasingzuschuss-auf-e-autos/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T11:00+00:00",
+   "kat": "markt"
+  },
   {
    "titel": "Strukturwandel Autoindustrie: Welche Regionen Jobs verlieren – und warum",
    "text": "",
@@ -131,6 +138,14 @@
    "quelle": "WDR",
    "datum": "2026-12-09T07:05+00:00",
    "kat": "werkstatt"
+  },
+  {
+   "titel": "Landkreis Nienburg: Diese Ausbildungsberufe sind am beliebtesten – Top 10",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGt5OV9QRVUtSW9EbzFqbE5QMUhzTEkxMW1EMUVVNF9lbXZSNVh6ZjEzNzZJNGI1aGlfakdEREkyb0N6YnprNWlCR0FBVFVBS3JPbEFwLTZhZ2pZbG5aUmthcHFaTkxsQUZSSnlTa2pDRElMeVRnN1JpRkdqUFhtZFFGWi10ZWxEV1MyVC03dTM2aUtuOWpZcExRQVFSTHhLVVl5bE5qU1dZVERGaTRyRFNNY3o5bkJoYWU4d1J6aEpyZ1M2dHJVMGNNWEMyNEFqRjhkSWZ1Z3h0VDExYXFJ0gH7AUFVX3lxTE9kdmRpY0xFcVRYcHk2dTJ4NTk1WXo4d3ZZSWRmMTlVTlVneDVZOXg0d01hT29wSEV6OUlETUNfYWtiWXppLUFJYXFhSWZmQWZCZl9vUDliSUwtTWU0NlM4R1B3QlhJdzhFQmVKSlFtYjU0MkRSa2R4VFF4dkVINFVRRXZHZDdPR3ZxNVBlRFBtc2VMa0g3dm1QUXkwZ3lWM0NDNGZTR3gxT3FnQ2Q2WG5GQ0VDamtRWFJvWVRvOXEtU0pKaWpiNDRFUzJ4Q3dYVjVqeWhsM1hEU1FydFBySmhHdlljNDZrMTd2ekZTaGJnSEIxd3FYak5NZjZ3?oc=5",
+   "quelle": "DIE HARKE",
+   "datum": "2026-12-09T07:00+00:00",
+   "kat": "ausbildung"
   },
   {
    "titel": "„Auktionen sind strategische Werkzeuge“",
@@ -365,6 +380,14 @@
    "kat": "markt"
   },
   {
+   "titel": "Wie die VW-Manufaktur in Dresden Sachsens besten Jungfacharbeiter einsetzt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX1JZVEN5RFNpWG5oNm1pV3JOY0UxSjNkdVpZLW9sci1oRURfMWk2NUFXb0ExVm5naFVRYWh3eG9kd2NXSTNLSEI1QWJvWlctbHBreEphUFFOR3loWTVWcW1YNGNiaEd2ZWgxLTM3YTk1Q1ZRcXY0QURUQ2o5Q2Q5OUhrXzJBRFhielFkcTUwZ0FjVTBuTmJGRFFNb0kybEVUSjBoMVMwWWZ2ZXFUcV81d0o2WWRiNnZvT09UUk50TXpTbVZ2X19iYndBVS1pMHlDQU10cUI4aFpITTBTUEMtZlo1SdIB_wFBVV95cUxOWHFDNXdpME1PSTFweU5RNlhHSzZnNGhCMVNfVnJNc1BON2NJNmtPX25sTHRVTkVYbXh2MUl0YTlQeWZ3NVZweXNoX1dyNEhMYTlQXzFJVk9rYjR4bks1ejVzbnFnSG1vX3pPbkI1UVJ6Q1JFdDFSX3duTTU3QmVOamhTR3FOdDRFLWRDS3BBczV6UHhEY2xwLS1TZFdrYUg0cVp2YVh3aHFVVnNjY1Vrb1k0ZVdfVGpxU1hESW5MY2hRS2VmRlBsNTZVR25UQXh1V3EtR3FRUnRNekxRWGJpZ1ZiaGNjZ3ZCUWs3eHdHR1lYamNURTM1VHZidzZlams?oc=5",
+   "quelle": "Sächsische Zeitung",
+   "datum": "2026-12-08T12:48+00:00",
+   "kat": "hersteller"
+  },
+  {
    "titel": "Audi-Chef Gernot Döllner: Milliardeninvestition in Georgia – und 12 500 Jobs weg - Wirtschaft - SZ.de",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0RTNEFPVWlRM1AxLXBUdm9NalYzdGUxX1FnblpVNmNlcjhtUzJlMVgyODl4aHViQlpSN19zOWNXLVhqUElyQ20zcnh4cWZEN1VzSjAxUllBOWE3QktQVHk3TjcxN1czUjRaT0tSNWdiamY2cy0xbnpJMUFCLUpTeFpSa1d6NXh2TEZncmZWN2RDUG9WQVBJNUNfcw?oc=5",
@@ -549,6 +572,142 @@
    "kat": "politik"
   },
   {
+   "titel": "Türchen 7 – ETH Werkstatt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjYUxneWQtdzJVQXRBdHloNVp6bzAteEJRWk1pb0ZUYlphUHYtMk92X0hwQkd0ekVsQ05hS3hBb053OWVvQlVMdTYtbEFwOHVxV24wWktsRko0ZEpzSXc?oc=5",
+   "quelle": "münchen.tv",
+   "datum": "2026-12-07T19:04+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Solutions30 SE meldet neue Aufträge für den Ausbau der Ladeinfrastruktur für Elektrofahrzeuge in Spanien und Polen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcUZ5WEw3aGl0LTNjaVhyOHAxM1hhNW41THlkenI0dUNJTlZVa3BOMUVMSTlGQ0lfTFdrSGNodEdqRnJOaW82Xzg1eWQ3YUdaaklySExlWE1XNk5Pc3c0OTNLS0ZZQnF2aHZDZ3p3MVF3Z28zT0FxdFRpSmVncmJIYzlwb21CMEtXTEo3TWdJZjRtd2Z3MEtfcmtnWmNnQ091ZzhNRllxRVFlVU9YSVBEdVhYOXF3VS1aMGRxaXRTenRaYURoRTdaX0JGY2ZJbTVRa1F0aVhQTldXSTA3ZEppb1RXc0tSbml6U3NZc3ZkdnBNT015NzdSVElLLTRjUQ?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "datum": "2026-12-07T18:05+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Der Fiat 500 schießt nach vorn",
+   "text": "Die Gruppe der meistverkauften Modelle in den Segmenten ist im November fast unverändert geblieben. An den Segmentspitzen weist das KBA nur einen Führungswechsel aus. Dahinter ist der Markt allerdings in Bewegung.",
+   "url": "https://www.kfz-betrieb.vogel.de/der-fiat-500-schiesst-nach-vorn-a-cb805e1bf2f91a9ec9b61f6b5385bd95/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T16:35+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Bis zu 12.500 Stellen bei Audi bedroht",
+   "text": "Gerade gab es noch gute Nachrichten: Der Aufsichtsrat stimmte dem Bau des US-Werks zu und versprach gleichzeitig eine Zukunft für das angeschlagene Werk Neckarsulm. Doch jetzt machen Job-Abbau-Pläne die Runde. Gewerkschaft und Betriebsrat sprechen von einer …",
+   "url": "https://www.kfz-betrieb.vogel.de/audis-us-werk-soll-kommen-und-neckarsulm-eine-zukunft-haben-a-6e390f9d1b58434babbe454994785121/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T16:31+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Mercedes Elektroauto Neuzulassungen: im November fast gleichauf mit VW",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVg0WGZEWUhSeHVZN0lFZmo1WDRSa1dHNEgtSnFQNEhBZGVMYnJOOFR3aUQzYmFiWFh4VWktU19mWlViVWFBblVxRW41UHhqNmdPQVRMVTFtT21nUlVmRWZlTXNKVFJ1OFFOZDBicFJNOVFRVmxpbko2cEZpVFYtTVh5aGFYWXdxZGN3RmhEcFllcWt1ZTNuMGxzVm9oSEtfb0Y5TkNIdnRrUnBMZHFXWDZwQlg0cEtfTTl3VUY3ZlVBc2l6X2FN?oc=5",
+   "quelle": "MBpassion",
+   "datum": "2026-12-07T16:26+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Mercedes-Benz will Werke erhalten",
+   "text": "Monatelang schwelte bei Mercedes ein Konflikt um Arbeitskosten. Zuletzt standen gar Werksschließungen in Deutschland im Raum. Nun haben der Konzern und die Arbeitnehmerseite einen Kompromiss gefunden.",
+   "url": "https://www.kfz-betrieb.vogel.de/mercedes-benz-will-werke-erhalten-a-6f8c101c836e5481baec1a7edcf631fd/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T16:05+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Electra Voice: Neuer Sprachassistent für die Ladeplanung",
+   "text": "Der Ladeanbieter Electra führt eine neue Funktion ein, die Elektroautofahrern die Routen- und Ladeplanung erleichtern soll. Der Service nennt sich \"Electra Voice\" und besteht aus einem Sprachassistenten, der die haptische Bedienung von Fahrzeug-Display und …",
+   "url": "https://www.electrive.net/2026/12/07/electra-bringt-sprachassistenten-fuer-die-ladeplanung/",
+   "quelle": "electrive",
+   "datum": "2026-12-07T16:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Thomas Bogula schließt seine Werkstatt in Golßen: Aus diesem Grund",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmhMQ05fR2xqcWV0Nk52NVl4VUVjMFJZV2o2cG01YjNydGV6Q2cwTUR1MjVmNmVDVXdFUVJkVEM1dW41Mjg2NkpTZFVXa0xQZi1CSDEyNXQwVkVUWk1BNlFwTTJkZ1RFaG1wdEhLekJqTXBUNFpydnRwZUc2REtsbEF0bEVWWmtRUGN2OWJZS0wzOGktb3J0TkhBd1RRNG1qc2ZsOU1PN3RuaG9QaHZDeXlTTDJfREt5Nk1MYnN5UzNQWHJXMVk0QTQ1OU0wZkVma0FrTnNUb2MzNzhYTVdTSGdR?oc=5",
+   "quelle": "Lausitzer Rundschau",
+   "datum": "2026-12-07T16:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Gerd Bartels übernimmt Geschäftsführung",
+   "text": "Ab dem 1. Januar 2027 steuert Gerd Bartels die Reifenhandelskette von Continental. Vorgängerin Frauke Wieckberg wechselt konzernintern als Global Head of Marketing &amp; Sales in den Spezialreifenbereich.",
+   "url": "https://www.kfz-betrieb.vogel.de/gerd-bartels-uebernimmt-geschaeftsfuehrung-a-bc2a776ea6771688710311563bf17eda/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T15:36+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Chinas Autohändler geben reihenweise auf",
+   "text": "Im chinesischen Autohandel tobt ein Überlebenskampf. Selbst die sonst verkaufsstarke Herbstsaison hat kaum eine Atempause gebracht. Das bisherige Geschäftsmodell, das stark von Neuwagenverkäufen abhängig war, trägt nicht mehr.",
+   "url": "https://www.kfz-betrieb.vogel.de/chinas-autohaendler-geben-reihenweise-auf-a-e7e25a5513e2b74be618c53b95738960/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T15:32+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Batteriehalterungstausch bei verschiedenen BEVs",
+   "text": "Nach Frontalcrashs kann die Stromversorgung ausfallen und die Rettung von Insassen erschweren. Gut 7.000 Fahrzeuge dreier Konzernmarken müssen in Deutschland zur Reparatur.",
+   "url": "https://www.kfz-betrieb.vogel.de/batteriehalterungstausch-bei-verschiedenen-bevs-a-3bdbb805783db9a276ed18647e2204ae/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T15:30+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Dacia Striker: Kampfansage im Kombi-Segment",
+   "text": "Dacia hat seine Modellpalette um einen Kombi erweitert. Mit Hybrid und Vollausstattung kostet der Striker immer noch weniger als ein Skoda Octavia Combi im Einstieg.",
+   "url": "https://www.kfz-betrieb.vogel.de/dacia-striker-kampfansage-im-kombi-segment-a-42a2612846454cd3476dc543b422b450/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-07T15:09+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "November: Fast 100.000 neue Elektroautos in Deutschland",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUgwVGFkZTh5bTZEVHphdVlDeG5wSVpreGZ1VkF6TnhJWHpvNEoxR0UxUS12THU0OU03TXQ5R1kzcUJ6T3VYdlRYVjNkQXVzUm1jblA3eXFCRFV4bFdkQ2dOWE8tZEkxWWx5UG5xaXdJSWZtbW51YTg0TVVrejY2b0tVbThtaTF5NTFmQ3NCSGd6YVJwd2tacGNYaw?oc=5",
+   "quelle": "electrive.net",
+   "datum": "2026-12-07T14:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Die meistverkauften Elektroautos der Schweiz im November",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yR25nWlFGRHBPUmJoYk9IZlhOaFVjcm9qTm1yWUp3ZXhzeGlRNk1QVG9pTDQyMXF2aFdrdG15cFpBZWFkaGhTY1RYR0xaV0FaU2tDWGo1MFVoLWNGZG1IQWtLM2QzYnQ0dWplQTRVcGxzUnZFRjEyQjdQVQ?oc=5",
+   "quelle": "Renato Mitra",
+   "datum": "2026-12-07T13:58+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Vom Schrauber zum Systemtechniker: Wie sich die Kfz-Ausbildung verändert",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V2ckZ6VmNGUWlCc3RDdElZaE5JY2l1R1R1Z3p6NnE5cjZFMHBaNVZ5WVdvYTRkcFAydkdCVXJoSEk5S0dEN2twUnpjSXl4SHVtV1IxVXZzdjFsdUk1M3BwNVdwTG95VFdlOFlSaDNyT1pyaEF0QUFJQ2JhYnN1RzJyVV9ZX2VvS0kwbm0ycmtwVTM2eENMV180VlE?oc=5",
+   "quelle": "Walsroder Zeitung",
+   "datum": "2026-12-07T11:00+00:00",
+   "kat": "ausbildung"
+  },
+  {
+   "titel": "E-Auto-Neuzulassungen: Welche Hersteller vom Elektroauto-Boom profitieren",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkV4eHdRWmhobHdTV1BHdE0yR0c2VEhwNVBzeDdISUZ0aUw4akNtQUV4NkpwLXE3VkcxbUpoUEN3VTJmM3h5QU4walI5STk5RnUxcTI5dm92V2NpRDJBU3M4V0RwZ2tfRmM5bzRWQkJvV3ZNSUQ3SkVJdUVHcGVHVzBTdHJsSm5lU2UzM3FqVHlLNkNIWHc0eVNmZ2piSUhCNDVLa293Q3g2N0EzZ3NxOVB6OEIwWUtORkJHTlhZNHB5QQ?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-07T09:15+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Tesla Model Y erobert die Spitze zurück: Deutschlands Elektroauto-Boom",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjZpUkdiWDdNWFJ0SnhoSzdlcHhFTjF6OEhuN2ZkZzZ2MWc1aTFJMWlFNTlwQlpmZlZXQU9BNGwtLURDdzFZcTBtVm5FbzZUTFpEcGo1TVI5RXZhS1h1RHRmVkJET1hTal9rRXgwSUtRa3VDOGZ4dEJacklsMmZ0bzhGc1BhSDc4NFh2N05odUF5dmJFcWxFR0tSc9IBoAFBVV95cUxQYldaRndueFdGakFPRWFkUnRXaWhlakdoN0RQTW9udFk0RFZJOXNCTWw0Q1FzbTFFb0o4WDVrQ2pNWXlxdzRTZmF2NEtJUF8zUFZudDRNVnFZVlBhT2hob0JzczdGRTdfNGNRQm0xUDVfbV84UVp0SEpGanpsR3ZoT1dFNUtjLWlhYUlxMG9EdGJjZXRlRkJrQllucVFVVGhC?oc=5",
+   "quelle": "mobiFlip",
+   "datum": "2026-12-07T08:01+00:00",
+   "kat": "hersteller"
+  },
+  {
    "titel": "Audi: IG Metall sieht bis zu 12.500 weitere Stellen bedroht",
    "text": "Nach Angaben der Arbeitnehmerseite fordert Audi den Abbau von bis zu 12.500 weiteren Stellen in Deutschland sowie Einschnitte bei Entgelt, Zulagen und Ergebnisbeteiligung. Dazu gehört auch ein Einstellungs- und Übernahmestopp für Auszubildende bis 2031. Es handelt sich um Maximalforderungen; die Verhandlungen sollen in den kommenden Wochen beginnen. Bereits im Vorjahr hatte Audi bis zu 7.500 Stellen streichen wollen.",
    "url": "https://www.onvista.de/news/2026/12-07-laut-ig-metall-bis-zu-12-500-stellen-bei-vw-tochter-audi-bedroht-0-10-26588247",
@@ -558,12 +717,148 @@
    "unterricht": "Diskussionsfrage: Was würde ein Übernahmestopp für Azubis bei großen Herstellern für Kfz-Betriebe im Handwerk bedeuten – Chance oder Risiko?"
   },
   {
+   "titel": "Elektroautos holen zu Verbrennern deutlich auf",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWtSeEJhNkNCMVVNbXYxNzRzU2VUSS1jRnotcU5wZGNyc2pYTVhZRXpfcUllZHJFakx5RFlicXc1Q0F1XzNFaFMxWmR5blNuRHBPR3ZHdVBjUlNwRk5ENjRVc1JITDZGTV9jN3lBVUpZTlVJTk1Qb2wtWnpYU2s2YXZxNVV3ZGNpRE5lcE9iaXNvWlBLMlREZUlqNUF2QnRXS01Mc2R6RFRCSl9aQjl5Wm5iZzM5c3FCdjc4WHpjWFE1SEhXUS1iRnk1SG16cnJUZkd0SW9hb3k?oc=5",
+   "quelle": "muula.ch",
+   "datum": "2026-12-06T20:55+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Elektro-Ladeinfrastruktur: Lieber grundsätzlich und mit Plan oder Stück für Stück?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZlg5TG41NkNyRldUdUt1R2huLXptM2pTT2tBV0VKeVlVMGFESUxfSkxTS3g0QzNwZHVTZlUtN3FaN0tNMVc0QTJ6M1pxNGttLXJmM0QyaEdOOXQzTU5XLTUyaEZxUHFNLTZERlpiVFRMWlFHdHgxblVfMEd1RkdlWE5mcjBPSmVXSGZUU01xQ3V3NGREU1VMQk9Ybm9zdEVsNmZLR1pRRFdxVGxNa3o1d0JjbWxjaHo5elkzNTFnaDNFdE5Z0gGYA0FVX3lxTE1fX19jX1NGd05DdE9wTVh3TFhoN0cxR3dxMDN6cVUzTVpXV1kzb0pHRXMxV2Jhd3Jud3R3dGRqalNsendEalg1NTBNUlJIMFMxdHpUY25TMERBd0xVYWNwRXQtT0JVM3llVm1yR3FERWxuTTlqLXVrcGY3aXY3Vnh3ZTFfNm4zSUtQZUVramlhRV9EUi1UTHhwRVN5TUR2VjFHQjhIUHNrenpHUTVVZFRwUjNCckRpZEtOaE5ZX1J2RURjTjZuVUlYb1JyeXgxMjVxOFlNMkdGYWtrU3Y4MWxtTDh5UGVVZXMxT180MTgzUnRrRUlQdTJTcHNaMXY2SVZMT01DbW82NHF2Y2oxVzh4TklWZmNKcWs3Q2xZRDZRaWJDYm5yc09acW1WX1hLWHN1Z2J2NEdQcTBZcnN6LVZvOTBKOGRKQThZQjN1OWlFaFBqSmU2bHdOeVRlTnNJZWZNVXpzREI1WlR3akc1OTNwZ0F6Q3EzV1ozWElzcDBkZ2t6Z0ZNMHFzZU5DS0NiMVRkU0VZUnZfUQ?oc=5",
+   "quelle": "Einbecker Politik-Blog",
+   "datum": "2026-12-06T17:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Brände: 200 Quadratmeter große Autowerkstatt brennt vollständig aus",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbmJ6QzhMM2NKVHdQOVlIX2duM0Z6dkRYZkZhY091U1ZZV3dYQlhPUVZDX3lSVVcxalY0SGxyekpzbVcyUS1pQ1Zyc3ZkZV9MNUpTaVQ1NFY0bVhEcWt3NEkzSERXUjN6ZzhqRGFUeG9oYXFaVXdaQjJ4dFU4ei0xMFZPOU52Y1JCVEhMdVRSMWVoWTc1cFNXVlRELU9yQUozSktLenQzSWU3WW51X0JCdEhfNkJzNnRhX29XRVBRZ2M4ZzFpa0owaUtpbnpTMUx0OWtTZW9wcFpLV3hzcGJJ?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-06T10:08+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Meyle eröffnet freie E-Auto-Werkstatt in Hamburg",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVlQZDhUaE1BN1QwdHBmN3NwdkRLS3Z4QjF2Sno5cDU5N1ZobnlLTkJkd3VjZzBHMkxHeVM0cHQtS19FQmh4NV94c1ViYjlnMDF3dGRKbi1yaDJ6Rk1FTmV5WWhBTDVBMGhvWVZLRFF0TGp3QkQxdjlXOWx2OFF4eEVhUlM1a0tKdVpsSw?oc=5",
+   "quelle": "Tuningblog",
+   "datum": "2026-12-06T09:26+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Frankreich: Elektroautos überholen erstmals Hybride",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVhsRFhhRzludktDWm9zSXVIYXpCRXpaM3hOOFJzYUNYb3Jab2JBQ3RRNnhGel9sVWZpUU8zNU1MZWp1Sjh1SUdOX3dtMTg1aU5rdm9yR3EtSjRGaDNzTENZWkJWV3hZQzR4RENIYzJTXzRxUGc2N0RnMVFSNF9UTHJFMDMyOW5ZUlh3NXZwWWVhN25ycktqWFRDS0kzYVl5bmh4aHhzaF9xbC1WMld6SzU4eDd2RVBsN0E?oc=5",
+   "quelle": "KarloBag.eu",
+   "datum": "2026-12-06T08:24+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Ladestationen für Elektrofahrzeuge: Welche Möglichkeiten gibt es für alte Mehrfamilienhäuser?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YTU94UmRuRE1CRDJXNm1CS196ZHZmS3hFVjBfeEZ5SGFqNlBzeFgwUzc1dGc4Z3pDX0JlY2ExUjRYMHEtb0xEX2d4ZlFpcHFSc0M3WmJDWjh4eDJiVG5qb0ZaVWtYMzlPTFlQQkxDZ0tvcE9OLWpQcDZPWnA?oc=5",
+   "quelle": "Vietnam.vn",
+   "datum": "2026-12-05T23:36+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Deutscher Pkw-Markt: Jeder zweite Neuwagen mit Elektroantrieb",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTJWOTIwNUxLR1pGNmV4V0Q5V3U2OVNMZUdWS25IaDVlakRVV3phSUdldXVkLUpFLVNPb09XYTA3VGttekhqeGpnTEl6Z0kzQkM1VWRfUWxfOWZCcjBMd1ViMXdldmhpTkNDUVVwQUc0RGpoNDF5b2hxd08zd1RfM0R3UVBWdTRC?oc=5",
+   "quelle": "Teltarif",
+   "datum": "2026-12-05T16:00+00:00",
+   "kat": "markt"
+  },
+  {
    "titel": "Mercedes: 37,5-Stunden-Woche ohne Lohnausgleich, alle Werke bleiben",
    "text": "Mercedes-Benz, Gesamtbetriebsrat, IG Metall und Südwestmetall haben sich geeinigt: Die Beschäftigten arbeiten künftig 37,5 statt 35 Stunden pro Woche ohne Lohnausgleich, ab 2027 gibt es zudem Einschnitte bei Sonderzahlungen. Im Gegenzug bleiben alle deutschen Produktionsstandorte erhalten, und Mercedes will mehr als sieben Milliarden Euro in die Werke investieren. Die Regeln gelten längstens bis Ende 2031; die Gremien müssen noch zustimmen.",
    "url": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html",
    "quelle": "Handelsblatt",
    "datum": "2026-12-05T06:00+00:00",
    "kat": "hersteller"
+  },
+  {
+   "titel": "Wallbox und öffentliche Ladepunkte: Was Autofahrer in Hamburg wissen müssen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWpxX3dlZE9FYWgwTTZib201Qkh6bkdsZVFMVXRYRWJXZkg2YThfRXVaLWVnaWdDUDFfdkFtWVJjQXNubWhNRENuOEVaZllaVTU5bWthNWdTX0FaMExmTHZSWV9RU3ZCWUNLdVJLUUgzb2dDQkdzN2ZSa3lxa09hNUN1czRSdHpJZ1NKVjBubEJOd3RSUFRkdlp1RnZUaFpoN0oxa0RYM28wZTRheW1NR3JMOHc5VF9EVXVmZVpQZy13cGQ1ZDdENUZwanBxMlhoMUNxYVhqc0lJdDZBZ1RDdDdfZw?oc=5",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-12-05T05:39+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Industrie und Grüne fordern Garantie für E-Auto-Prämie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtzLVQ0NnFJVGdLUzJndDQxbHRuZ2NidGJHM3VISmY2MjZoUFkxTUVBMjc2blRkTHJZZ0h5X0s2eDBLVm9vM3Iya0dRRlJZYUphR1lERHlxLTdVcDFJRm50SF9hYlhSNmFYOWItblhUUHViVWoyNjRFd0NFcm5KaTNnamo3a2FETE5Qak0tZnB4ZUZNY3JZZkhIYktzYVBkeFU0ODlKc2Zwc0xBY2RlYzFrcjI2R1FmY011VTJNalZ0dEdIcHN6a0RvTEVrZ0k?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-05T02:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Das waren im November die beliebtesten E-Autos der Schweiz – Rang 1 überrascht",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1JRSVgtRHNBMl9kdmZSSklXUWFPX3ZQdFJYQk50dmUtbDFONzlyUTVjWlVyOFdYOVdVNjBoamJtdDJFczhWdmJnb0E0UDlILUZiRl9xSjhuNmoyaVpJZUtqRHJTT3BoRXJSRjNiNVowZlE3LVMzbnA4VkpGcjRVMWdsbGM1ZkNWSXgybkw5YXNXaFMzQmliU0l3T01zLWFZTDkxZnl6Ny1nR21NUHYyeG93?oc=5",
+   "quelle": "Watson",
+   "datum": "2026-12-04T17:14+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Kommentar zu neuen Kfz-Steuerplänen: Wie wäre es mal mit solider Haushaltsführung, Herr Klingbeil?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtY0YzQ0ZyU0lqQk41ei02MTNfQ3FhaU83UGp0cEZUR2lSNk5aSWhJeXI2a3VxUzhJcElKUHU4TUl3V0tvQng3MHQtOGl2Qk5NUkltaE8yVGppU25MWEVvNllsam5GWUNKQ2FPbF9Yekp5MGF0SDBCb0pJajhNME0?oc=5",
+   "quelle": "Motor1.com Deutschland",
+   "datum": "2026-12-04T14:49+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Kritik an möglicher Kfz-Steuer-Reform: Verbände warnen vor Zickzack beim E-Auto",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTlSSnhma2puYV9KcV9JNHVMWWxmaUNmRUUxYVo4MlJvaFJ6TFNfVDJrc1h0TUJqNy0wVFo5U3pwUHFlbW5vNFJNZ3p2NmR0VEdkbzlfdTV2bWpWUFNmZ1JpM09YV1NsU0JvT3E1b0lncGtQZWdKRzVydlVjS3kwanBRdjh6RC1vRkY0N25qT3NjdnBRVEhtby1INFA1Zi0wNFhwUWxSRGxTeHBoQlFzUnlLMTc?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-04T14:43+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "ZdK möchte Kirchen als Orte der Demokratie öffnen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2hybHNVUklydmlmM0lnbmk3S2JLWTBPTEt0a3RIeEM1ODdRMkZ0LVozcTRmbFhoSm5QTXA0T1A1R2kxSmlNUm5oQVJSSUE0dVF1ZWZPeEFPNjBQcWVrd1FHNVlYcVlJeWNWRWdlLVEwMUV1blF4NjFtbEhSdlpSbm1ZN1hvRGFM?oc=5",
+   "quelle": "Domradio.de",
+   "datum": "2026-12-04T13:27+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Katholikenkomitee fordert Öffnung von Kirchen als Orte der Demokratie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDYycERSdHdON1F4bGRCVHBOX2VuZS10TXdRTkh6b0FCVGNXWHkwM1gyMGpJUkt0XzcyRzFsQmNvMXJKaGZSYkZ1V1VHR2s0eGYxRkRtRFBoRmNoMmk2Rm9ZdWFKXzlIdDFZaTJlV2duSnhPVzNJcHQ5XzNidF91TWVMQWZSZDhnRGJNQmNSX3hnNVdjbWxzUmpQSW8wd0RPei0ydQ?oc=5",
+   "quelle": "Domradio.de",
+   "datum": "2026-12-04T13:24+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Alphartis wächst weiter: VW-Sparte übernimmt Autohaus Finkbeiner",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlhxVm5zNEFIa0ZzT0JVRGtPQ0FQSlI5dnM4SGpXblRuVGZQLW9QYmZGRFlLakticDZkNHJCMEQwXzBPSHhKRXF1dkxkWlMzeUswMzZHYzNmeE14V2NnckdiRzBWTE1DUE9aUW8zb082ZmFlT3NBSUtQLVV6WUI1d1p0UkU3R2tTZjJab2h0d1NzVjJLel9ydTZBbi1ZeXFkWDhUakxDWnBxUms5NGM2enROSUQ3dFhmaW1rQg?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-04T13:05+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Meyle eröffnet Werkstatt für E-Autos in Hamburg",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFJyZlZxY1B2SEtVenJLS3o0NDFSY3NZR0trd21VN3FScUF1cG4tVFNLUlBNVFRLQXNiMHFlREF2ZGRwbW9lQjhqMEFjQWJBVzhMSGMwb1lQbXhMNHJyNEpuc01WanlycEZ2SGhXcXoxSWdEcGtRcUdwSHRBS2wtamhFRXBmMHU1ZWJrdlJReEU?oc=5",
+   "quelle": "electrive.net",
+   "datum": "2026-12-04T13:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Firmen im Vergleich: So viel verdienen Azubis in Neusser Unternehmen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1VvSjNHU1BkWmhyWlF2YXZKN0VELWpqZS1IV0RET2xxVkpEblkzR0Npd0taeWxVMk9PakQ4dkNHaTVDMmpHR3RGcnR5OXdNM3VaSHFhNDROQ214ajlQR21kM19tVDlXM0FIU3lFVy15UG55UUhSUFlYRlQtV3BSZU00cU9YY1p1ZGotTFZENDlHMUtndmVPbWpqSW1tb1ZBTnJjZWNvYUhJdw?oc=5",
+   "quelle": "RP Online",
+   "datum": "2026-12-04T09:00+00:00",
+   "kat": "ausbildung"
   },
   {
    "titel": "Förderrichtlinie Elektromobilität läuft nach zwölf Jahren aus",
@@ -589,6 +884,46 @@
    "quelle": "AUTO SERVICE PRAXIS",
    "datum": "2026-12-04T06:00+00:00",
    "kat": "politik"
+  },
+  {
+   "titel": "Ford-Aus als Weckruf: ZDK sieht Autostandort in Gefahr",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFJaVzgzNWV6WGFVSGlIaWloekxnM1g5bFVkTmFKc2hiQVpteGJjRkZzSm9LSUdmYThuQ1ZOYjBjaWhxcDZZRWFJdlRjZDBlNUpwZ2xiU01qX2RFQkppVS1KVWtnMHltZ2ZUNUN1YXdHZ3FyV1JEUEhzLUNVNWJBR1UzaHpmaW1KZWVVTUxrbkpabDgwZXNfVkU4ZXk5MUhHaFBqR1luMlRiaVU3?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-03T16:17+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Deutscher Automarkt: 2027 wieder mehr als drei Millionen Fahrzeuge",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUFvMFJLZWVfLUk5SHVEaUN5U2RnTmYwRFN3REc5TWMxMl9rc0pKdS1TLTZQNy1GZlhNSzR2Rml0bVE1WTBRUzFXMjU0QnMwenVsN196QVUtT3g5SmVlcGdnZC00bnVOYmVWN0dfeWdTSHdLN090WW04VXFhTUdHejRCYktCUEdoWGhmR1VtUjNZNUdseHdaRFdOQU9FLVhaNThVU2I1eGUtZWV2ckQwbHBzYW9xdw?oc=5",
+   "quelle": "Merkur",
+   "datum": "2026-12-03T12:49+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "DAT und Hella Gutmann: Diagnosedaten fließen direkt in die Kalkulation",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVdCcjFEdV9BVEVQZVltZkF1RWlNbEZwZ2dtRDVWeW5EX09wbU1qZHZYc3RxWFlPWnN1S3JJRnhWU2U4OGNlZWFJWWRVazFCeS1Qdmd0dThiNFlrTzFPM3hBcWxpeDF0RUU3bWVyTnJmWUpUSzI0dFhXQThoNXJZUnA2VUpCd3ZPRmZfSkJoRl9uOXQzQUNEUC1UODFRb1FCcXlPdC1iZXRjemtjUTBlbDdzTTVRTlNTeU5fNmZsS1ZiQQ?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-03T11:15+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Diagnose und Reparatur: Meyle eröffnet freie E-Auto-Werkstatt in Hamburg",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHdUZUtYS3FYUFdhWlp0UV9xN3E3UDNieXZhRGprbk5lQmpoclR3VXRXRXFwMzVLU0VGSWE0VHhJOFZ0Xy1rS0dsNUhEY2xFT2M3UEhsZ3hNNnBoamU2U0ttcmNmdDdoNWs0a2NCZU1EeXRIcE9kelpRbkZzV1gzckdRNURHbXkteVpPNkFJcTh1U0xpTXdjYUkxQXpBVFZsaERxRUc1dVRJc0lFSWJsSWdESFZEdDdFV3Nid0w0ZHIwdmhJN2JQck1DMkZtQ0prUXlr?oc=5",
+   "quelle": "autoservicepraxis.de",
+   "datum": "2026-12-03T10:38+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Beste Ausbildungsbetriebe Deutschlands 2027",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aekhpRUtKMWZjUWdYWVJTd2RtWTBUUl9vTExvS3F0VzFURlVIMUNQd3Z2aE82bllCY2Fpcno3VVJnSElVdVlXMjZFVjhuWVhVaDFhR2tObVpYTEc0dU1oLUoyeTUyMTB1b3phc2J3OA?oc=5",
+   "quelle": "kununu News",
+   "datum": "2026-12-03T08:00+00:00",
+   "kat": "ausbildung"
   },
   {
    "titel": "November: 38 Prozent der neuen Pkw fahren rein elektrisch",
@@ -650,6 +985,46 @@
    "kat": "ausbildung"
   },
   {
+   "titel": "Warum Daimler Truck Azubis aus Ghana holt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxwLWg5RFBWZ2c4SXd3MnpnZlVobmxJdEpvYjZULXVkdGk1TXowcDZYUzZCMmh1d0czZkZ3VFdTcVlFblpGd0xrQjJiZ0hQRktMakNxNDdrLVNodE9JSHRhOXllN05uNl9qcEptNUFCR0tFTmk3YUZtTmRtTGotOEprTDBoRUZvU2NBU3FGSnFIQW5FdVFTNFByWTB0UVFEU05GMnRuVWFtam1hdVE?oc=5",
+   "quelle": "FAZ",
+   "datum": "2026-12-03T05:58+00:00",
+   "kat": "ausbildung"
+  },
+  {
+   "titel": "Katholikenrat aus Fulda fordert mehr Mitbestimmung für junge Menschen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEpxR3dRekc0ZExFVDNmNVhuQ1MyU3pValhGVHVuWlJXYzFnX2NCNzk2UUZRRWE3XzZmTnZ6MGYzUmljZjRPdlBYT25LTGpxTThfemRqMXBOdWp6bHk4eXhqTUszczl1WEY1bVJPaDJvdU8xS1J6aGFPajVGc2g0d1FhbE01c1g3N29qeUVpTlJwWXdtcF9fZ1I3bWM2a3ZJQW12XzVnUnMtaHZNZmppUQ?oc=5",
+   "quelle": "Osthessen|News",
+   "datum": "2026-12-03T03:25+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Ausbildung in Elsterwerda: Wo der beste junge Anlagenmechaniker Deutschlands gelernt hat",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa3B3SzdtQnZfMUFZVGtsZjM1emZJZjVCVWl5bmdKcDVyRXM3SFRkZlpSWmZ6Q3Blc19LcUlfNUgtQjAzd1dsS3pjY1p4MnNydzhMQlh2cG1ncGJzVnJ3azJuOEtJcjNXQ1pNV2hKdEtDdjQ1VVZIMFFOZ20xS184UjdQZXRkUF9Zc3NHUUMyczg4SHNiVmZFQlMzanF2NnRiNEc2WmlpMl8wTkFYZ0NWRXF3R0s2UXgwN3FRTndZUEtiQk8tbEZLbV9falpRd2JaR1pWX0lJc19jV2plMnpB?oc=5",
+   "quelle": "Lausitzer Rundschau",
+   "datum": "2026-12-03T03:00+00:00",
+   "kat": "ausbildung"
+  },
+  {
+   "titel": "VDIK: 40 Prozent Marktanteil für Elektroautos erwartet",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUc1a3hzTDNPV3FPWlZlQXZvTEJaS0dGNHFQZGg2Q3JGZVpzRkg3YzVrRHVNd3FPUUNYS0tMVXBPQmt6em41RUVFZlhqRTJPWlV0OFRsaTI2ZUpQa3cwcDBUV004cmZQeEswT2MtbmtqbHUyOU9Pc0phbHQzcFV3TXBIakFqMElUcFZ2TWtEY25kUlRfbHc3MmlZaFcydXVSSUtNVTBIdXdJN0hqVHBjYlVHYUhmYUZGTW5v?oc=5",
+   "quelle": "Autogazette.de",
+   "datum": "2026-12-02T14:14+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Mobilität in der Werkstatt: Was läuft, was fehlt?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcG40X0c5cG4wdUZEdGZaOFVjOG56TFdNekxJVU5Uc2xZWjZfWFhQWldRdXhyT21GRnNHaUxaTlV1NFNEZ1ZaWDBlNko3Umw5TzdOUnVCSWJyZk5qSHVsc3VwZEVZcC1HVUJ1anFodXRTNF9yZG04bnN0X3JEOENZS0ctUENiWGxKRXpNNWZrR0VuUUNzUFNROXI5aFBucEt1WUNNV2cwUTNEaUZiQ3NtZGVIbnJzZHJk?oc=5",
+   "quelle": "autoservicepraxis.de",
+   "datum": "2026-12-02T08:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
    "titel": "Ladesäulencheck: Strom an öffentlichen Säulen bleibt teuer",
    "text": "Der Ökostromanbieter Lichtblick hat die Tarife von 17 großen Ladesäulenbetreibern verglichen: Normalladen kostet im Schnitt unverändert 52 Cent pro kWh, Schnellladen 61 Cent. Für 100 km mit einem VW ID.3 werden damit rund 10 bis 12 € fällig – im Vergleich mit einem Verbrenner, der 6 l/100 km braucht, kann Tanken sogar günstiger sein. Lichtblick sieht die Ursache in zu wenig Wettbewerb.",
    "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/ladesaeulencheck-2026-fahrstrom-bleibt-teuer-3944118",
@@ -691,6 +1066,14 @@
    "kat": "politik"
   },
   {
+   "titel": "Fachkräftemangel und Ausbildungsrückgang im Landkreis Verden",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnNNWjRBQXNYOGprdEJ1SEVNbUl4aGNWNEljWU9ZVk83ZHFQVk9mckUtbkd3ZmZIOFZ1UFA1NUJheUJOaVlKbzVXUjFfalZ2cjZYTFp3T2Jyd3lCdzdtM19ud1gtc3U5QzhhbnVOYXlveXd1Q2FfWk9WbkM3cW1XOVpLS1Zmc2F3ei1KN1FwWGl0U21HNEprZHZaMnE1eUY4bFFyUmhMTEdNcHBUMGc5UDdpN0NGeE5QcnQ0bFgxYVQ3ZXVCUFEwWnVuMA?oc=5",
+   "quelle": "Weser Kurier",
+   "datum": "2026-12-01T16:22+00:00",
+   "kat": "ausbildung"
+  },
+  {
    "titel": "Euro 7 gilt seit 29. November für neue Typgenehmigungen",
    "text": "Neu typgenehmigte Pkw und leichte Nutzfahrzeuge müssen seit dem 29. November 2026 die Abgasnorm Euro 7 erfüllen, ab 29. November 2027 gilt sie für alle Neuzulassungen; Bestandsfahrzeuge sind nicht betroffen. Erstmals gibt es Grenzwerte für Bremsabrieb – auch bei E-Autos. Antriebsbatterien müssen nach 5 Jahren oder 100.000 km noch mindestens 80 % und nach 8 Jahren oder 160.000 km mindestens 72 % ihrer Kapazität haben.",
    "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/abgasnorm-euro-7-neue-regeln-in-kraft-3943795",
@@ -707,6 +1090,14 @@
    "datum": "2026-12-01T06:00+00:00",
    "kat": "ausbildung",
    "unterricht": "Gesprächsanlass im Kurs: Warum zählt für die Prüfungszulassung nicht nur die Note, sondern auch die tatsächlich erlernte Praxis im Betrieb?"
+  },
+  {
+   "titel": "Kostenfalle Werkstatt: Stundensätze steigen über 200 Euro – so sparen Autofahrer bei Reparatur",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXRQc1RSQ0VtMXBGZGRvazlaVjg1TlF3ZFRwRTdSRjlRZV90clljNEdLWG9JWnE4aXFkcWw3dVRma2NVYXVMMFFCYlF0UC1GU3NzRE1rNC1UdnhJd3lZVGZNUVpLekpmdjRQWG9PSEU4TktxcXdEX1Zab3IxcnBVWnZxUk8zUUVoN2cwYjZFVzhyLXY0TThOSGkzakJBVzMxMlJjOGgwajNIYXdhLVd3?oc=5",
+   "quelle": "Merkur",
+   "datum": "2026-11-30T15:06+00:00",
+   "kat": "werkstatt"
   },
   {
    "titel": "ZDK-Prognose: 2027 wieder über drei Millionen Neuwagen",
@@ -734,6 +1125,14 @@
    "datum": "2026-11-30T06:00+00:00",
    "kat": "ausbildung",
    "unterricht": "Motivation für Azubis: Welche der Wettbewerbsaufgaben (Getriebediagnose, Kältemittel R134a/R1234yf, Batterietechnik) traut ihr euch heute schon zu – und was fehlt noch?"
+  },
+  {
+   "titel": "Gemischte Gefühle: Ausbildungsmarkt im Kreis Stade: Handwerk hat die Nase vorn",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbXBPUm9jY3NZM2xfZTV3M3pLeTQ1ZWlmY0ZORVhBbGN1SzJHTWhzam9uR3pJbzBkWTd2VDUtc0gyT2NtR0FKWXltV0NUTjdoX29PQjBYVWxOVDFsdmZObnpBU0VsNGlhR1Z3bmRtUWlhaDB0MGctYkRIa2ppeDNjZkUtQ0MzOWQ4SjBxYUNtYTl1aFRfNXFRRjBzV0hNYzNzMTB1aXkyOXlURmloeTI2MkVmSEI3b2c1ZWx4RjAtTkZ1czg?oc=5",
+   "quelle": "Kreiszeitung Wochenblatt",
+   "datum": "2026-11-27T11:00+00:00",
+   "kat": "ausbildung"
   },
   {
    "titel": "VW und Mercedes: Die 35-Stunden-Woche wackelt",
