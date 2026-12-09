@@ -32,7 +32,7 @@ h1{font-size:clamp(34px,5.5vw,48px);font-weight:700}
 .chip:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
 .search{flex:1 1 200px;max-width:300px;margin-left:auto;font:16px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .search::placeholder{color:#7d868f}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;align-items:start}
 .item{background:var(--card);border-radius:14px;padding:18px 20px 14px;display:flex;flex-direction:column;gap:9px;border:1px solid transparent}
 .item:hover{border-color:var(--line)}
 .item.neu{border-color:#2f5466}
@@ -55,7 +55,7 @@ summary{cursor:pointer;width:max-content;max-width:100%}
 .foot{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .foot p{margin:0 0 8px;max-width:80ch}
 @media(max-width:800px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.search{max-width:none;margin-left:0}}
+@media(max-width:600px){.search{max-width:none;margin-left:0}.bar{position:static}}
 </style>
 </head>
 <body>
