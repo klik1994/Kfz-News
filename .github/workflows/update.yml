@@ -1,0 +1,37 @@
+name: Kfz-News aktualisieren
+
+on:
+  schedule:
+    # täglich um 5:17 UTC (6:17 Uhr Winterzeit, 7:17 Uhr Sommerzeit)
+    - cron: "17 5 * * *"
+  workflow_dispatch: # erlaubt "Run workflow" per Hand auf GitHub
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kfz-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Meldungen abholen
+        run: python scripts/update_news.py
+      - name: Änderungen speichern
+        run: |
+          git config user.name "kfz-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "News aktualisiert: $(date -u +'%d.%m.%Y %H:%M') UTC"
+            git push
+          fi
