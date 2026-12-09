@@ -1,242 +1,768 @@
 {
- "stand": "2026-12-08T06:00+00:00",
- "quellen": [],
- "meldungen": [
+ "stand": "2026-12-09T11:01+00:00",
+ "quellen": [
   {
-   "titel": "Audi: IG Metall sieht bis zu 12.500 weitere Stellen bedroht",
-   "text": "Nach Angaben der Arbeitnehmerseite fordert Audi den Abbau von bis zu 12.500 weiteren Stellen in Deutschland sowie Einschnitte bei Entgelt, Zulagen und Ergebnisbeteiligung. Dazu gehört auch ein Einstellungs- und Übernahmestopp für Auszubildende bis 2031. Es handelt sich um Maximalforderungen; die Verhandlungen sollen in den kommenden Wochen beginnen. Bereits im Vorjahr hatte Audi bis zu 7.500 Stellen streichen wollen.",
-   "url": "https://www.onvista.de/news/2026/12-07-laut-ig-metall-bis-zu-12-500-stellen-bei-vw-tochter-audi-bedroht-0-10-26588247",
-   "quelle": "onvista / dpa-AFX",
-   "datum": "2026-12-07T06:00+00:00",
-   "kat": "hersteller",
-   "unterricht": "Diskussionsfrage: Was würde ein Übernahmestopp für Azubis bei großen Herstellern für Kfz-Betriebe im Handwerk bedeuten – Chance oder Risiko?"
+   "name": "kfz-betrieb",
+   "ok": true,
+   "anzahl": 40
   },
   {
-   "titel": "Mercedes: 37,5-Stunden-Woche ohne Lohnausgleich, alle Werke bleiben",
-   "text": "Mercedes-Benz, Gesamtbetriebsrat, IG Metall und Südwestmetall haben sich geeinigt: Die Beschäftigten arbeiten künftig 37,5 statt 35 Stunden pro Woche ohne Lohnausgleich, ab 2027 gibt es zudem Einschnitte bei Sonderzahlungen. Im Gegenzug bleiben alle deutschen Produktionsstandorte erhalten, und Mercedes will mehr als sieben Milliarden Euro in die Werke investieren. Die Regeln gelten längstens bis Ende 2031; die Gremien müssen noch zustimmen.",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html",
-   "quelle": "Handelsblatt",
-   "datum": "2026-12-05T06:00+00:00",
+   "name": "electrive",
+   "ok": true,
+   "anzahl": 30
+  },
+  {
+   "name": "Google News: Kfz-Werkstatt",
+   "ok": true,
+   "anzahl": 28
+  },
+  {
+   "name": "Google News: Kfz-Gewerbe",
+   "ok": true,
+   "anzahl": 16
+  },
+  {
+   "name": "Google News: Autoindustrie",
+   "ok": true,
+   "anzahl": 100
+  },
+  {
+   "name": "Google News: Elektromobilität",
+   "ok": true,
+   "anzahl": 50
+  },
+  {
+   "name": "Google News: Hochvolt & Diagnose",
+   "ok": true,
+   "anzahl": 9
+  },
+  {
+   "name": "Google News: Kfz-Ausbildung",
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "HTTPError"
+  }
+ ],
+ "meldungen": [
+  {
+   "titel": "Strukturwandel Autoindustrie: Welche Regionen Jobs verlieren – und warum",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1lFRXhYZ1lkQ1FTSzdOaUdBazBUM1phUVM0NVFna1FMUFQtVHBpN1VocWdJeGNBQ082THZiaEY1d285OUw0YWZiQzRMRE5qbzlFaEFaY00zOGlYalJhOWMwQlpGV0ZNbU81NjlTX3JjWHJEQzV1WXVxcHA3Z3pDU2dJRGlQb1ZjSVNOVWZkczZaUGpjcFBnaEVQZ2t2cFNoTmhwVlZxSTR5aEcyQUliaVBIMDZ3Ti1YMWE4VHV3?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-09T10:40+00:00",
    "kat": "hersteller"
   },
   {
-   "titel": "Förderrichtlinie Elektromobilität läuft nach zwölf Jahren aus",
-   "text": "Das zentrale Förderprogramm des Bundesverkehrsministeriums für E-Fahrzeuge und Ladeinfrastruktur endet zum Jahresende 2026. Seit 2015 wurden 1.407 Vorhaben mit 356,1 Mio. Euro bewilligt, gefördert wurden unter anderem 16.056 Fahrzeuge und 4.951 Ladestationen – vor allem für Kommunen, Flotten und Unternehmen. Neue Förderbausteine sollen sich auf Ladeinfrastruktur in Mehrparteienhäusern und Depots, das Lkw-Schnellladenetz und klimafreundliche Busse konzentrieren.",
-   "url": "https://www.electrive.net/2026/12/04/foerderrichtlinie-elektromobilitaet-nach-zwoelf-jahren-beendet/",
-   "quelle": "electrive.net",
-   "datum": "2026-12-04T06:00+00:00",
+   "titel": "Polizei-News Erzhausen, 09.12.26: Trickdiebe erbeuten Bargeld / Polizei sucht Zeugen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFV1STlpelVJd3R1VzluUjlGd2FGUHJGcFpjVXhLMUExeUI0ODlmUXdyNXRocXRhRzNYLWdNT2k3UlNQSnQyeWFERDg0QTJXNnhNWkg2SDZLbUNZNjV0WUhYSHBsTU5YTG1vU2ZPbEJpeDZmejBSN0xpZk9DNTBTanprdjY3VlVNV3Bkb09GNGNkRU9HS1Qzb1dqcE82Q2Fjald1ajVjMnRuUQ?oc=5",
+   "quelle": "News.de",
+   "datum": "2026-12-09T10:37+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Oldtimer zerstört: Hoher Schaden nach Feuer in Kfz-Werkstatt in Uplengen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnJacTJiSndCSk1MLUxqRlI4eDZndm5xaWhPelJQV2I1eGU3bWdIT1pVbGZKYnRJVmk5bnRvTURRSWRUaGpLSWNWNUlPcVJzRlk0aEtMX3hIV0xSVmdvdExpbWhiVkctd0lKeEw2a1FERE1tRWwtWHQta3lNd1FVUkViUDZoX1d2MmpRTDRNalp3WFFHeTZza05R?oc=5",
+   "quelle": "OZ online",
+   "datum": "2026-12-09T10:30+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "48 neue E.ON-Ladepunkte im Westfield Hamburg-Überseequartier",
+   "text": "Im Westfield Hamburg-Überseequartier haben Elektroautofahrer ab sofort die Möglichkeit, einen von 48 DC-Ladepunkten des Betreibers E.ON Drive Infrastructure zu nutzen. Wer laden möchte, darf im Parkhaus des Einkaufszentrums die erste Stunde kostenlos stehen.",
+   "url": "https://www.electrive.net/2026/12/09/ladepunkte-westfield-ueberseequartier/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T10:30+00:00",
    "kat": "markt"
   },
   {
-   "titel": "Euro NCAP: Große Unterschiede beim Unfallschutz günstiger Autos",
-   "text": "Euro NCAP hat 16 Kleinwagen unter 25.000 Euro auf ihren Insassen- und Fußgängerschutz untersucht, Assistenzsysteme wurden dabei nicht gewertet. Gut schnitten u. a. Ford Tourneo Courier (84 %), BYD Dolphin Surf und Toyota Yaris (je 83 %) ab. Schwach waren die in China gebauten Elektro-Kleinstwagen Leapmotor T03 (56 %) und DR 1.0 EV (24 %).",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/guenstige-autos-im-crashtest-grosse-unterschiede-beim-unfallschutz-3945309",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-04T06:00+00:00",
-   "kat": "werkstatt",
-   "unterricht": "Diskussionsfrage zur passiven Sicherheit: Welche Bauteile (Knautschzone, Seitenaufprallschutz, Airbags) entscheiden über den Insassenschutz – und worauf achtet ihr nach einer Unfallinstandsetzung?"
+   "titel": "\"Fair gegenüber den Menschen\": VW zahlt bis zu 50.000 Euro extra für schnellen Abgang",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzFvZW0tVTg4TWJZeV9kVllrTVhRZzlkQXlXX2k5aVoyZDl1UkZ1Mlh2U0tLVm95dzZSNC1DMWQwVzRwLU9haDlma3p6Y1M1RFVfdnhfeWVhbWpYWXRGbGNabWU5QXRGT2FvSS1tQlFVQlV5bXBaVzdxRkE4OU9zSUVXM3BmWFFCaXFaLWR3akZ4bElybzJkWlNYV3JfOFVnQ1JtN2VnNXE3SHlWaWxlUGNGaFhNb25lSjRIbi1xNjFVTlpzNXdZSVJETE1oRHByWUNScnA1a2cyS28?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-09T10:23+00:00",
+   "kat": "hersteller"
   },
   {
-   "titel": "Kfz-Steuer-Reform im Gespräch: Verbände warnen vor Zickzack beim E-Auto",
-   "text": "Im Bundesfinanzministerium wird diskutiert, die Kfz-Steuer stärker an Größe, Gewicht und Leistung auszurichten – das würde schwere E-Autos besonders treffen. Hintergrund sind sinkende Einnahmen: Laut vom ZDK zitierten Prognosen fehlen 2035 jährlich 2,1 Mrd. Euro gegenüber 2025. ZDK, Importeursverband VDIK und Händlerverband VAD kritisieren die Debatte als falsches Signal und fordern ein berechenbares Steuerkonzept.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/kritik-an-moeglicher-kfz-steuer-reform-verbaende-warnen-vor-zickzack-beim-e-auto-3946430",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-04T06:00+00:00",
+   "titel": "Industrieproduktion: Minus 2,8 Prozent, Autoproduktion minus 12,3 Prozent – kippt die Erholung im DAX?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWtTQ05fSjlSeEx0UDByX1F3QUZxSUk5dzBJVmlGUWI2V0J1bmx1bFZEY1FVWUVkMW9KMS0zU1hyVW9OVUxFU1dhbl9RMDdSUHVGZTZDUmh0TzdBQTJKSGMtWENWZ0pLZEY1N0l4Q2xNTklfc3NJTDBiTXJMMEx5N216S05IUTBDU3hORURIUmdERlZFX2RLNE5GRW1sc0laNnREY2phTkVWWWVVRXkw?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-09T10:09+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "EU ernennt 19 weitere strategische Rohstoffprojekte",
+   "text": "Die Europäische Kommission hat 19 weitere Rohstoffprojekte außerhalb der EU als strategisch eingestuft. Zwölf davon betreffen Rohstoffe für die Elektromobilität und Energiespeichertechnologien. Damit will die EU ihre Lieferketten diversifizieren und die …",
+   "url": "https://www.electrive.net/2026/12/09/eu-nennt-strategisch-rohstoffprojekte/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T10:00+00:00",
    "kat": "politik"
   },
   {
-   "titel": "November: 38 Prozent der neuen Pkw fahren rein elektrisch",
-   "text": "Laut Kraftfahrt-Bundesamt wurden im November 261.709 Pkw neu zugelassen, 4,4 % mehr als vor einem Jahr. Reine E-Autos kamen auf 99.389 Neuzulassungen (+78,3 %) und einen Anteil von 38,0 %, Hybride auf 37,2 %. Benziner (−35,5 %) und Diesel (−19,2 %) verloren weiter deutlich; der durchschnittliche CO2-Ausstoß sank auf 77,2 g/km.",
-   "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm48_2026_n_11_26_pm_komplett.html",
-   "quelle": "Kraftfahrt-Bundesamt",
-   "datum": "2026-12-03T06:00+00:00",
-   "kat": "markt",
-   "unterricht": "Rechenaufgabe für den Unterricht: Wie viele der neu zugelassenen Pkw hatten im November überhaupt noch einen reinen Verbrennungsmotor – und was heißt das für Ölwechsel, Abgasuntersuchung und Hochvolt-Arbeiten in fünf Jahren?"
+   "titel": "Norwegen fördert elektrischen Schwerverkehr mit drei Milliarden Kronen",
+   "text": "Norwegen stellt im Staatshaushalt 2027 drei Milliarden Kronen (rund 280 Mio. Euro) für elektrische Lkw und Baumaschinen bereit. Zudem steigt die einmalige Steuer beim Kauf eines fossilen Transporters und ab 2028 auch für Lkw. Diese Abgabenerhöhung könnte laut …",
+   "url": "https://www.electrive.net/2026/12/09/norwegen-foerdert-elektrischen-schwerverkehr-mit-drei-milliarden-kronen/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T09:30+00:00",
+   "kat": "politik"
   },
   {
-   "titel": "Studie: Bis 2035 bis zu 775.000 öffentliche Ladepunkte nötig",
-   "text": "Die Nationale Leitstelle Ladeinfrastruktur rechnet bis 2035 mit einem Bedarf von rund 775.000 öffentlichen Ladepunkten; setzt man stärker auf Schnelllader ab 150 kW, reichen 475.000. Derzeit gibt es gut 200.000. Der Strombedarf der E-Pkw soll von etwa 9 auf rund 57 TWh pro Jahr steigen, knapp drei Viertel der neuen Ladepunkte entstehen im Straßenraum.",
-   "url": "https://www.autohaus.de/nachrichten/autohandel/ladeinfrastruktur-fuer-e-autos-bis-zu-775-000-ladepunkte-noetig-3944581",
-   "quelle": "AUTOHAUS",
-   "datum": "2026-12-03T06:00+00:00",
+   "titel": "Werden jetzt die Hybride knapp? – Importlimit für China und Co.",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkZPYXZjRW01S3piLUVDRWo2VnB5Ym1maGJqWm1DSTNEdkwzOEdQTlhwUnBGdURMUldxYk1lYzNrMU42bkZCVjlGRmQ3ZXBtRzVEeWlsMGFHZ3V0QTlRUElWdjRHVDFRdEZGVWNpZW9jVS0ySjRtSEU0TlFKUDIzWU1IaVlJMHZaSDFYMHVzbDctdnN4MVFMY0VLOHhzOHMzYnRWZGZsRQ?oc=5",
+   "quelle": "24auto.de",
+   "datum": "2026-12-09T09:12+00:00",
    "kat": "markt"
   },
   {
-   "titel": "Lade-Report: Schnellladenetz wächst schneller als der E-Auto-Bestand",
-   "text": "Laut einem Lade-Report von EnBW ist der Bestand an reinen E-Autos seit Anfang 2023 um 160 % gewachsen, die Zahl der EnBW-Schnellladepunkte um 264 %. Nach Daten der Bundesnetzagentur kamen im September rechnerisch rund 46 E-Autos auf einen öffentlichen Schnellladepunkt (57.737 Punkte bei etwa 2,64 Mio. E-Autos). Die durchschnittliche Auslastung der Ladepunkte liegt laut BDEW bei nur 13 %.",
-   "url": "https://www.electrive.net/2026/12/03/lade-report-2026-das-ladenetz-waechst-schneller-als-der-e-auto-bestand/",
-   "quelle": "electrive.net",
-   "datum": "2026-12-03T06:00+00:00",
+   "titel": "Lucid zeigt Architektur und Antrieb für Mittelklasse-Modelle",
+   "text": "Der E-Auto-Hersteller Lucid Motors hat zentrale Technologien für seine kommenden Mittelklasse-Modelle Lucid Cosmos und Lucid Earth vorgestellt. Konkret geht es dabei um die Fahrzeugarchitektur mit dem Arbeitstitel \"Midsize Vehicle Architecture\" sowie um die …",
+   "url": "https://www.electrive.net/2026/12/09/lucid-architektur-mittelklasse/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T09:00+00:00",
    "kat": "markt"
   },
   {
-   "titel": "ifo: Stimmung in der Autoindustrie deutlich schlechter",
-   "text": "Der ifo-Geschäftsklimaindex für die Autobranche fiel im November von −4,1 auf −12,0 Punkte. Die Unternehmen bewerten Lage und Aussichten schlechter und planen weiter mit weniger Personal, obwohl die Auftragseingänge seit Mitte 2026 gestiegen sind. In einer YouGov-Umfrage zweifelt ein großer Teil der Befragten an der Zukunft der Autoproduktion in Deutschland.",
-   "url": "https://www.autohaus.de/nachrichten/politik/ifo-index-stimmung-in-der-autoindustrie-verschlechtert-sich-3944842",
-   "quelle": "AUTOHAUS",
-   "datum": "2026-12-03T06:00+00:00",
+   "titel": "Einsatz: Feuer in Kfz-Werkstatt in Uplengen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQnBxcGpTZk5WZXdPN0FYcFNzWEl6UVh4UzRXeGNjRXJHU2oweVdFT1hOdF8tRGJiX3FLOHBuWVZncG1LbHFqRXp0MVhVbGtsRm1Xb0tNcDFHck9MZU00Zng1c2hUOGtaZFVxbm13UEpNZlZFMVp4OWpNX1czUU5hVg?oc=5",
+   "quelle": "OZ online",
+   "datum": "2026-12-09T08:07+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "E-Auto-Bestseller: Das sind die beliebtesten Elektroautos laut KBA",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMjFkZHVYbi1fZjM5MWNybzVsWjdMVnFuT2gwUmFZWTFBTzN2R2p2R1hUbnByS2ExdDZZcWJNbElOckhHcUk1a2pjbTlwSkM5SW5aWEo5OEp6M2RtWlVmbnE0M2tRQS1hWmI2NlBCU0hrbTZxazRJdXRDZnVJM1cwV1B6YzJxcWthalBHVE1CNWRPczV5QzlkQ0NvYV92eEVZWDgyY3NBdm0yRDBkVlMw?oc=5",
+   "quelle": "Business Insider Deutschland",
+   "datum": "2026-12-09T07:48+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Verkauf von Motorenbauer Everllence: Volkswagen korrigiert Prognose erneut",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdTVtN2hNZzFLNkpxa2hpTmtkVjMtWGhPd0s0V1AxY2g3WG51SUdjYVU5V1JsdUdFX3h0Mm51cWZ3U1JTMTZUa0NSUm81bWFOMFJyckFKbTlLemVHbjNIV0R1YW5zVTIzS29RZGdvUnBqRm5pUmF0Q3g5UmloNUxHcFVUd0MzbEdXZEtWNUJoOHdHYzFWdnV6RFVLMVVkYTByU09uRXYwaDdsUWsyMHc1T3Q4X1lUc3dOVmN1RnJROHBZdWRfRnZjbUY5X3E?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-09T07:45+00:00",
    "kat": "hersteller"
   },
   {
-   "titel": "Diagnosedaten fließen direkt in die Reparaturkalkulation",
-   "text": "Die DAT bietet für ihre Kalkulationssoftware SilverDAT 3 ein neues Modul an, das Diagnoseergebnisse automatisch übernimmt – zum Start mit Testern von Hella Gutmann. Fehlercodes müssen so nicht mehr von Hand übertragen werden, die Berichte werden zentral gespeichert. Das soll Reparaturentscheidungen gegenüber Kunden, Versicherern und Sachverständigen nachvollziehbarer machen.",
-   "url": "https://www.autohaus.de/nachrichten/werkstatt/dat-und-hella-gutmann-diagnosedaten-fliessen-direkt-in-die-kalkulation-3944893",
-   "quelle": "AUTOHAUS",
-   "datum": "2026-12-03T06:00+00:00",
-   "kat": "werkstatt",
-   "unterricht": "Anknüpfung an den Diagnose-Unterricht: Warum ist ein sauber dokumentiertes Diagnoseprotokoll für Kunde, Versicherung und Gewährleistung so wichtig?"
+   "titel": "VW-Vorstand uneins über China-Software für Europa",
+   "text": "In der Führungsspitze des VW-Konzerns gibt es offenbar Differenzen über den Einsatz der in China entwickelten Elektronikarchitektur in Europa. Während VW-Markenchef Thomas Schäfer die mit Xpeng entwickelte Technologie auch hierzulande nutzen will, ist …",
+   "url": "https://www.electrive.net/2026/12/09/vw-vorstand-china-software-europa/",
+   "quelle": "electrive",
+   "datum": "2026-12-09T07:29+00:00",
+   "kat": "hersteller"
   },
   {
-   "titel": "HU-Reform: Hochvolt-Prüfung, Assistenzsysteme und Partikelmessung",
-   "text": "EU-Parlament und Rat haben sich vorläufig auf eine Reform der Hauptuntersuchung geeinigt. Vorgesehen sind ein eigener Prüfbereich für Hochvoltkomponenten, eine erweiterte Prüfung von Fahrerassistenzsystemen über das reine Fehlerspeicher-Auslesen hinaus sowie die Messung von Partikelanzahl und Stickoxiden. Der TÜV-Verband begrüßt das, fordert aber verbindlichen Zugang zu Fahrzeugdaten und klare Prüfmethoden; in Deutschland könnte die Umsetzung etwa 2030 greifen.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/kfz-werkstatt/hauptuntersuchung-vor-reform-tuev-verband-sieht-noch-offene-fragen-3945168",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-03T06:00+00:00",
-   "kat": "werkstatt",
-   "unterricht": "Passt zu Hochvolt und Diagnose: Wie prüft man Isolationswiderstand und Potenzialausgleich – und warum reicht das Auslesen des Fehlerspeichers bei einem Notbremsassistenten nicht aus?"
+   "titel": "Einbruch in der Autoindustrie drückt Produktion, DAX verliert leicht",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1F3YndubFNvbGs4ZzQ5ZWtXLUFtS21sZkF3bnpJbUY1OENVMHJkYW1saHRkUHN2aFdKaUd4T0dLWWpZRExBMzFkMVRTNl9FWldITkpXV0Q2VmtTWkp4T3NfYUdjT1NzX1F6R1N0bXlIWHYzWXZWLUN1a0czLTM2cG9MOTc0TEE1aXBKbU5tOUFzd3A1S3diWEczdGo5RjhlR0dqTmtzSTM?oc=5",
+   "quelle": "Broker-Test.de",
+   "datum": "2026-12-09T07:15+00:00",
+   "kat": "sonst"
   },
   {
-   "titel": "Berlin gründet Azubiwerk für bezahlbares Wohnen",
-   "text": "Land, Kammern, Gewerkschaften und Unternehmensverbände haben das Berliner Azubiwerk gegründet, das ab Frühjahr 2027 bei Wohnungssuche, Lernen und schwierigen Lebenslagen helfen soll. Über das Programm „Azubiwohnen“ gibt es bereits 154 WG-Plätze für 340 Euro warm im Monat, 2027 sollen 200 weitere hinzukommen. Ver.di hält den Bedarf bei rund 36.000 Berliner Azubis für deutlich größer.",
-   "url": "https://www.handwerksblatt.de/handwerkspolitik/auszubildende-in-berlin-erhalten-unterstuetzung-bei-der-wohnungssuche",
-   "quelle": "Handwerksblatt",
-   "datum": "2026-12-03T06:00+00:00",
+   "titel": "Wunschbaumaktion gegen Kinderarmut in Kfz-Werkstatt in Bergkamen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkIyMngwalVxeHJybURfTDUxdmNVNXJfZlV1eFhzUXN2SkJobC1FMzBIcE5lX0NpbC1YZzV4dWhXZ2JzbnRHSUlOVWlKUmlJcHY0bFJxTk9GbWQyVkpVc3U0LTFmbGdETkNOTzl0N1VsY0dRbHlpNWMzWE1lNEh2TmVGZnZtbUp3dDN3bi1yYllWSE1UdGJEX21EZGs?oc=5",
+   "quelle": "WDR",
+   "datum": "2026-12-09T07:05+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "„Auktionen sind strategische Werkzeuge“",
+   "text": "Volatile Zinsen, steigende Haltekosten und die zunehmende Elektrifizierung verändern den Gebrauchtwagenmarkt. Im Interview spricht Peter Lindner, Vorstandsvorsitzender der Auktion &amp; Markt AG, über die strategische Ausrichtung von Autobid.de.",
+   "url": "https://www.kfz-betrieb.vogel.de/auktionen-sind-strategische-werkzeuge-a-3f03ad6103d86d7526796e344bf7316b/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-09T06:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Auto kaufen: An diesem Modell zeigt sich das ganze Drama der deutschen Autoindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbndVWUJqMTRpOGw5WEo0d0FPcTZBVmM0LVFzQVpiR1hxUWRLQ3Y1dHF5azJHTVpxMklnVzFNOEJIU3pCQU1ob2hxNlZ2RGhOamd1QzVBQXRueVR5LUgwLXJUZVdoSHk2NHUxMEpjNWtVVHFLYS1weVJuZWFjTUpXQUxodnlyVGpseENuWUoxOTRROUo4NHlZTDE0Q3o4V1N1TlM4VzNEOW1nUVlkQzZnM3NPblk3Q3Z4aVV2clVrOE5pX1BMVVJhUy1hODkwRmthNWYtdEZ1d0Itdk9fRzdxTGR0NDNtWkdXdkoxWDd5MnQzUzJySHc?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-09T05:34+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Auto-Boom: Grüne und Autoindustrie fordern Prämiengarantie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acHVUNjNOeVp4R1UzMnJtcVc2cGdZRGxxTVM5T0c4MEpPekg0T3VpOTNzMnlWQmZmbURzaW5XSlhJOGRmUXUzdUdVUDdvOG9IcHRQd0hSZWN6aFBlcHBlMW5SSUtwM0VnOEpKeE5EOG1XZVFkTzVoSll3UHZzd2s?oc=5",
+   "quelle": "Elektroauto-News",
+   "datum": "2026-12-09T04:49+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Ein Signal für Deutschlands Zukunft? Die Ära der 35-Stunden-Woche geht zu Ende",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1VvNDRoaE1MN0w2eHNweV9qd24wN2EtYkRLb2F6ZDl3LUFtNUpnVlNINUJTRHc4YnJOWkFxVXZhdFVGaFJJcVZIQ1FfaDhieldQOWN2LVhWWUVNOHF6WjNITHN2c3M3MXFudjNJYlVvMkZDQ0Z4RVMwQ0d3bmQ0cElZQUdmUURVeDlRVTJYSFRsenpYV2NZRExZcGpvSlhJRFBWWXJ0RWZ5MVpxLWJ1by1ReF90UDhtRGt6cmhNcEMtOTlUYkIzTThOdnFhWkk?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-09T03:44+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Autoindustrie - Verkehrsministerium sieht erhebliche Hürden für autonomes Fahren",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jaENkTDNpSTM0RmtCYUVvNG1QZTl4Nzl6UDRqNVFUdFM5WU5vb3JZTFNhLVI5b1pNS3l3M3Rpbl9PSFphNHZwcXVoUnBNR3QwSXJvWUhTTVFkQ0ZoSFJocEZR?oc=5",
+   "quelle": "UNTERNEHMEN-HEUTE.de",
+   "datum": "2026-12-08T22:06+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Autozulieferer: Schaeffler will Arbeitszeit und Gehälter kürzen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdU9VVUV2X2Mxckp1aE9QSTFkQ0hvOXNSZm03NXpkeTZWWklsUndFRWRSLWdLYTBaLXVfbUVJbnQzLTFxRHhfaDNfTFV6WEpwTkN3Sm45Ql90MlhGeUZNem5mc1NwMEtVbm93Uzc0VjJXWmkzdlhMLUNWc01OMVhUeXhuZ1NXLVQyMlp6MS00MDR1SWdYMjQtRXpUd0p4M0lBM1A3Y3JzZUZYckNoNWhFQU01LTc?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-08T18:42+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Autoindustrie: EU‑Staaten streben Einigung zum „Verbrenner-Aus“ an",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGRlMGRrZU1kdzI0ZHc5WUh5b0Y5T2p0emk3S2ZMQm1mUzQ1UUMtTTc3X0h1ZnJhMTlSU2VhNjZBMmVrMUY5aUlfTWJDOExaWHdEcGtxUUxGbEJUalczSjd4VlNmUjR2LU1YWFJ0aW5yLWFOZWFCRnVaZmZzTUp0MTI1U3N5SnVSbC1QSHNjajlpV1EtTFN1Wmo5NjFTSzJJcXNfTGwzOHNIZ2ZxeUJrbzdR?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-08T17:56+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "VW: Volkswagen will kurzfristig 7500 Jobs abbauen – Umsatzprognose sinkt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2ZjYUszdWx1T0toVTNRUUhTdUo5a3VTMUY4S2huXzd4ek8wU25ja0ZYeHVJWXo2Z3lNVERjRk1FOENVNFoydGFibjJPSXV1ZXo2S1RaVVZPWU1QLVBhZEZ3ZlBIR2F5YkZTc2NseU5YVU4yZVI1ZkJ3THRNWDJLak85RW5NUy1lWnA3YVQ0bHRCeW0xS2xhMFdxMTFNUFRjTWJGeXJCQl9xQlROTkJYTHhLMEl4VE9LRkhSSmJ4eDRsZGQ0dWc0NWtRTWZiVUl4?oc=5",
+   "quelle": "Handelsblatt",
+   "datum": "2026-12-08T17:54+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "«Verlässliche Zukunft» oder «Operation Kahlschlag»? So steht es im Endspiel um die deutschen Autowerke",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeHVJT01UMWVRS1RDdDA2UWtYOUdCYnIxWGJaQzZDTWxTN21WNEx1dTdjdkkwdENtLTZTM2t4d2RZYUlNYl9UdmVCZDZwMmp5dzR5TjBpemtSRXFUM2VDZEtVZFV3eUc4OUllX1loSTlTVFl1QUM4TTVFXzNvQ0pPZVFWSTRSQ2pOOFVMOUxMSTJWNWNESzRqa0RLS0lzVnRkX19YaFNGWUc1RGFXXy1yNTc4blhGV3lfQlhfQVlFTG1zZzN2RHF1eXNEU3lYYUQtN2hCNWNuOA?oc=5",
+   "quelle": "NZZ",
+   "datum": "2026-12-08T17:09+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Warum die Zukunft der Ladeinfrastruktur nicht in Kilowatt gemessen wird",
+   "text": "Nach dem Wettlauf um Standorte und Ladeleistung beginnt der Wettlauf um Wirtschaftlichkeit und Software. Davon ist Michael Halbherr, CEO von ABB E-mobility, überzeugt. Im electrive-Podcast erklärt der Schweizer Technologieunternehmer, warum er heutige …",
+   "url": "https://www.electrive.net/2026/12/08/zukunft-der-ladeinfrastruktur-abb/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T17:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Wie sich die Autoindustrie auf die neue Realität einstellt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRWZmF5a1dGVm9oVEVlMUR3bDJZakxjaU9HN21BRGFzN29ycDdLYnAwZ3A1MWtfWEhCUjNwY3loZVI3cTNhYzhhSHJJand6S3lHYXkzVzJvMzhELUhPeUFtTy1YTEh1d0E4M0NuUlUwOE5MRDBOQ1I3TzJYR3d4WmtIRWxyWklkUVBYQTFBVXFZVURDNzF1bHBPTVh0OXliQ29GaGx0OUpHZw?oc=5",
+   "quelle": "Der Standard",
+   "datum": "2026-12-08T16:55+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Geely bringt luxuriösen Offroader nach Europa",
+   "text": "Geely stößt ins Premium-Offroad-Segment vor: Die noch namenlose Europaversion des Zhanjian 700 kommt voraussichtlich Ende 2027 – mit KI-gestützter Offroadtechnik, einer volumentauglichen Preispositionierung und Luxus satt im Innenraum.",
+   "url": "https://www.kfz-betrieb.vogel.de/geely-bringt-luxurioesen-offroader-nach-europa-a-570ea91c28804e9e684bc61d0f23784a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T16:42+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Umbau bei VW-Finanzsparte",
+   "text": "Der Autofinanzierer von Volkswagen baut sein Geschäft um. Ein Programm soll Hunderte Millionen Euro pro Jahr einsparen, zwei Gesellschaften fusionieren. Wie viele Stellen betroffen sind, bleibt offen.",
+   "url": "https://www.kfz-betrieb.vogel.de/umbau-bei-vw-finanzsparte-a-04eb4d19988cd82c2c2e27d5680d7e29/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T16:42+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück",
+   "text": "Eingeklemmte Kabelsätze könnten den Airbag auslösen. Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück, darunter die Ikone 911. Auch in Deutschland sind Tausende Fahrzeuge potenziell betroffen.",
+   "url": "https://www.kfz-betrieb.vogel.de/porsche-ruft-weltweit-mehr-als-51000-fahrzeuge-zurueck-a-36dd4fab8d02b2de51e2f6850b205204/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T16:36+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Autoindustrie: Schaeffler will Gehälter kürzen und Arbeitszeit reduzieren",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNtb1IwdGRNVE5CYUhKcWI1WkRYTHJNQzBpckp5dVQwdkFMSjZoWlJBTXN5OTBUc29fWXNDbTA3YnpiNlR1eFlWbHU0X2R1TzUtQ2hwWkJlNDRLNnZmUUNNdEQ5dWhhekZnN1VueVM2QU1HVllCRVZ6YU1aXy1xb3N2bXZQYkNRdm4xTzV5b0c1Q09sV0JUQnJqbWU?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-08T16:21+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Autozulieferer Schaeffler will Arbeitszeit bei weniger Gehalt reduzieren",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVG84STZlRWdlZUVKNTlkRmpFemVHdi1UMVowNE1mbnd4T3BoS2RSSmFXeFBXNUhCR2tPRkI1RTgzbnBKSzhfd1IwUlZSWm5KMk1xWnRxNm5PaWNWajdPd1V2VVVkM1o4M2Ria0F0Wks3dUwwbG96ZXpqLXZMQlhveVdoWmNNZGxES3BDcXlOTVJhMl82dlVPdGxJcTEya2FDcTdlZ1I5d2ExaXhLdjBSTThtU0xnZF9TSUxBQXlTam5JVHE2ajBlY3h4amNGd3BnR01PVzczVUlWdGJqWE5Ib3lHeTV2RU9VZFhpQ0xJQQ?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-08T16:19+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Zweckoptimismus trotz Unsicherheit",
+   "text": "Das Einfuhrkontingent der Europäischen Union für außerhalb der EU gefertigte Hybridfahrzeuge gilt seit 1. Dezember. Welcher Hersteller wie viele Autos konkret einführen darf, ist jedoch unklar. Und es gibt noch weitere offene Fragen. Wie reagieren Importeure? …",
+   "url": "https://www.kfz-betrieb.vogel.de/zweckoptimismus-trotz-unsicherheit-a-d61af4d4e408abf2ab952f41eba8a3e9/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T16:17+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Schaeffler senkt Arbeitszeit von 40 auf 35 Stunden",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3ZCaU9OUW02TkNEODZUdDQ4cFptdzJkNTVZX0pZMm1SM2JRZjhqSlhBV0JOaHBzOE1QTWNrVzNMNkwxT1VMUXZnYndXWDRhM3JlQXBZNERQZkV5aVljX2FqdjNMVkZJam1QaEMwdGc0Y0dzcGhoMjBCTm5mNHlfamJfLWFDMGVOMERKZUk1bnBpYW8?oc=5",
+   "quelle": "trading-house.net",
+   "datum": "2026-12-08T16:17+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Tankpool24 öffnet Kunden Zugang zu 35 Milence-Ladeparks",
+   "text": "Der Tankkartenanbieter Tankpool24 erweitert sein Angebot für Elektro-Lkw. Durch eine Kooperation mit Milence können die Tankpool24-Kunden neuerdings 35 Ladehubs des auf schwere Nutzfahrzeuge spezialisierten Ladenetzbetreibers in Europa nutzen. Damit …",
+   "url": "https://www.electrive.net/2026/12/08/tankpool24-oeffnet-kunden-zugang-zu-35-milence-ladeparks/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T16:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Pkw-Umschreibungen halten das Niveau",
+   "text": "Vor allem jüngere und elektrische Gebrauchtwagen sind derzeit Mangelware. Entsprechend war die Zahl der Umschreibungen im Jahresverlauf rückläufig. Der November präsentierte sich stabiler.",
+   "url": "https://www.kfz-betrieb.vogel.de/pkw-umschreibungen-halten-das-niveau-a-36da1fd81c493a3cefbefc3b019b903a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:56+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Kupplung auf Knopfdruck",
+   "text": "MVG baut sein Produktportfolio für Pkw aus und jetzt dabei auf eine vollelektrische Neuentwicklung. Das Produkt eignet sich sowohl für den Einsatz ab Werk als auch für das Nachrüstgeschäft.",
+   "url": "https://www.kfz-betrieb.vogel.de/kupplung-auf-knopfdruck-a-deae246b7365d8a6557bbca479c3dc4a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:56+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Zwischen Algorithmus und Akku",
+   "text": "Künstliche Intelligenz und gebrauchte Elektrofahrzeuge verändern den Gebrauchtwagenhandel grundlegend. Der Deutsche Remarketing Kongress am 24.2.2027 in Würzburg macht beide Themen zu Schwerpunkten und verbindet Impulse aus Neurowissenschaft, Recht und …",
+   "url": "https://www.kfz-betrieb.vogel.de/zwischen-algorithmus-und-akku-a-2e6dd0114057eb0005b66e4d9c8566ed/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:54+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Ernst+König wird Volvo-Händler",
+   "text": "Die Freiburger Autohausgruppe Ernst+König übernimmt zum 1. Januar 2027 das Rottweiler Autohaus Nothelfer und investiert 4,5 Millionen in den Umbau des Betriebs: Neben Hyundai wird Volvo neu einziehen. Es soll nicht der einzige neue Volvo-Standort bleiben.",
+   "url": "https://www.kfz-betrieb.vogel.de/ernstkoenig-wird-volvo-haendler-a-80ccefd70b3fef12a65cd4c0f374838a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:51+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Suzuki Ignis: Raum für alles außer Firlefanz",
+   "text": "Suzuki bringt sein Kei-Car-Know-how nach Europa. Der elektrische Ignis ist ein Raumwunder im Miniformat und gibt einen Vorgeschmack auf eine neue Fahrzeugklasse. Beim Laden hinkt der Kleine aber hinterher.",
+   "url": "https://www.kfz-betrieb.vogel.de/suzuki-ignis-raum-fuer-alles-ausser-firlefanz-a-6b359d422a4e466f311c002a8992a284/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:42+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Blick zurück: Neuordnung der Gesellschafterstruktur vor 45 Jahren",
+   "text": "Im Vorfeld des Jubiläumsjahrs 2027 erinnert die GTÜ an die organisatorischen und örtlichen Veränderungen in der ersten Hälfte der 1980er-Jahre. Seither hat die Prüforganisation drei Gesellschafter und sitzt in Stuttgart.",
+   "url": "https://www.kfz-betrieb.vogel.de/blick-zurueck-neuordnung-der-gesellschafterstruktur-vor-45-jahren-a-57388c225304bc59b2ac3b2f49fc9cf2/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T15:31+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Automobilindustrie: Audi will bis 2031 keine neuen Azubis einstellen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXU2eWdPQkhNTl9pUk9MbFQyVEsxZjg3QmZpQTNJOHFPWjdlSV9DLUl5bVVESVVzWnNTdzlzVWZaZ29BYkRpUHB6NDI4NllvT2ZJbHRMUVJJWXNXN3dZQ0hWTnBHNlkwajNFNzFUMHpZVk51N1hPN2VSVW9GWHR6aTJhTW9zQV9tMGNidWUyTW5zS25OT3BLMGRZZXJrOGtwcURSaVFqT3RkRFROWjlvXzZBRlpCQQ?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-08T15:11+00:00",
    "kat": "ausbildung"
   },
   {
-   "titel": "Ladesäulencheck: Strom an öffentlichen Säulen bleibt teuer",
-   "text": "Der Ökostromanbieter Lichtblick hat die Tarife von 17 großen Ladesäulenbetreibern verglichen: Normalladen kostet im Schnitt unverändert 52 Cent pro kWh, Schnellladen 61 Cent. Für 100 km mit einem VW ID.3 werden damit rund 10 bis 12 € fällig – im Vergleich mit einem Verbrenner, der 6 l/100 km braucht, kann Tanken sogar günstiger sein. Lichtblick sieht die Ursache in zu wenig Wettbewerb.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/ladesaeulencheck-2026-fahrstrom-bleibt-teuer-3944118",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-02T06:00+00:00",
-   "kat": "markt",
-   "unterricht": "Gute Vergleichsrechnung für Azubis: Kosten pro 100 km für ein E-Auto (Heimladen vs. Schnellladen) und einen Verbrenner mit 6 l/100 km."
-  },
-  {
-   "titel": "Importeure erwarten 2027 rund 1,22 Millionen neue E-Autos",
-   "text": "Der Importeursverband VDIK rechnet 2027 mit etwa 3,05 Millionen Pkw-Neuzulassungen, davon rund 1,22 Millionen E-Autos – das wäre ein E-Anteil von 40 %. Für 2026 erwartet der Verband knapp 2,98 Millionen Neuwagen und etwa 895.000 E-Autos. Internationale Marken bauen ihren Marktanteil weiter aus, besonders bei kleinen E-Autos.",
-   "url": "https://www.autohaus.de/nachrichten/autohersteller/auto-importeure-mehr-als-eine-million-e-autos-im-jahr-2027-3944317",
-   "quelle": "AUTOHAUS",
-   "datum": "2026-12-02T06:00+00:00",
+   "titel": "Elektromotoren ohne Magnete: Raus aus der China-Falle",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDFPZGFKRFlBT1dGSmxHQkhrbXBjV0N1MmlBdU90Ni00MlVFZlpaQ05aVkQ3ZVlYYzd2SXM3M1BNRVQxUi0wWERJbFVSeVJJWUxXSkFIOEdhWkQyUHlJRVRaYk9NSXdiYTA3enRXRWlfaDdMekpEbzFDU2c4Sll6WWZqSmN6UkxLRldjQ04zNXhEcGF6VnkyM01TUUdTS1hwVnpNVmI2R3ZtelJkM3ZB?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-08T15:09+00:00",
    "kat": "markt"
   },
   {
-   "titel": "Ford beendet Produktion in Köln – 2.300 Jobs betroffen",
-   "text": "Ford will die Fertigung im Kölner Werk Mitte 2028 einstellen; zwei dort gebaute Elektromodelle laufen aus. Als Gründe nennt das Management hohe Kosten, schwache Nachfrage und chinesische Konkurrenz. Die IG Metall fordert ein neues E-Auto als Ersatzproduktion für den Standort.",
-   "url": "https://www.autohaus.de/nachrichten/autohandel/nach-aus-fuer-koelner-ford-werk-gewerkschaft-fordert-ersatzproduktion-3944670",
-   "quelle": "AUTOHAUS",
-   "datum": "2026-12-02T06:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Umfrage: Wo stehen freie Werkstätten bei der E-Mobilität?",
-   "text": "Die Initiative Qualität ist Mehrwert und die Fachzeitschrift AUTO SERVICE PRAXIS befragen freie Kfz- und Nfz-Werkstätten, welche Arbeiten an E-Fahrzeugen sie selbst erledigen, wie sie ausgestattet sind und welche Hochvolt-Qualifikationen im Team vorhanden sind. Als typische Hürden gelten fehlender Zugang zu Diagnoseinformationen, schwer kalkulierbare Investitionen und noch geringe Nachfrage.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/e-mobilitaet-in-ihrer-werkstatt-was-laeuft-was-fehlt-3928917",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-02T06:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Spritpreisdeckel: Kabinett beschließt Entwurf, Autobahn-Tankstellen inklusive",
-   "text": "Das Bundeskabinett hat Gesetzentwurf und Verordnung für einen Spritpreisdeckel beschlossen; anders als zunächst geplant gilt er auch an Autobahntankstellen. Er soll Anfang Januar starten, wenn der Tankrabatt Ende Dezember ausläuft – Bundestag und Bundesrat müssen noch zustimmen. Die Verordnung ist zunächst bis Ende März 2027 befristet und kann bis Ende 2027 verlängert werden.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/autobahntankstellen-jetzt-doch-dabei-spritpreisdeckel-wird-verschaerft-3944369",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-02T06:00+00:00",
+   "titel": "Brennstoffzellen-Lkw: H2Haul zieht nach fast acht Jahren Bilanz",
+   "text": "Mit einer Veranstaltung bei der Colruyt Group im belgischen Halle wurde das europäische Förderprojekt H2Haul abgeschlossen. Ziel war es, schwere Brennstoffzellen-Lkw der Klassen 26 bis 44 Tonnen zu entwickeln, in realen Logistikabläufen zu testen und …",
+   "url": "https://www.electrive.net/2026/12/08/brennstoffzellen-lkw-h2haul-zieht-nach-fast-acht-jahren-bilanz/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T15:00+00:00",
    "kat": "politik"
   },
   {
-   "titel": "Euro 7 gilt seit 29. November für neue Typgenehmigungen",
-   "text": "Neu typgenehmigte Pkw und leichte Nutzfahrzeuge müssen seit dem 29. November 2026 die Abgasnorm Euro 7 erfüllen, ab 29. November 2027 gilt sie für alle Neuzulassungen; Bestandsfahrzeuge sind nicht betroffen. Erstmals gibt es Grenzwerte für Bremsabrieb – auch bei E-Autos. Antriebsbatterien müssen nach 5 Jahren oder 100.000 km noch mindestens 80 % und nach 8 Jahren oder 160.000 km mindestens 72 % ihrer Kapazität haben.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/abgasnorm-euro-7-neue-regeln-in-kraft-3943795",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-01T06:00+00:00",
-   "kat": "politik",
-   "unterricht": "Schöne Brücke zwischen Abgas-, Bremsen- und Hochvolttechnik: Warum regelt eine Abgasnorm plötzlich auch Bremsstaub und Batteriealterung?"
-  },
-  {
-   "titel": "Gericht: Wer zu oft fehlt, darf nicht zur Abschlussprüfung",
-   "text": "Das Verwaltungsgericht Gießen hat im Eilverfahren entschieden, dass ein Azubi mit 83 Fehltagen in der Berufsschule und 339 im Betrieb vorerst nicht zu Teil 2 der Abschlussprüfung zugelassen wird (Az. 8 L 4527/26.GI, nicht rechtskräftig). Hohe Fehlzeiten schließen eine Zulassung nicht automatisch aus, entscheidend ist, ob das Ausbildungsziel noch erreichbar ist. Gute Berufsschulnoten reichten dem Gericht dafür nicht.",
-   "url": "https://www.handwerksblatt.de/betriebsfuehrung/wer-zu-oft-fehlt-darf-nicht-zur-pruefung",
-   "quelle": "Handwerksblatt",
-   "datum": "2026-12-01T06:00+00:00",
-   "kat": "ausbildung",
-   "unterricht": "Gesprächsanlass im Kurs: Warum zählt für die Prüfungszulassung nicht nur die Note, sondern auch die tatsächlich erlernte Praxis im Betrieb?"
-  },
-  {
-   "titel": "ZDK-Prognose: 2027 wieder über drei Millionen Neuwagen",
-   "text": "Das Kfz-Gewerbe schätzt die Neuzulassungen 2026 auf rund 2,97 Millionen und erwartet 2027 knapp über drei Millionen – erstmals seit 2019. Bei den E-Autos rechnet der ZDK 2027 mit mehr als einer Million. Der Gebrauchtwagenmarkt schwächelt dagegen leicht, und das Durchschnittsalter der Pkw ist in fünf Jahren von 10 auf 11 Jahre gestiegen.",
-   "url": "https://www.verbaende.com/news/pressemitteilung/zdk-jahresprognose-pkw-neuzulassungen-knacken-2027-die-drei-millionen-marke-175809/",
-   "quelle": "ZDK (verbaende.com)",
-   "datum": "2026-11-30T06:00+00:00",
-   "kat": "markt",
-   "unterricht": "Diskussionsfrage: Was bedeutet ein immer älterer Fahrzeugbestand für das Werkstattgeschäft – und welche Reparaturen nehmen dadurch zu?"
-  },
-  {
-   "titel": "Neuer Batteriecheck soll Reichweitenverlust in Kilometern zeigen",
-   "text": "DAT und Hochschule Esslingen entwickeln einen Batterietest für gebrauchte E-Autos, der ohne zusätzliche Hardware auskommt und Telemetriedaten der Fahrzeuge auswertet. Statt nur eines SoH-Prozentwerts soll er zeigen, wie viel Reichweite dauerhaft durch Alterung verloren ist und wie viel nur vorübergehend durch Kälte oder Fahrweise. Erste Praxistests sind für die zweite Jahreshälfte 2027 geplant.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/neuer-dat-batteriecheck-soh-soll-reichweitenverlust-zeigen-3943393",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-11-30T06:00+00:00",
-   "kat": "werkstatt",
-   "unterricht": "Passt zum Hochvolt-Thema: Was bedeutet State of Health (SoH), und warum zeigt ein E-Auto im Winter weniger Reichweite an, ohne dass die Batterie geschädigt ist?"
-  },
-  {
-   "titel": "ATR-Experten-Trophy: Die besten Werkstattprofis 2026",
-   "text": "Nach 33 regionalen Vorrunden traten Kfz-Gesellen und -Meister beim Finale in Hamburg in den Disziplinen Getriebe, Klimaservice und Batterietechnik gegeneinander an – unter anderem mit DSG-Kupplungswechsel, CO2-Klimaanlagen und Wärmepumpen zur Batteriekonditionierung. Gewonnen hat Hendrik Beecken aus Winsen vor Julia Preithner und Jan Rudolf.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/kfz-werkstatt/finale-der-atr-experten-trophy-in-hamburg-das-sind-die-besten-werkstattprofis-2026-3943541",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-11-30T06:00+00:00",
-   "kat": "ausbildung",
-   "unterricht": "Motivation für Azubis: Welche der Wettbewerbsaufgaben (Getriebediagnose, Kältemittel R134a/R1234yf, Batterietechnik) traut ihr euch heute schon zu – und was fehlt noch?"
-  },
-  {
-   "titel": "VW und Mercedes: Die 35-Stunden-Woche wackelt",
-   "text": "VW-Chef Oliver Blume bringt längere Arbeitszeiten ohne Lohnausgleich und weniger Urlaubstage ins Gespräch; die Arbeitskosten in Deutschland seien etwa doppelt so hoch wie an anderen europäischen VW-Standorten. Mercedes fordert 38 statt 35 Wochenstunden bei gleichem Gehalt. Die IG Metall lehnt das ab; einseitig per Weisung darf der Arbeitgeber die Arbeitszeit nicht verlängern.",
-   "url": "https://web.de/magazine/auto/tarifkonflikt-vw-mercedes-35-stunden-woche-wackelt-42986606",
-   "quelle": "WEB.DE / auto motor und sport",
-   "datum": "2026-11-26T06:00+00:00",
+   "titel": "Milence senkt Ladepreise in Deutschland und Frankreich",
+   "text": "Der auf Elektro-Lkw spezialisierte Ladeinfrastrukturbetreiber Milence passt zum 1. Januar 2027 seine Ladetarife in Europa an. Während die Preise in Deutschland und Frankreich sinken, bleiben sie in den Niederlanden unverändert. In weiteren Märkten reagiert …",
+   "url": "https://www.electrive.net/2026/12/08/milence-preise-deutschland-frankreich/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T14:30+00:00",
    "kat": "hersteller"
   },
   {
-   "titel": "Harter Tarifwinter: erste Warnstreiks bei BMW und Audi",
-   "text": "Bei BMW und Audi gab es bereits eintägige Streiks, an Hunderten Aktionen beteiligten sich Beschäftigte mehrerer Hersteller. Hintergrund sind eingebrochene Gewinnmargen: Mercedes kam in den ersten neun Monaten im Autogeschäft auf 1,9 %, BMW auf 3,5 % – vor vier Jahren waren es noch rund 15 bzw. knapp 9 %.",
-   "url": "https://www.aktien.news/deutsche-autobauer-vor-hartem-tarifwinter-streiks-und-stellenabbau-drohen",
-   "quelle": "aktien.news",
-   "datum": "2026-11-23T06:00+00:00",
-   "kat": "hersteller"
+   "titel": "Autoproduktion in Deutschland fällt im Oktober um 12,3 Prozent",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96UTVpd0J6NEZUdUh5V043alhwbVN3UUNxQ1RQMDB6V3pWN1RjVlo2VGV2OFBzY0gzOGk4bGswUWUzYzhLTEk0T3NoU2pRQTYzWl9vWDhiMXR2YTE3ZXgwbkR1dWJSZ090NG13cVRQRVdlWFg3b2c?oc=5",
+   "quelle": "Netz Trends",
+   "datum": "2026-12-08T14:25+00:00",
+   "kat": "sonst"
   },
   {
-   "titel": "Digitaler Batteriepass: Kfz-Gewerbe will Schreibrechte für Werkstätten",
-   "text": "Ab 2027 bekommen Traktionsbatterien einen digitalen Batteriepass. ZDK und BIV-Kfz fordern in einer Stellungnahme vom 13. November, dass qualifizierte Kfz-Betriebe dort nicht nur lesen, sondern auch Reparatur-, Zustands- und Sicherheitsdaten eintragen dürfen. Werkstätten sollen schon jetzt Hochvolt-Qualifikation und die Dokumentation von Batterieprüfungen vorbereiten.",
-   "url": "https://qualitaet-ist-mehrwert.de/werkstatt-unterstuetzung/werkstatt-tipps/batteriepass-werkstatt/",
-   "quelle": "Qualität ist Mehrwert",
-   "datum": "2026-11-23T06:00+00:00",
-   "kat": "werkstatt",
-   "unterricht": "Passt zum Thema Hochvolt: Welche Daten über eine Batterie sind für Gebrauchtwagenwert und Sicherheit wichtig – und wer sollte sie eintragen dürfen?"
+   "titel": "EU verschärft Haftungsregeln für Fahrzeugsoftware",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdEFsQWY1UDJyb1RWQ1YxN1lMamUxbUJ5RXJDVWY2RlI1SHF0WmYzdVBzU1FDR3dlR0JWX0JmS2tkOHA1RlFEU2RNcWx4cHNDN2ZzT2s3VE9IR0I2d3J2UXpLQXhJWFhQcjlGdDdRMmVwSkZwRXBPRFZwT1NsQkZOdXdnRTZRZGRudFJud2VWdFNFRV9VOWdBaUY0YmQza00?oc=5",
+   "quelle": "AutomotiveIT",
+   "datum": "2026-12-08T14:10+00:00",
+   "kat": "politik"
   },
   {
-   "titel": "KBA startet Übersichtsseite zur Elektromobilität",
-   "text": "Das Kraftfahrt-Bundesamt bietet eine neue interaktive Seite mit frei herunterladbaren Daten zur E-Mobilität an. Im Oktober hatten mehr als 42 % aller neu zugelassenen Kfz einen elektrischen Antrieb, am gesamten Bestand machten E-Fahrzeuge Mitte 2026 aber erst 6,2 % aus. Reine E-Pkw fuhren 2025 im Schnitt mehr als 12.000 km im Jahr.",
-   "url": "https://ecomento.de/?p=138546",
-   "quelle": "ecomento.de",
-   "datum": "2026-11-20T06:00+00:00",
+   "titel": "Suzuki strebt klein und leicht auf Europas E-Auto-Markt",
+   "text": "Suzuki Motor möchte nach dem Wegfall von Modellen in Deutschland wieder Fahrt aufnehmen. Ein neuer Elektro-Kleinstwagen soll dabei helfen - der japanische Konzern hofft auf ein Umdenken.",
+   "url": "https://www.kfz-betrieb.vogel.de/suzuki-strebt-klein-und-leicht-auf-europas-e-auto-markt-a-a2741e365eee26802e802b25585d0a6b/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T13:30+00:00",
    "kat": "markt"
   },
   {
-   "titel": "ZDK warnt vor Auskunftspflichten für Werkstätten",
-   "text": "Zur geplanten Reform des Nachrichtendienstrechts fordert der ZDK Nachbesserungen. Der Verband will verhindern, dass Autohäuser und Werkstätten durch neue Auskunfts- und Mitwirkungspflichten zu Helfern der Nachrichtendienste werden.",
-   "url": "https://www.kfzgewerbe.de/",
-   "quelle": "ZDK (kfzgewerbe.de)",
-   "datum": "2026-11-18T06:00+00:00",
+   "titel": "Industrieproduktion: Minus 2,8 Prozent im Oktober, Autoindustrie bricht um 12,3 Prozent ein – droht dem DAX ein schwacher Industrie-Jahresausklang?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGgySVFycWUxbXo5bW1fQXhyTG01TUJqd3hEMDFCd2htNWRnX1NCYktnTnVQTE5ZRFN1RWFlUHMzU3Rwb0hOMTJLNjFIUUVzR2NiUDRJZXZOUFJQTzJKYlFlUkU3TFNoRWR4aDlXMjVkbkhDdS0zZThYMURMbmJfUkRvbHpnSy0wYVBIUUlmUmtBWlVPRkpsY2w2NjN0MVZBWXNRZm9IZkNyZ0Vz?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-08T13:26+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "China-Marken aufgenommen: UFI erweitert Filterangebot",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1hUcFhzMWVaYkVBR1dlS2xpSDZPTXMwVFI3YmU5TF9ZLXVDRGFMOUlDLXl6NldHdzdyRXNVUC05anJfekQwSVRiTmxrQ0oyMzM4OWpHdDhoel9vS1huS093djF4QURnQW15SVd2TXpIMVA0TU56anA3bnFvYTZpYTdjXzVfOWtXQ2FFMFJ0NDRhM1ljLTVxZVMwSXItS3dRRDZVV1RoNFBCMTk2VHltX0I0M3VzeG1VRHEw?oc=5",
+   "quelle": "autoservicepraxis.de",
+   "datum": "2026-12-08T13:19+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Konjunktur: Schwache Autobranche belastet die deutsche Industrieproduktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlJHc2lfb2ltTGM1dVR0S0FUbG9RdWw1ZWhDdFdNN2xpcmo4U1U2SHhuT1Nudjd6dnFoVnBnOFQwVDgzY0hGb18wMXd1bEdiaWZueldqNWJEaVUxN1V6a3JwZHlZalA5eUNtdWt6OGtieE15WmtpeFdWOFdId3pCWDNJeXNPREdqMkZ2bVpYRTc2NjllcWNHRHBhV3JXMnVGcHc4TVJKZ3NINW05NkgtR1F3MllUX19YbGRxcHVOMHJpWTA?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-08T13:04+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Nach Großbrand in Groß-Rohrheim: Werkstattmieter bangen um ihre Existenz",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFVkcVBfYTU3YWNFSG93TnNvc1Z2MjR0SFRFRnlUbVVFb2R6Sldldk00c2FpSjNHczB2aU1mTXlfaTlUY3FKV3ZtWmNfa3RZd1lHRmI2cFF3ZmtZY3hBV0xicnREbkZLUUJUMGJXbmVhUF90aTBaenR5X0pFMUdTajhXN3Q0Slh5aTFRcG53bHJSeTBNcHBUaHIwUHZPTEc2RC1nSzRfalowUUFyYWtIX0FUamxYbkZsOVdnd0VaRFphYzgtbkI4cmpTVDVRNW1KbXl2T0JQYw?oc=5",
+   "quelle": "Echo Online",
+   "datum": "2026-12-08T12:58+00:00",
    "kat": "werkstatt"
   },
   {
-   "titel": "Auch BMW und die großen Zulieferer streichen Stellen",
-   "text": "BMW, lange der stabilste deutsche Hersteller, plant weltweit den Abbau von bis zu 8.000 Jobs. Bosch will in Deutschland rund 22.000 Stellen streichen, ZF bis zu 14.000. Eine Roland-Berger-Studie hält bis 2030 rund 200.000 wegfallende Jobs in der deutschen Autoindustrie für möglich.",
-   "url": "https://www.werra-rundschau.de/wirtschaft/krise-der-autoindustrie-sparkurs-und-streikdrohung-der-ig-metall-bei-mercedes-vw-und-bosch-zr-94593781.html",
-   "quelle": "Werra-Rundschau",
-   "datum": "2026-11-17T06:00+00:00",
+   "titel": "Audi-Chef Gernot Döllner: Milliardeninvestition in Georgia – und 12 500 Jobs weg - Wirtschaft - SZ.de",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0RTNEFPVWlRM1AxLXBUdm9NalYzdGUxX1FnblpVNmNlcjhtUzJlMVgyODl4aHViQlpSN19zOWNXLVhqUElyQ20zcnh4cWZEN1VzSjAxUllBOWE3QktQVHk3TjcxN1czUjRaT0tSNWdiamY2cy0xbnpJMUFCLUpTeFpSa1d6NXh2TEZncmZWN2RDUG9WQVBJNUNfcw?oc=5",
+   "quelle": "SZ.de",
+   "datum": "2026-12-08T12:31+00:00",
    "kat": "hersteller"
+  },
+  {
+   "titel": "Mobile DC-Lader von Designwerk wechseln zu Polektra",
+   "text": "Im Zuge des Sparkurses bei Designwerk gibt es nun Klarheit über die Zukunft der mobilen DC-Schnellladegeräte (MDC) des Schweizer Unternehmens. Im Rahmen eines Management Buyouts hat die von bisherigen Designwerk-Mitarbeitern neu gegründete Polektra AG das …",
+   "url": "https://www.electrive.net/2026/12/08/mobile-dc-lader-von-designwerk-wechseln-zu-polektra/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T12:30+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Audi will in Deutschland bis zu 12 500 Jobs streichen - Wirtschaft - SZ.de",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWVkaVpJMzJCanlIZEQ0VHM2X2V4UmpnRlNYSWpCeGV6UlNEQVFzTzdOUExMSnRTUG5La2FENFNVUERrdFktTzhNWXpqTGd2eHhfLXc5eVI3R1VUaWtCNHhXSEtuYzJ5dzREc1Z6QkoxazQtMW9qOWNsWnVJTGROR09lOEw3M2FXXzA5a3lQdjBQXzY3?oc=5",
+   "quelle": "SZ.de",
+   "datum": "2026-12-08T12:21+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "„Wir haben zu wenig Arbeit für zu viele Leute. Das ist bitter“",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1VMMi1pQzJwZWVTamJwWU5pdGJ1YVBGVDQyZ2Q0ZTVOY1dYTWg0ZzgxNktMb2ZHUVVFSkVCV0lDQjNua0RrMEJQd1JHd01oWG83LU9Tc2ZvSUJDOWt1VXNYN3c1d0MzTnBINHZlODZFU21UaWxkUFRReVBnRW1FTGlKaDYzSV9pVEdDbzFsQzJDVWhxVWM1WUt5MGNKQlBNVG01VjVNVlR3el9zSWhHcjN1TQ?oc=5",
+   "quelle": "SZ.de",
+   "datum": "2026-12-08T12:16+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "E-Flugtaxi-Entwickler Autoflight stellt neue Flugkabine vor",
+   "text": "Auf der Airshow China 2026 hat der chinesische Flugtaxi-Entwickler Autoflight erstmals die Kabine seines großen eVTOLs V5000 Matrix gezeigt. An Bord finden ein Pilot und bis zu neun Gäste Platz. Ausgestattet mit CATL-Semi-Festkörperzellen soll das Fluggerät …",
+   "url": "https://www.electrive.net/2026/12/08/e-flugtaxi-entwickler-autoflight-stellt-neue-flugkabine-vor/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T12:00+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Einride baut E-Lkw-Flotte für PostNord aus",
+   "text": "Der schwedische Technologieanbieter Einride weitet seine Zusammenarbeit mit dem Paket- und Logistikdienstleister PostNord in Norwegen aus. Im Laufe des Jahres 2027 soll die eingesetzte Flotte auf 21 elektrische Container-Lkw anwachsen.",
+   "url": "https://www.electrive.net/2026/12/08/einride-baut-e-lkw-flotte-postnord/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T11:30+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Restaurant Athen: Nach dem Abriss geht es auf dem Grundstück um E-Mobilität",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNmwxNHpEQ0xDVVlfbEVudGlOemJoZF9QLWVxUWRleWljeWRILVN3WkpNZ3l6dWl6VXZaSDNYLTRQV01kS3Z4YVR2eTVsVFhqZWE1M3pULTRmeldnR2t1UkxNU2oyRnBHTWl6TmxsS1pZSVBJcnRtbDEzNlFfOVg2SWd1Sl8tNzlnLVlGTFU1YS1TOXhKMGoyVkxuWmZvcE9wbm5HLWhFQUZUMko5T0w1S0ppbS0yU3ktbWVyOFp0X3MxOU9WRUhQLTlNemtlUzVlZDNxMzdDQVROMzNNcXJDLTFSTQ?oc=5",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-12-08T11:17+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Kooperation mit Motul: Viel mehr als Ölwechsel",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZi1WYzNoU1ZkNWc1WUpubV9sQnY2Q3Q4bFVwU1JYTXFOV2pqQTB2Ykt1U2VvZE5RQ1FjTEZicGgycjdGYnBaUnhBVnRlbDFYb29HRlFLLUFyTmxaSUtNdE95eXhUTFhVY1hpWnBva3RFYVhjZDZVQ2hCSWVFaFRKeXVMQU8yUnoxWUJ4Y09NY3A1TGwtY2c?oc=5",
+   "quelle": "autoservicepraxis.de",
+   "datum": "2026-12-08T11:01+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Kia PV5 Cargo jetzt auch als Hochdachvariante L2H2",
+   "text": "Den Kia PV5 gibt es ab sofort auch in der Variante L2H2 zu bestellen. Damit ist das Portfolio der PV5-Versionen mit L1H1 und L2H1 nun komplett. Die Hochdachvariante misst 2,20 Meter in der Höhe und bietet ein Ladevolumen von bis zu 5,17 Kubikmetern. Je nach …",
+   "url": "https://www.electrive.net/2026/12/08/kia-pv5-cargo-jetzt-auch-als-hochdach-variante-l2h2/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T11:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Warum VW, BMW und Mercedes im Vergleich zu Toyota und China zurückfallen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR3J2WUEtRkdHelBENS1qelhNVXZHZmNxM2Rsa3lMMDNic1ctSmpwLU5hQW51OFdkdXFPMWdTMElyR0htQndXLTBKdWM0d2NjNW9jOE5vTDVTeHg3Q0I2akdBeXg5dDRWOUhaYWRNajR5VVN2R3FUc0JVVU00bWRoV3dQelZHSlNvX25kOVI3NkFiSnJaczV2N0owZkVDSFhlb1pHNHZDSXE3OGhuMEdTempBTDRNSlFFSzFfcTNjZDk3aVJLTFdIOTlXREE2TFdKb2NibERLMHNod0lWd0swbWZ30gH-AUFVX3lxTE05SmM0VjBRNFFmcG1HWUQwdlZzdWlGaXpWU2x3cWJMdHlqanFTdHlxT1FlNDh6NDZQaTVfVGY0dVo3S05yRkptUjcyZERVTV9wTlY4LVJPTDNpWU9DZlBOa3pUbUEzRkM2aVNpdFdWYmpaVlotdE1DSTlPSExqbTlLbDhsakhLVHlXMDBLZTNvWmp3ZFRRSHBTYUZtMEluZHR2X1ZfZGVheEFad202Y19zQ2E0X2hFVDV3TzdZTGVzZUJBOUtCdlV6N0FwTnZXTVZGd3ZiazBkaFU5Zkt3Z0g5WTMyaFYzNHNsck5TN0ZqekdhRk9meUctWVZqMEJn?oc=5",
+   "quelle": "WAZ-ONLINE.de",
+   "datum": "2026-12-08T11:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Kanada will E-Auto-Prämie 2027 doch nicht reduzieren",
+   "text": "Die kanadische Regierung hält an den bisherigen Kaufprämien für Elektroautos fest. Die Zuschüsse des im Februar 2026 gestarteten Electric Vehicle Affordability Program (EVAP) werden im kommenden Jahr nun doch nicht wie ursprünglich geplant reduziert. Das …",
+   "url": "https://www.electrive.net/2026/12/08/kanada-e-auto-praemie-2027/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T10:30+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Elektroauto-Neuzulassungen: Tesla Model Y führt im November 2026",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN18zRmlNZVEySUNXYndoWm93WGNCeFNvazdFenREejBhOGdXWlRpMXgxZzZQU3hHS0hyREdibmRsYmlteVUtcnlLRDZ2cXVTZG0tTzRDVDYwVU5yYWFJNjFYN1B4aHRmQlFxdGhwMzlEUVdDd0U4RFZ3eC04QlU5NFVqZ0pDVFBGZG9kczNNSGJRUzQ3S0Z6N0dMQV8?oc=5",
+   "quelle": "Tuningblog",
+   "datum": "2026-12-08T10:16+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Porsche im Umbau: Neuer Marketing- und Vertriebsvorstand Jean-Philippe Parain kommt von BMW",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1lrcFJ5dGpWUkh6eVBJQXF2MVBHS0ZhcDJPZUNIZmVlcmNmeDVRWVNvTURmd2VZM1hlTGZaZlNZSEx5ZUc5UVhmYm1Ha1FvckNtb1FZaWV2YU9UNEVBT3ZDdDN6YWhIU3BiczVkQ19WQjlRTVNidEpSUy1VVzBYQ3VWSXlwTi1FRG84YnRjZ25lN1lHUGVQc0YzOVNLYUk5b2pNemhhYWZjMVJZN29kbVN2RzhMTTQxSWFmTk9MNkRpYy1PSFotVVdyRQ?oc=5",
+   "quelle": "Meedia",
+   "datum": "2026-12-08T10:05+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Lithium de France plant Produktion ab 2028",
+   "text": "Das französische Energieunternehmen Arverne hat die Machbarkeitsstudie für sein Geothermie- und Lithiumprojekt im Elsass abgeschlossen. Bis 2033 soll die jährliche Produktion auf 27.000 Tonnen Lithiumcarbonat steigen. Mit Renault gibt es bereits den ersten …",
+   "url": "https://www.electrive.net/2026/12/08/lithium-de-france-produziert-ab-2028/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T10:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Sauerländer wird von VW monatelang vertröstet - plötzlich ist sein GTI fertig",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU244ZUlCNzRsd3lFUEtUc0JsbjQwSlpKeFlZaTktMjM0Q0gyUzNGSXpHUm5mYW5OMVVnVml3RzRqTmFHdmZoamJ1bERMbVhHUExyU1NESl9HdW55QWRfM3JKaGx3QVlzVERrdEUzeGZ1OXc1Tk1fVDJONmxvb3ZEMkJvUzFNSldYLWxPYWVqbGtOc0lWTzBlZ2pzXzB6N09fYjVvZk50NjhXWU02eWxSTHpCaXl3dmh6NnE4Q2l3ak5VV3ZUYWQzLTJ1aw?oc=5",
+   "quelle": "WP | Westfalenpost",
+   "datum": "2026-12-08T09:59+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "BYD plant wohl neues Batteriewerk in Brasilien",
+   "text": "Der chinesische Elektroauto- und Batteriehersteller BYD will offenbar rund zwei Milliarden US-Dollar in den Aufbau einer Batterie-Wertschöpfungskette im brasilianischen Bundesstaat Minas Gerais investieren. Dabei soll es sowohl um den Abbau und die …",
+   "url": "https://www.electrive.net/2026/12/08/byd-neues-batteriewerk-in-brasilien/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T09:30+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Renault-Chef warnt: Schlimmer als zu Corona-Zeit – Das droht Europas Autoindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWm9MOVBreVppM0RiSmZUQWkzWmh6MmlONTVFNFBiRkRTYm5WRDllOXJOZVVnS3hVdHA3WTBMT19YblhpRFR3Z0JoeXVqcGJ0OGFSZEVNdVEzamdNY0d5RHV0U1JwOFc5eG1KNlFBODNvSzRCWWtYWHJtUU16emFYMGlfNkFlNGZ1SGxFUTlQbXdLMU9haTR2RmFfaG0xZGNoN1Y0S2wtekdZZVVKZ3M2SHUzcndZWmdHZDFMamFXaERCdTJTN1c2dVh3?oc=5",
+   "quelle": "Business Insider Deutschland",
+   "datum": "2026-12-08T09:16+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Schwache Autoindustrie drückt deutsche Produktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejQxWU5Qc01paWhOSGFsd0lxeElEMHpsWDJpb3RXQkNIQTZocERJSWJWNmhhRmNXRlMxTUcySV81dlNoY3liZ0tVSk1yYWpXRTBJMnU3VkFKVHpmUzFJZUFRM1RkQVF2Q1V0NURBLUlaUWpwek5KVVFoelFCdGlkRjA1dV91T2RRbUVtb0ZXQQ?oc=5",
+   "quelle": "trend.at",
+   "datum": "2026-12-08T09:12+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Industrieproduktion: Auto –12,3 %, Maschinenbau +2,5 % – Deutschlands Industrie driftet auseinander. Was das für Mercedes-Benz Aktie, DAX und die EZB bedeutet – Rezessionswarnung oder Sonderfall?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkFBQlFkLTN2aUJvV3hKOHFQYlJCV2lrOXRKZ3V6ZExhZzB0RGRtQzV2T1dNeU1vU3laVjdrbmhyM0Y0cUtybWdySVh1Rkg1ajAwakdfWkVrVllPTzJpbFpuSUJjQmlYZW5nbXVvbF8tbWUySTVtdC1uX094QU9XZ0I2aVVYRWR3OU1nZExjTEZsTDcteFFBWVFhUDVmWjlmcHl0WERJZjF1QQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-08T09:11+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Industrieproduktion -2,8%: Schwächephase hält weiter an",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTEtKX3l0VGtXcXFCdXh5QzhpeUkzREgyaXlNb3hBeklhaGk2Wnl3eUg0UUtkNVVONUc5aVctMFhTTVFPNVlwcmJpX0w1WG9ZVG1tejZqT2h1TVhLTll4WVpnVTM2WVlDdWoyNjcxaEpzUG5qNVpXWm1FV1dlTjdhS1FpRF95eHVhRzhwUUUzYloyZw?oc=5",
+   "quelle": "sharedeals.de",
+   "datum": "2026-12-08T09:01+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Sparkurs bei Audi: Betriebsrat spricht von „Operation Kahlschlag“",
+   "text": "Der Audi-Vorstand hat auf einer Betriebsversammlung in Ingolstadt einen umfangreichen Sparkurs vorgestellt, der bei der Arbeitnehmervertretung auf großen Widerstand stößt. Der Audi-Aufsichtsrat hat zudem einstimmig für ein eigenes Werk in den USA gestimmt. …",
+   "url": "https://www.electrive.net/2026/12/08/sparkurs-bei-audi-betriebsrat-spricht-von-operation-kahlschlag/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T09:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Erstmals seit 2022 mehr als jeder zweite Neuwagen mit Stecker",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDJ6Y3hyUXdfNkZScVpDeEtNWnpPN2FQMTVMYmc4c2l4Zm9MbTBCbk1LbUVkUGY5WmVpaFRaaURDb1czdHAwNTRfeWMyU3BjYm96RDB3QlJFa1BlVlpvek1jMzRtaGRxX2V0VDIxU0VVSVI2NmtRc21oeWFwdmt1VThaVjEyWFBlUFBlT3lpa0owdmNBTXg2RQ?oc=5",
+   "quelle": "ecomento.de",
+   "datum": "2026-12-08T08:57+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Konjunktur: Schwache Autoindustrie belastet die deutsche Industrieproduktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2lzOVRHaGtMTmdkNFI1SUhfYU9iWTZtZXBUM1M3Vy1TTjlvYjVfLUlPWTlGaTlLb1RFUWp5dWJoT2RuTGNRX3lOSHEyM0d2M29HbEJUNEtuWWlrUVFSUk5KY1lLQ2ZGVzBlcjU1NnhIQURZTGc0eTlHb3FMMlNUTDVOV0tUMDNTRGZCNGlZVHlzUTlRTW4zdG5xUmtjb1VGWndjam1ic3haMkg2RWFKSmM3bkFPU3lweExZQTRZMTJrMnhKX0E?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-08T08:37+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Elektroauto-Neuzulassungen November 2026: Top 10",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVRIWU5qai1lZk0xcTNQVXZIWVRxUXd2eGY5TjJZUnlrSFV5LWRYTjh4NXQ1bmdtZmRKaEFtdVVxc0tfTnNzMmN3LXRILXA4ZC04MW96NmtPSE5YZ05TVzlKUVpuZmlYczk3WWFtdmRXWVRsSmpuSXRsbUlZZktzZXR2TjZidw?oc=5",
+   "quelle": "ecomento.de",
+   "datum": "2026-12-08T08:37+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Porsche SE Aktie fällt unter 23,10 Euro: Die VW-Holding hängt am Schicksal der Autobauer – und deren Produktion bricht ein",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTh6X04zUzYzbzhjSHBSd0xuSDRkNHlxX2JFSTBWTjhWUVdRYW1FbTJ0UEliblZ6WTRfQWVzNUgxaEhqdnpwWDhnN3lHcVBHMGZBU2VkWHdhemdQVVRiUkFreW81aU10SGFtdEc0Z2xEcWJoek0zcmZzZFVDY1FPMVlIcFZnMGNuWXdn?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-08T08:35+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Industrieproduktion: Produktion in Deutschland ist im Oktober unerwartet stark gesunken",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWFydXVQejFvSFVoZDRIdEg2UDNwdzFrQzk0MGx5VnhzMl92VF9mRXpNS19INUlsZFFWUGpTZldGbTJMZHRtbE4yVE1VZ2lkcllsNFVyOEV4U1FRaGdiS0phbUF6alk3ZU1xUWxUTER4NFFoREVHT3E0c0pPT3l5TGRvb0ZrSnJXZ2c5WGI3UHlYOTBXOHBxZGtEcHlZdVZM?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-08T08:05+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "ROUNDUP: Schwache Autoindustrie belastet Industrieproduktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzhIWlJmQTNCQnBtci14bGlNN2JQb21QODVESHZ5SUsyZ1p3MHhxcFJVYldXN3NiYUhDdDU3SzlpaXZPTTlRTHJGUURucWRocGZOQTZ0NEQyemMxS0lueExDSjRHbG9LbHdxYmUzbFQ4VExmVUlRakhiTWpKbWtsdFpWbVpaYmpKWjk0SkJUd0dZa19oak82Um9jbzh0STAzb0pVSDItSHlEYVN5VFBpMkFoMA?oc=5",
+   "quelle": "finanzen.at",
+   "datum": "2026-12-08T08:05+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Produktion im Oktober 2026 sinkt um 2,8 % – Automobilindustrie mit starkem Minus",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0laQk1rMzVISDl3YjYyZzFBdUlMVjBuR2ZzMDJqNV9RV25QTzJnRlYzN2l2NlRuTExxRTlubWc0ZEd2Y01VcFFSZXc0b3lteFo3UXZMSzRUSUJLUGVRcl85ZjBNNnpZOFdBbVJPcExOYTRHUXFwcmpacFdGSlJYYjJVYjc4R0NkRVRkNnJnbTBxQlpYbGdOWVRHdm52VEY3MTQxeS1nNHd6TjRGbVgtcDloeFl2eWJnbGlFQw?oc=5",
+   "quelle": "Produktion Online",
+   "datum": "2026-12-08T08:00+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "EU-Forschungsprojekt soll LMFP-Batterien voranbringen",
+   "text": "Unter der Leitung des Austrian Institute of Technology (AIT) arbeiten 14 Partner aus Forschung und Industrie an der Weiterentwicklung von Lithium-Mangan-Eisenphosphat-Batterien (LMFP). Ziel des europäischen Forschungsprojekts SUCCESSOR sind Batteriezellen mit …",
+   "url": "https://www.electrive.net/2026/12/08/eu-forschungsprojekt-soll-lmfp-batterien-voranbringen/",
+   "quelle": "electrive",
+   "datum": "2026-12-08T08:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Deutschland: Schwache Autoindustrie belastet Industrieproduktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpWc0FTMms0SHl3REpaejlNbWl5STBka0ljcHMzeVBuU0d6czJGVnVadG00SXo2SmhNWW5VZjhZS0EtSTFRZWJGYng3X3QzamhKNlRtQi1HaXNEM1VhWXNPN0NCNXhOZjUwV1JqOGZfeVFXS1V1cjNfSFI3dFRvZEhjSGYzOTM4SXgtTzRvd2pqZHMxa2J6Wmx6TFlXQmhFNDhBS2Q0ejFWWlBObmRmdjlKenM?oc=5",
+   "quelle": "Finanzen.net",
+   "datum": "2026-12-08T07:30+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Deutschland: Schwache Autoindustrie belastet Industrieproduktion Von dpa-AFX",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkM5V0JYTm5IM29yUlZkRU1meVFrRG1tM0xzdFVlVWctaUhGY2NrVUkzNE4wVGRseW50RjhXd1llNkVTSWYyNTMwWHh5Wm5VTzhYc0JnemJlb0hWNjRpVElKZGR0bHROZy1ha3I4MU5CZVdkaG9BZGstdVR4dmtpM00ySWk1R2ZET2ZxOHJrRFNFNGtvb1JWenRXMTByOV9MOHdEYUExZ1FZTHo4TGtPMWQyN05rVWRHX3hkbzln?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "datum": "2026-12-08T07:26+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Deutsche Autoindustrie: Produktion bricht im Oktober um 12,3 % ein",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGtIeUM1LXc5OUkyWVlUVkdVSWMxTWV5T013T2pOQ2tMX2lhakl4MFVhZWJhb0dzNmdJaUFkWVRaaUNpR2JRaUxJNjdrVWJlSmZZem1ERHZFQXF2TkFFdWxXLUVtYms0MkVPcFloNVptd2F0UnhXamZUQ1FodlBrNlR0cVFGYW9BRTlFanVDaDkyQmdVaXQ0emZOX0pRUzF5dEdBcHZiaTdORDluUF9EenRyV1BIX1c5bmJvTnFhUHVKV2VGMk16cjdBWV9pMG1hMDVwNlRMN1Y?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "datum": "2026-12-08T07:20+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Deutsche Produktion sinkt im Oktober um 2,8 Prozent",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanUxUGFaX2EtX2NVcDlfRDdLS0JtbXhPT29lRVhGVzJPRDEzTmw1VkdxWExrMmRYc29PcnNxOXJuOTdmSmdGaEdhU2pWcWJZODkzODlKRWU4RHFwM1ByZXhOaXdSSW84SmxWSFhjblYzVFk0bW1iN01YTzlFT3FkakpOSVFEeUo1eXpOY2paZHR5dWl0?oc=5",
+   "quelle": "trading-house.net",
+   "datum": "2026-12-08T07:09+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Messfehler statt Zelldefekt",
+   "text": "Ein Tesla Model S kommt mit der Diagnose „Batterie defekt“ in die Werkstatt. Der Hersteller empfiehlt einen Tausch für 17.000 Euro. Doch Tesla-Experte Carsten Ohlinger geht der Sache auf den Grund – und findet den wahren Fehler.",
+   "url": "https://www.kfz-betrieb.vogel.de/messfehler-statt-zelldefekt-a-f34a87f9e898ba7ad55290b1933a9744/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-08T06:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Mercedes-Benz: Werk-Ausbau in Ungarn wegen 70 % Kostenvorteil",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkcxUkVoSEs1S3hsQ29nVXR1bk1hd2JQaExpdDFqZmN4MnBJX25WNk00WjBMOGFmd3pJaFF6ZFA0dk5zU1R6YWNscVJNcnJBQXRsUnMxSG5fZGttcTVlbmk2QW42UVczWE9IV2JqaTYzWWlvdnFCbzJTaFJ0akNZOEZZTTJRZFNfVmN4Z0JtbjdIUQ?oc=5",
+   "quelle": "joinmares.com",
+   "datum": "2026-12-08T05:11+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "\"Das ist das Absurde an der Abkehr vom Verbrenner-Aus\"",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16V0NZdEp6aU1VR3lCTFhSdV9jT3BEN1MzY19KUGc3OU95NVJVT211RE5lX3BneGQ4VktXWGoyMlF6TmxfMi1MakROOE96UWFuV2RYY1UxRDIxb1ZhbFlvOTJpOEJteFEtQW1oTGR5UGkyUlZE?oc=5",
+   "quelle": "WEB.DE",
+   "datum": "2026-12-08T04:38+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Autoindustrie bremst Industrieproduktion",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkxOZzNNYTFmc2lOb0J6WVc2eEswNVdZcHFNQUo4c1lkT3dlSkp2MnFUUFg2aVpNZkZDRm8xU3RBSU53NVQ2U0d5aE1CWmZRdm82MWZUdXBsOVBXYzR0Q1pFZThjSl84LUdIZDlkdGh4VlRvVUdoYWVScDR3ME1CV0t6ZV96ejRQal9iVjVsN0ptN1Rt?oc=5",
+   "quelle": "Börsen-Zeitung",
+   "datum": "2026-12-07T22:45+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Europäische Kommission: Hochrangige Gruppe \"GEAR 2030\" weist Weg für Autoindustrie der Zukunft",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZWFIdWRQbU1LTlpXTk1KcTg4Tm52cFpXT1JsTmcxWWxZZjk3ZWtVeXRjNjZYblhaWTZ4MEUxeUY4LTdvUmZIRTRjS0FEODNWLTNNcS02TWV3eHluQVdwQ3V2RGlndk1SODlfeWFhT01IeklvM094czZnSkxpNmxpLUwzX0pCb2tFMXN3ZTl4QnJiZ1gyVzlzbnhlc2w0RHlVSUxQQkJVVWo3b0NhandrT3VLaGVGQmhyY3RtX0Jxb1ZxeUdHdm9qemlVMG9IUVU1Q3pF?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-07T21:23+00:00",
+   "kat": "sonst"
   }
  ]
 }
