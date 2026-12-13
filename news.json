@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T06:38+00:00",
+ "stand": "2026-12-13T19:55+00:00",
  "quellen": [
   {
    "name": "kfz-betrieb",
@@ -19,7 +19,7 @@
   {
    "name": "Google News: Kfz-Gewerbe",
    "ok": true,
-   "anzahl": 11
+   "anzahl": 12
   },
   {
    "name": "Google News: Autoindustrie",
@@ -39,10 +39,130 @@
   {
    "name": "Google News: Kfz-Ausbildung",
    "ok": true,
-   "anzahl": 11
+   "anzahl": 9
   }
  ],
  "meldungen": [
+  {
+   "titel": "Verbrenner-Aus: Das groteske Hin und Her der EU in Brüssel bekommt ein neues Kapitel",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFF2ZmV2LWMtaVVRa21NZThfV3cwTGpNNFh2V1VHTXZNQ3dtdFNoVmx4Wm1HNEM2Q1FwZHphY2Z2UVNVYXdlUDBSQWE1a2JrbTlETWc5SUtFUnl5TWdaX0FkX0pWRFE4djhWNXQzd0NLaUVKX0R0bGwtVElNVDhDeXhTQnZhXzhyS0hhYVBrelJjM0E1ZjJ6N1YzTUpHSkdOWFhpdkNYZXF4bTBwTUtrOW1uMkYwZUlzYzdsWTZfWm5POVRjYmc?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-13T17:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "BYD Sealion 7 im Test: 500 WLTP-Kilometer zum Kampfpreis",
+   "text": "Der BYD Sealion 7 Excellence bietet viel Platz, einen kraftvollen Antrieb und echte Tasten für die wichtigsten Funktionen. Er verbraucht rund 23 kWh pro 100 Kilometer und lädt in 24 Minuten von zehn auf 80 Prozent. Auf der Autobahn und auf schlechtem Asphalt …",
+   "url": "https://www.electrive.net/2026/12/13/byd-sealion-7-im-test-500-wltp-kilometer-zum-kampfpreis/",
+   "quelle": "electrive",
+   "datum": "2026-12-13T11:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Das Automobilwerk Relats aus Cluj verlagert seine Produktion nach Spanien und Marokko angesichts der sinkenden Nachfrage in der europäischen Automobilindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmdqd3dOaTExd0FTeXFma01yX05nS0JYdlllc3U2YXZDS1dDRWNRVVRRd0FOUGduR0pVaFlkdjdSR1NldTZuUUEtdlZXRWVmOUZGMVFzN1hCX3ZXbUpGM3BvcVBObnhaWXlMdDBKV2RzXzE1MGIzd0hiR2hVN2JTczFCVVRQQ25BZmRub3YxaG9Wdi1uakVEdnVIX3lWQk9XVjFYMmNnQTZjMlVWSnpReEZMY00zOG85ZmZpYTJPU2Y?oc=5",
+   "quelle": "Informat.ro",
+   "datum": "2026-12-13T09:56+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Fake-Flammen aus dem Elektroauto: Warum klammert sich Mercedes an den Verbrenner?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jY3VLRFlqT1pFT0RJVmlCZ094V3RuYzBNRlpnZHVycWZpcU4weW1DQjhOLUtXX1poUGNQVWhNSEFlellKM2xPYVM2NElDVDZYcUNHR2JTRkJkVkdqam1kSmppdC0zZw?oc=5",
+   "quelle": "Renato Mitra",
+   "datum": "2026-12-13T07:33+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Gleich zwei Bundessieger",
+   "text": "Lasse Hocker und Fabian Setzwein sind Bundessieger im Kfz-Gewerbe. Um den Titel des Besten seines Gewerks kämpften in Koblenz 16-Kfz-Mechatroniker und acht Automobilkaufleute.",
+   "url": "https://www.kfz-betrieb.vogel.de/gleich-zwei-bundessieger-a-f646933144ed0c095780c06050fe2474/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-13T06:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "100 Jahre Mercedes-Benz Automobile: Es begann in Berlin",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNczBDVkwyMzdVNl9uVF8wNUQtN3VJTUdaVmUxUkpiYjhKWlpfZkd4ZUFSZW9fMTZRWUxUZVJXdnRCSTFQdTd0VXFrSmhUN2tNQVZPN3FzNktsbjBrZ0xPemxyNzRIbF94dS1PbV85bjlKOGY4bllqak1wVktuaVI2MmtMOERhNGtiZGF0MVpiVUNodm1JVUJfV0FSX2NqUkNrcWxaSG5ZUGxCdUdPNUpST3JTaV9Pdw?oc=5",
+   "quelle": "autoflotte.de",
+   "datum": "2026-12-13T04:59+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "E-Auto-Bestseller: Diese Elektroautos sind laut KBA am beliebtesten",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2t0QUdaUUpQaHFsbUNaRnRjZGdBY1BKOW5QUEJBeExQRGI0SkQ2dGQyTTRXTTRJQXZDcFJSVXEtdmFCbnRTcXRpX0dZV1QxTFh5aGZEblZuUmd5dXBUMjJrNjBicWdhelU5SzBBNDdvWWkxQTFuNjNIUWVDVHRZRHVhRzdYVFZwVElCSlBMZ1NnMlFLVnBfR1N4bUN4YjFENERXcHZKSldtejlxMEJMSVREY1FWMktWd3h6Ug?oc=5",
+   "quelle": "Business Insider Deutschland",
+   "datum": "2026-12-12T17:13+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "ZdK bekräftigt bei Demonstration seine Kritik an Positionen der AfD",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDdrWUdBOEVjWGNQSjZabHo3QmtwLVBGaHpnNGNaNEJFNGxVclRNdkxwRzE0cUJYLVRsOVR5MldlYXlhZC1pamlHbklUVzN0TFpkcEhta3F4UmRSVjhydEl6TFIybXZIZ0c0S1c5T3VxNHBNbXlBcGk0X1N3LUhVMWdROHh2ZzA0TUt6bThWbHRhcTg5VlVuZ1VJMDNiZw?oc=5",
+   "quelle": "domradio.de",
+   "datum": "2026-12-12T15:30+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Verbrenner-Aus: Desinformation und gezielte Angstmache reden Elektromobilität schlecht",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlFmMzRzSFFreVZnaHV1UGM5eFJhb3VGT25sYW5MNERaTUlmWjJLLVZjRy03ejQ3ZU1lN09rbXpVZWZfdGFPSEZXRkFTSnFaSHlWU2RhRzFkaGh6Ym9hMjRTQ1p4SXhxdDJucFZJZEs4M3NwSW1uQVlCNWUzMmZFMG5kcTRSZDZqVmxUalV0X3Y1MXhiZ3NLZU0ybGVTOElWM18tVVpjZDlkQjhEMFJsQkFlT096a1ZIN3VB?oc=5",
+   "quelle": "Ökonews",
+   "datum": "2026-12-12T15:21+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "EU uneinig über die Zukunft der europäischen Autoindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkRLT21jeTBKVm5IUmJxVzdtMkJrQ3ZKSDNEaXdzWEhTZC1mTDhzRUMxelRQTTRiOFh0dFlPQUlCbVgzTmc0Uy1DaXVfa1ZWeHUzOUNTaDFRa3RpcU5FV2k1bEdFa0hERjlEWjFVTm9JaDZFX1JrOGRwMC1wT2locHIxQmJucHVPSUExY3FucmJBSXJrRTQ0YjFiTnd0alY3dmE4THJrbXFuR3VZc0NoWUxmc200NHBSaVE?oc=5",
+   "quelle": "KarloBag.eu",
+   "datum": "2026-12-12T14:09+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Neue Schnelllader: Wo künftig in Berg E-Autos geladen werden sollen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmwtVFFkT0tKZ3I5dXN0RDd3REFmYW1jR3FfNUxabThUTTQ5U2V3Z0VWSm9WZzlhZDgtTnM4azV4ejJZVjJkUElkQU5rdV9hWExTZlBXQk9QUXhPcDBBNk5EZGNSZW9GQTJYbXppakVEejJSc0NMQ0FXM2Npb0RYRFZneFNsVE4wdXAyUzVqZzVacVpTWFFuaUV5S3lieWMtYVlZNDFXb0NDQ09EUTJMZA?oc=5",
+   "quelle": "NN.de",
+   "datum": "2026-12-12T12:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Autos haben gewonnen: Mehrheit der Neuwagenkäufer wählt Strom",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHlVX0RhVExqcVlxN1l2Zm9mZW9zTnEtamlrZEhhaFU5SzhTbmRBNUsyd3NSdGVUY1hyd1psZmlBMkZuNXVSakhfT2VZZlRXUzM4eFRsSE44VUoySEZBUGZ2Q1hZT0FPZHJYLTdHb2lQcElnSXE1QV9odUJzM2paeF9Ecm5LbDRWWHRFc3hnZUI4UnVvYnc4N2sya0xsUDAwbTA5VTBwMFlNM2ZrbnR1M3lMVU9qNEhmZWpGcEpWNzc?oc=5",
+   "quelle": "Auto Motor und Sport",
+   "datum": "2026-12-12T11:32+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Mit dem E-Lkw auf Weltreise: Elektrotrucker live aus China",
+   "text": "„Ich bin wahrscheinlich der erste Mensch, der ausschließlich mit öffentlicher DC-Infrastruktur um die Welt fahren kann“, sagt Tobias Wagner. Der auch als \"Elektrotrucker\" bekannte Abenteurer hat inzwischen mehr als 15.000 Kilometer mit dem zum …",
+   "url": "https://www.electrive.net/2026/12/12/mit-dem-e-lkw-auf-weltreise-elektrotrucker-live-aus-china/",
+   "quelle": "electrive",
+   "datum": "2026-12-12T11:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Ionity führt Plug&Charge Direct in Österreich ein",
+   "text": "Hubject, Ionity und die BMW Group haben ein Pilotprojekt für Plug&Charge Direct in Österreich gestartet. Fahrer kompatibler Elektroautos von BMW und Mini können an rund 250 Schnellladepunkten von Ionity laden und automatisch per Kreditkarte bezahlen.",
+   "url": "https://www.electrive.net/2026/12/12/automatischer-entwurf-5/",
+   "quelle": "electrive",
+   "datum": "2026-12-12T10:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "ORNL und BorgWarner entwickeln bürstenlosen, magnetfreien Elektromotor",
+   "text": "Das Oak Ridge National Laboratory und BorgWarner haben einen Elektromotor entwickelt, der ohne Permanentmagnete und mechanische Bürsten auskommt. Die Technologie könnte die Abhängigkeit von Seltenen Erden verringern und zugleich eine Schwachstelle bisheriger …",
+   "url": "https://www.electrive.net/2026/12/12/ornl-borgwarner-magnetfreien-motor/",
+   "quelle": "electrive",
+   "datum": "2026-12-12T09:00+00:00",
+   "kat": "markt"
+  },
   {
    "titel": "Berufswünsche und offene Stellen passen häufig nicht zusammen - das Problem auf dem Hamburger Ausbildungsmarkt",
    "text": "",
@@ -58,6 +178,14 @@
    "quelle": "kfz-betrieb",
    "datum": "2026-12-12T06:00+00:00",
    "kat": "sonst"
+  },
+  {
+   "titel": "Frankreich erweitert sein öffentliches Ladenetz für Elektroautos",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOURIVHJNcXU3aFAxdEE1cUJTTjNXaHFZZWE5Qk5WTjBfUllRVzNzbXNyN0FpQzNDMlktVVkwZU9hM2pGczFIRGp5TEZjMTlqcEw1ZlBtRnl3cC13QTR1elVfRFJaanJtTGNSMlRvWEpkYXlKaGFUVjExTkM5Wkluc21pNUhnWjVneU42UlU4cGVGaEpBMVlzTkowYjJnd2dya1ZYaEZkem5VUlpuT2p2dEdQdDJwbGZxbkE?oc=5",
+   "quelle": "KarloBag.eu",
+   "datum": "2026-12-12T02:09+00:00",
+   "kat": "markt"
   },
   {
    "titel": "Landkreis Nienburg: Diese Ausbildungsberufe sind am beliebtesten – Top 10",
@@ -550,7 +678,7 @@
   {
    "titel": "Autohaus Kellner in Herzebrock wird zu Lange & Wiese Fahrzeugtechnik",
    "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUmNNZ21jSnJlanVWU3d5bXlXTUZuVmstQkVFdGdrc2RocTJJTjE4LVBOVE9Fd05TcnFWYXZiUDFySVV4VGJLMEozN0JQUVIyWTJFdnRmdkJIWjQ0dkVacGQtSV9LRjd6bGhqT0NFQW8wSWdENFUxVXVSLU9EbWl2ajNucHRhOEkyTnN4XzAyVGFHR0x5MUJDVlltRDl5WnVNOEowQ0VNOGVrWkRSM1c4VUN4RjhSVjFhdzRtUG1ZVnk1MUNNd3JkM25JbjBtTG5KSGVNa1Zza25odTdhYUJRZzZwc1JzYjI4cEhPN2tqNW1XYW9aNFJWTnhqWkhRSm00NXZONjBQNkItSi1obm1SUERESG11dDRuN1cxQnBMVE5zcGRSZC1sVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWWM1SEJhRlc1V1VaQ3c3U2xtaGRDTkpsSXJpODMtZms4Wk53OWJETDdRN21GZ1NwVm9wUUFHb0VBU0I4WWRYQm1ZZWtSMkZ5eWtlR2ZQcGFadnpuMnl0UTBEbmVHVVNBYkMzaGJqektuOFF5aldOcU5LVlhVUUlaanVrUEVja3VpcHlHZjhQajlqbjJhcEs5V1lOTDgxdjJ3VHVwU3J5Q1d3TmN3MDdxUERLYXdjb29fWndBSXRGQnY0d2dQV21Tek5wUjNqbFVUaGgyYlR5Sk1qb1c1eWxYaTVR?oc=5",
    "quelle": "Die Glocke",
    "datum": "2026-12-10T15:22+00:00",
    "kat": "markt"
@@ -777,6 +905,14 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdmVSanBzWU5qVmdxSGgzS2wzRFRSc1BNZ280dm1NRnRoNTZ4ajJVMTdxSm5MTVA3YTRsRktxY1Nmc3ppS1QzaWJ4b2p6S2Qyc1ZGRy1ETlNaUWFJX1AwNnB1WTdWSVVWN3F2Vkt1QV9YX0tldWtTYzdxUEotVlhPYw?oc=5",
    "quelle": "InsideEVs.de",
    "datum": "2026-12-10T10:35+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Volvo kommt 2027 mit Autohaus nach Rottweil",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTlSbG9tem5lQk1qeTNuZXlVbktuOUxSd0s1bndBSFFWdkFBQWU3bGM5Rmo2eUw1TExKbWxBUEpGQW5hZ0JjTmR2VW5RbV9JczFPSndTcVVaTlZNenNaT0xvbG5Pdmd1VGVhcC1KMVlXZGtOcjU3UTZhS2RTZ25mQkxRLXFRX09mNHhzd2toY0hNclBzSHdCZWVoMFdBaWJWbERuZTBVVHk5ZXd6c2E4?oc=5",
+   "quelle": "NRWZ.de",
+   "datum": "2026-12-10T10:30+00:00",
    "kat": "markt"
   },
   {
@@ -1010,142 +1146,6 @@
    "quelle": "Merkur",
    "datum": "2026-12-09T15:14+00:00",
    "kat": "ausbildung"
-  },
-  {
-   "titel": "Kia PV7: Vom Außenseiter zum Überflieger",
-   "text": "Viel Platz, enorme Variabilität und clevere Detaillösungen: Kia besinnt sich mit dem elektrischen PV7 auf die einstigen Tugenden des Bulli.",
-   "url": "https://www.kfz-betrieb.vogel.de/kia-pv7-vom-aussenseiter-zum-ueberflieger-a-c1875fde09fbba79ad157f67c45a84ed/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-09T15:11+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Umwelt schützen, Rohstoffe sichern – Bürokratie vergrößern?",
-   "text": "Mit der neuen Altfahrzeugverordnung will die EU die Rückgewinnung von Rohstoffen verbessern, neue Fahrzeugklassen einbeziehen und die Hersteller stärker in die Pflicht nehmen. Doch Branchenvertreter sehen noch Verbesserungsbedarf, zeigte ein Symposium beim …",
-   "url": "https://www.kfz-betrieb.vogel.de/umwelt-schuetzen-rohstoffe-sichern-buerokratie-vergroessern-a-388dbdc611e3248ccd324de8c673a8ac/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-09T15:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Strenge Kriterien für E-Auto-Prämien",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU1h2dURQSFZWZFcweDhfSmIwTzhzbE9Jbk5HUXFUMjBLRVhyeEZlWnplZ1MycUlmQjhjRy1ZeTBaY0R0ZHExb2lnTmY2VmI0U2lJblo2Tm95SU9GODVsV0o5S1JZMU13bXdTUFpMcndpb0hnSXdLS1p5UUN1dzhDZEw4Z0E3SEJNQ3RUUUNsaU94NlRCaEJSSA?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-09T14:53+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Ford in Köln: Warum eine Zwei-Milliarden-Dollar-Fabrik trotz wartender Kunden vor dem Aus steht",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wLVRjNkJDQ1BYQkJiUnBjQzNHRkdia0lzOGdjWElxOEVxTWZuU3dpOTZTRjc1M1FheUFhNEhra1BlVGdmLVNnanl3bUs5SzNEdEJxTXk5a3hYRkFTdWQtR1ltZlR6Sm15SFhGdkpucEpnQlozdWJ0V0VnYThRdw?oc=5",
-   "quelle": "Industriemagazin",
-   "datum": "2026-12-09T14:31+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Neue Studie von PETRONAS Lubricants International zeigt: Autofahrer legen bei der Wahl einer Kfz-Werkstatt mehr Wert auf Qualität und Fachkompetenz",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQUxFdTQzTUlMU2JpUnhfMy1WMXJGMTYwV1BMU2tndmtYZWh6NWxTY1NPenBuT00ta3YzTll0aXg5M1UwMXNGTEpSQXZRR0FOalR0SGFCYnVnV3doUE5Gby03b1YxR0dST0haTG85cVZnaTRnMVlvSzJaNHFjemF5NzVqV1RPNkxKcU9QSkV1dVdSbWl3a3d3U0dMV1RvQWhmT0lWb05MQzktQUlydHgtN3gyNVNZT2NBdHExaXc0RXFEd2pwX3pBM2x6eUVFYlRFVlBDdnRRbEV1Zl9mWGx1NDJZcFRWckVIMFdublZ3Q05HTUZIZ3JJQ0dPcU1LSllTRXc?oc=5",
-   "quelle": "PressNetwork",
-   "datum": "2026-12-09T14:20+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Strengere Hauptuntersuchung: Diese neuen Regeln kommen auf Autofahrer beim TÜV zu",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmhvRzlJWm9ZdlZ5NnlPTUJrMmw4VVNmQ3NvOHVDZnpCZ3VScnd0b0lFV0FjQ1RmTUF5dnBoLTROeXFQUEJCdllIREE3bUFVSEtreDJ6X2Z3ZDdxQ2F4NEk4WW01Uml1WHotaUlHc3JfSGFBTG9oTFNseWMwV3B2RlhURENFNlRRZkUtR25zNXZmRk9MSWE4YWgwSUNGQQ?oc=5",
-   "quelle": "TZ",
-   "datum": "2026-12-09T14:09+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Batterie-Recyclinganlage in Israel eröffnet",
-   "text": "Der israelische Fahrzeugimporteur Colmobil und EMS Metals Refining haben eine Recyclinganlage für Lithium-Ionen-Batterien in Betrieb genommen, die vom bayerischen Unternehmen URT gebaut wurde. Das Projekt soll zunächst 3.500 Tonnen Altbatterien pro Jahr …",
-   "url": "https://www.electrive.net/2026/12/09/batterie-recyclinganlage-in-israel-eroeffnet/",
-   "quelle": "electrive",
-   "datum": "2026-12-09T14:00+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Monta und Bosch wollen Lkw-Ladepunkte buchbar machen",
-   "text": "Der Ladesoftware-Anbieter Monta und Bosch Road Services haben eine strategische Partnerschaft geschlossen. Ziel ist es, die Reservierung von Ladepunkten für Elektro-Lkw in die bestehende Buchungsplattform von Bosch zu integrieren",
-   "url": "https://www.electrive.net/2026/12/09/monta-bosch-lkw-ladepunkte-buchbar/",
-   "quelle": "electrive",
-   "datum": "2026-12-09T13:30+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Chinas Automarkt hofft 2027 auf leichte Markterholung",
-   "text": "Der chinesische Branchenverband PCA rechnet für das kommende Jahr mit einem leichten Plus bei den Autoverkäufen. Basis ist jedoch das schwache aktuelle Jahr.",
-   "url": "https://www.kfz-betrieb.vogel.de/chinas-automarkt-hofft-2027-auf-leichte-markterholung-a-9e3b23582211f0d852365ad6a645ae73/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-09T13:12+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Elektrischer AMG C 53 startet ab 81.991 Euro mit bis zu 666 Kilometern Reichweite",
-   "text": "Der neue Mercedes-AMG C 53 4Matic fährt rein elektrisch und ist mit zwei E-Motoren ausgestattet, die zusammen bis zu 500 kW mit einer WLTP-Reichweite von bis zu 666 Kilometern bieten. Mit simulierten Schaltvorgängen und einem künstlichen Sechszylinder-Sound …",
-   "url": "https://www.electrive.net/2026/12/09/elektrischer-amg-c-53-startet-ab-81-991-euro-mit-bis-zu-666-kilometern-reichweite/",
-   "quelle": "electrive",
-   "datum": "2026-12-09T13:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Elektroauto-Neuzulassungen 2026: Tesla Model Y überholt Skoda Elroq nach elf Monaten",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlN4eTNFTkJneHA4azAyVFVadXZPaFBWMmdmZGlGel9PVmQzT0N1RjVjU21rWHNidUgtY1JueWNvZGVyZXVaZUxNTlhNZ1UxMGlFWXpCQXJpUzlhUXpyanRyS3JiRVdDUDl5eWQySTR0dTUzS05rLVN6My1YZS1HQlZPZmswQXVSbjBwNHBJT2I?oc=5",
-   "quelle": "InsideEVs.de",
-   "datum": "2026-12-09T12:47+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Überraschung in der Zulassungsstatistik November 2026",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdENfS011WVE4Y1MwaHFqWG1YTVpWbVpkVEMtTXV1YzR0MGVzX2Z6czRqcVRhNFZ0WDlONUVHX1h5dlUzdWZuclRIQWozU0t3MHdGM3FKY1pTY2ZqUnFpQUtoM2NITG1nX2NIZGk3dVh2M18wbnRhZTkzR1ZfSFRWWDFiYjJPN041TXdpdE5EbEdhY2x4ZWpDNUpDbzRhME1Oc29Wakg4bDczVmoya1ZkQndZdG9Kcm5jQ3dua0I3LUxycWNPMUE?oc=5",
-   "quelle": "Autobild.de",
-   "datum": "2026-12-09T12:19+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Tesla verliert Leiter der Batterieproduktion",
-   "text": "Der für die Batterieproduktion bei Tesla zuständige Manager Bonne Eggleston hat den US-Elektroautobauer offenbar verlassen. Zuletzt verantwortete er die Fertigung der 4680-Zellen. Der Personalabgang erfolgt zu einem Zeitpunkt, an dem Tesla seine eigene …",
-   "url": "https://www.electrive.net/2026/12/09/tesla-kein-leiter-batterieproduktion/",
-   "quelle": "electrive",
-   "datum": "2026-12-09T12:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Volkswagen korrigiert Prognose erneut",
-   "text": "Der Verkauf des Motorenbauers Everllence spült wohl noch in diesem Jahr Milliarden in die VW-Kassen. Die kann der Konzern an anderer Stelle gut gebrauchen: Denn beim Stellenabbau ist Tempo angesagt.",
-   "url": "https://www.kfz-betrieb.vogel.de/volkswagen-korrigiert-prognose-erneut-a-5797c00a544173f538efc944d73ef0b0/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-09T11:47+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Autokrise: Deutscher Weltmarktführer kürzt Arbeitszeit und Gehalt",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFFnNnRGTGFRZmc4Tk5hN0FjbGRvZHRESFFzd0Z0eFRibEQ1RlRRQzNNS1FQWVdQNjc1XzQwRmdDWExXaGRWanNyYVRxVDgyRDZqekIxWllpeEVDTHlrUy1yVTZHQ1VwenNjX2ozNnJIbk0tZ3N3b21Zam9aeENray03Ym4wS3ZPRjZ2VGJ0MUs4RGVqTUpOZkk0R2t3OUhpczFCRTdTUzVUMVliVFQ1QzZYSHhMaTBxVzF0VDJ3bHNLVEtWUGctZGpZbmdhdkVKSVMwUTNPcFQ5OEk?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-09T11:39+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Regionalbus Leipzig startet mit neun eCitaro und neuem E-Bus-Depot",
-   "text": "Die Regionalbus Leipzig GmbH hat in Zwenkau südlich von Leipzig ihr neues Depot für Elektrobusse eröffnet. Daimler Buses hat als Generalunternehmer die Ladeinfrastruktur errichtet und den Einstieg in die elektrische Flotte begleitet.",
-   "url": "https://www.electrive.net/2026/12/09/regionalbus-leipzig-startet-mit-neun-ecitaro-und-neuem-e-bus-depot/",
-   "quelle": "electrive",
-   "datum": "2026-12-09T11:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "VW: Volkswagen bietet Mitarbeitenden bis zu 50.000 Euro extra für schnellen Abgang",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV280cmZkVHBKcGtkR1hvRXpPSmNmOTU5by1xSFc4VTZnY3czWE4xV2tqODkyUVpxTlJJNTJQc2JLRk1OcjdpcG5fUHRVRlZRZGFjYUtwZzc5c0pZejU3ODZXbkpOUWVfa1pEZUN6ei1Vd25VaWZlaDQ0SWd2YUFadXUxWDZJTUlySi1MSHFTQzJQd1B5MHVlTUpidFZ4aVI3dGdXZHdmOXZ3MjNHU3Y1U0p0YXZoRGJvWW1EMnB0SEJfUEZZVGplaC1NQTlPRTIwd2VHT0h5QnRmZ1o1NHREUFgtai1BMUdPZVppMA?oc=5",
-   "quelle": "Spiegel",
-   "datum": "2026-12-09T11:29+00:00",
-   "kat": "hersteller"
   },
   {
    "titel": "Audi: IG Metall sieht bis zu 12.500 weitere Stellen bedroht",
