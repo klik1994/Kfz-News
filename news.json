@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T10:44+00:00",
+ "stand": "2026-12-20T10:48+00:00",
  "quellen": [
   {
    "name": "kfz-betrieb",
@@ -19,7 +19,7 @@
   {
    "name": "Google News: Kfz-Gewerbe",
    "ok": true,
-   "anzahl": 13
+   "anzahl": 14
   },
   {
    "name": "Google News: Autoindustrie",
@@ -34,15 +34,127 @@
   {
    "name": "Google News: Hochvolt & Diagnose",
    "ok": true,
-   "anzahl": 5
+   "anzahl": 4
   },
   {
    "name": "Google News: Kfz-Ausbildung",
    "ok": true,
-   "anzahl": 9
+   "anzahl": 10
   }
  ],
  "meldungen": [
+  {
+   "titel": "Elektrische Mercedes C-Klasse im Test: 510 km Reichweite im Winter",
+   "text": "Die elektrische C-Klasse als C 400 4MATIC mit 360 kW Leistung fährt flüsterleise, federt mit Luftfahrwerk wie ein Auto der Oberklasse und lädt in 22 Minuten von zehn auf 80 Prozent. Wer alle Annehmlichkeiten haben möchte, die sie im Test so angenehm gemacht …",
+   "url": "https://www.electrive.net/2026/12/20/elektrische-mercedes-c-klasse-im-test-neuer-massstab-in-der-mittelklasse/",
+   "quelle": "electrive",
+   "datum": "2026-12-20T10:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Automobilindustrie: Tesla will Tausende neue Mitarbeiter für Werksausbau einstellen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbklrSDNaSDVEMm1xRXZJRXI5aEUtbl84eW5UOUdac3pkUlNGSFBuV0xGMWJOTlVoczVfLW1qWl92RHRWa1BKQ3NIUjdFdDM3RVU1MXp3aUJ4MU5fMlFpM0dZa0Z0ZmI1b1VUT01IR3UtMVo3X0tqblc0TVd5OEpObFk4ZWV2NXROSnJIUEduQk8yVkZmNk9lNlhscm5JVmNKVkJUMl96R3NCZ2NqQ3c?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-20T08:30+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Elektro-Offensive in Augsburg: So sollen bald Hunderte neue Ladesäulen entstehen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVGg4b2lMMXl0eHRPSldNeEg0N0YwRGIxOVpBTlU0LVdoY1B6d1E4QnlXMnhoUHBJY005RGNEYzVoQ01LVkg4T0pzWjZfYW9sYVV2YXBwd2doWXU0OXV5Wkxjb3pDc0JfV3ZqUU1kb1JnZGZ5U2o4R19iOUkzN09LbVZFZ0lwUHF0SzQ0MWQ0TFRMWkdCTktlZmRmdUlqaDdWZnJVQTczN2VmbndDRmR1bnNsSm10YmUyd01sRnZfZzRGbVFhVURjRVlvb3VQblowWmFXeWJjclZqRlBvcUhEXzI0TzRzWjRSSnNB?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-20T07:49+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "EU lockert Verbrennerverbot – die Autoindustrie bleibt trotzdem unter massivem Druck",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3RrdC1HYUsxWTdJeElxb3dZYmk3NUJZRFQ1RmZmcnlyNVlOOVE5bmlCb0tQbHQ5V3lmendYV1RkcnVYeTBfSkkyaU8tMUY0YlVsd3duU0twSWNrWHRTQ3pEWU1pVUc3OTJTNnJINlp0OUFrZU1WWk5rRzBETkJHb252MzNIeU1JUnJRTUlyNFFUYTI1Mld2MFZYNG8xV3QxM0FfMGQxRHlyNUpaOWNqRVZ1blNoS3M?oc=5",
+   "quelle": "Blackout News",
+   "datum": "2026-12-20T07:02+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Unternehmenschef Huettl zur Krise der Autobranche: \"Opel ist weitgehend wetterfest\"",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1FqVG40N0xXdjFrdVNBd19lcjBkQzJEaEM0TndOMUFiRGRObzJLYUk0Y2lhOFpRVFAtMVYwZHAwNGU1cUFNdUdrREdWcFN1aExMcUQtRFBheEhxcG42aVlUeE1pbkZuNzktSHk4c2pkWmdFSFppSkFMOE5DejQyRlVkNGlwekxRR3d2NnFMWjBLcjNmR25sUTlCbXd5SHFHSGV4SVd2X2RMVlU5MFpQeUxkX3RpSXVBT2VtazJZTUhhdlNNZ2pLUGFJU1RkSjFncHFHVEIyU3l4dw?oc=5",
+   "quelle": "hessenschau.de",
+   "datum": "2026-12-20T06:21+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "E-Mobilität im Praxis-Test: Wie gut ist das Ladenetz ausgebaut?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczk0dGUzT1pQTXMzM29VR2xRTmpUSGhTNzJiTXpnbEE3WmhXbGlBMDUzelJra0ZMOHRQN0prS0RZTEt1ejVab0xXdjRsWVRJXzBJTS1XQ05xdGI4Z3dxRXlrVVFIUnRqQnF4U1NzdF9RaTR5SjA1YTUwUktJeW5tYmhvWGN4MFlKTUpVQTl6bDZoUWJWUjJTRkFITmY5anlGdWt4aVctWnNtVVJoNFI0RDJROVZCMk9SN0ZTdFVKWQ?oc=5",
+   "quelle": "Südkurier",
+   "datum": "2026-12-20T03:15+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Neuwagenkauf im Regel-Chaos: Was die Lockerung beim Verbrenner-Aus jetzt für Autofahrer bedeutet",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGpwU0NndVE4S21fU2xzLUUydWhxLUxVQUhJRkl4M1lFUy13dXloZ2ZwcWRlalFIZnhVZTZ6M2pndTU2ZTlVZ2RfTFdCcjVCSGJ3LTZvcFhJbUc1UUpHZWV1Y0NmaEtNTElSQUY2OHE0YTRxQ2NGMElrQTZGNWVPNXd1SnJGRGVEekYwWkduRnhvU01Wb0FzazRqeWFpZldRZXR6Vjl6QjRJeEFpUWRZdmV0bUptZ0RO?oc=5",
+   "quelle": "Merkur.de",
+   "datum": "2026-12-19T20:16+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Aushöhlung des Datenschutzes: Bundestag beschließt Vorratsdatenspeicherung",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUFzWEtFNGR2SkxocmNwWTRwUEo2Vm02VFR6WTBDakY1T2pLc1pyZlpPd0dPNGdGZDdDVjNsclNWTXFfcy1tQXZNczVmT3RmVzFBakRnb0d2cHVvS3dDVHF1QkQxS2U2ZTdCaE1NSFVtUHFQQnhtRUFMV0lqWUc3UHRkczBULUtYa2dJdTZwZzdROU82Ukd6S3RZYXBMWU5tcVJobUVUb2V1aHBZc2R0bGoyQ3E4UQ?oc=5",
+   "quelle": "Perspektive Online",
+   "datum": "2026-12-19T16:15+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Experte erklärt: So laden Sie Ihr Auto problemlos bei der Arbeit oder zu Hause",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZWpZc05ISE1scFo2YS1zS0ROODVHdk1EUU1GT1BPeUVnTDRfRzEwQTZER1FHdnYtRFBTVGdIZm9YZ3Zib2U4YmthYVA1OTZNNnA3Ykc2VXRFUy1JQ09xMXJkQUN4VWJqOEhub3BQM1Zmb3N6Wlg0Tld1LXJyVDc5QUJiZkVBMkVGZ09VRDR4eFZrLWhBUGQtNGtSV2FxWkxsbW5TRWJ4UmFOSGNtRGNLYmJFNG90TTRBUXJYU3hRakMtU3BRTWF3eTNWV2ZPVWw4UWdKQTlHSE84bGh1RndsZnJZemxrVjNZRVZsb29Sbw?oc=5",
+   "quelle": "CHIP",
+   "datum": "2026-12-19T15:50+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Moody's senkt Ausblick für Volkswagen auf negativ",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObG4zREJyUnkyYVpEVE1HeE9ieFRjS2ZBY0VLc09pYjNSODdZc0J5NXgxM3FzUzR5WWR5RU82T1hlem9na0RMaEVhckI5cUpFa19CWkJhWFQ5Q2ZkWG9DTDFPcDJEZmd6MXFJcGoySWpLV2VpVklSUjU3ZzFxTm1vQVRaSVBBdFJfbDlCS2RsZjliaWlWajRIMXNSQ3pZVFFHWUZGaWNSRkhwUkZqWHFmY1Nn?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-19T15:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Alle 90 Sekunden ein E-Lkw bei DHL – wie bleibt da Zeit zum Laden?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVNaMFRzOWJYQ2VRMHV4UVpiN1hncnJQWW4ySzljQkM5ZWxpR3QwdF9wejVvYS1hdlU5bndJSUFXQlhBMU9LVDdNMWJaMU52NXc5RnZGeUtfWUo0R0lSdGJwYlBmQzJZUmhEUldDTFM3dy1kMTh4cnhpMDZfTVZWN3VsY2tRYmpiM0xhU1dVc2lkOE5jRVVQUjJQQ3NjbXExeDNVanNzM19aWE1sR0E1NFlB?oc=5",
+   "quelle": "Auto Motor und Sport",
+   "datum": "2026-12-19T12:55+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Spezialkontrollen in einer Kfz-Werkstatt: Umweltverstöße aufgedeckt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTd2eW02UWpudUhNV2tSMUFXOF9ydHNMQmdaak1iUFdpb2YtQXk1THFJejVKbWZ2dG45dk1kREV6Q1NFV1luWTA3TWx5VnBlWHF1bnliejBFbFZVV2Frc0tzYm5DREdFVzU2RGJ1YUpaVm4yVjdhUGhNVkpKUmxSQ05xejJEbTdoWWpqQVFiV1RCN2NfSnd1b29kVUJiYUlCUlh2QnVsZmxRX003YzdzWGRGSy1fR2VrcVhiWNIBsgFBVV95cUxQTHVSN202alZQZHhNLTN4T2EwZkp0UDZrcUt5NVFmRjNZeGJRYmxmb00yX2JGTFowc1hweHNHd1N2a1owYWZKeFBxelA4a2tLR2lYRTN1OWRYRGJKa3hueUFQdWFwUUlBYlJfZmRlbnctLTltSS1aUnhQZDVEZUl5T1RIU0pwYkZ2R1NUbmtJdndCTnhVTjM4NGtDYjh0bG5YS2FxbmM1VGlLbmFxMDh5cWJR?oc=5",
+   "quelle": "Il Mattino",
+   "datum": "2026-12-19T11:43+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "VW-Chef hielt Cupra für verrückt: Heute ist die Marke ein Erfolg",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2c3RHhLbE00U0RRVEh1RXd0bXdSNkZoTTdfYW9xczdiVnY1enlVUklnYWdlOFA4VGdKdDE2aDdFWmZyNmx3bG5oVGwyNkFvUUllLU9sakIyS2taSXdzZ193VXlqajVNNlhoMVJHbFB4dkVlVVZqZVdMWGoydDM5SjhNV0pJTklBM3hoU0Ffdkdtck85X1FxaUh6UXh5S3dhNzVoOGpROHFyTWhJVEYwZ3JES1p0ZzA?oc=5",
+   "quelle": "Deutsche Wirtschaftsnachrichten",
+   "datum": "2026-12-19T11:27+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "DHL: Warum die Elektrifizierung von 100.000 Lkw so schwierig ist",
+   "text": "Wiebke Große von der DHL Group machte bei electrive LIVE deutlich, woran die Elektrifizierung des Güterverkehrs derzeit vor allem hängt: Nicht die E-Lkw allein, die heute laut Große \"technisch ausgereift\" sind, entscheiden über den Erfolg, sondern auch …",
+   "url": "https://www.electrive.net/2026/12/19/dhl-elektro-lkw-vortrag/",
+   "quelle": "electrive",
+   "datum": "2026-12-19T11:00+00:00",
+   "kat": "sonst"
+  },
   {
    "titel": "DSW21 beschafft 41 weitere Elektrobusse für Dortmund",
    "text": "Der Dortmunder Verkehrsbetrieb DSW21 ordert 41 weitere E-Busse und erhöht seinen Bestand an Elektrofahrzeugen auf diese Weise perspektivisch auf 78 Einheiten. Das Management kritisiert dabei die zusammengestrichenen Fördermittel des Bundes. Parallel bereitet …",
@@ -56,7 +168,7 @@
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS3cwRTlaWHlrV2V4cnVQSmR6N3JsTTJxQVdLb1FWNElMN2kyeTFwZ2RVeU0yM3NxSHc1bnpGUTBUSUh1bnFfRGlwcXhfOTVQb0Q3ZUhYWEV6b0FBcUlEcEVRancycG05RnVYOE1OaXJlTnBiLWh2eUsybzVqX3BiRUVXSG5SVF9DVDlqZmFQb0pUR1BvdDhYb0VRMEVaMGNLV2dMQ3NqSGNybU5QNWc?oc=5",
    "quelle": "Auto Motor und Sport",
-   "datum": "2026-12-19T09:06+00:00",
+   "datum": "2026-12-19T09:10+00:00",
    "kat": "hersteller"
   },
   {
@@ -84,17 +196,25 @@
    "kat": "markt"
   },
   {
-   "titel": "E-Mobilität im Praxis-Test: Wie gut ist das Ladenetz ausgebaut?",
+   "titel": "Autoindustrie verliert jeden Monat 4.000 Jobs: Nürnberger Arbeitsmarktforscher warnt vor Deindustrialisierung",
    "text": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHlkMmJLZnA0c25CbVFDWWpENzAzaUJLRXo3WWZTTVdjYk5oRVB4OWh2b2Y1NVVYVEwxeC03UmJpcTRyRGpqd3VidDBKRWZTSGt1YlpPemdEaGllWjJINnhpaE1sLUpWcWN6eWtaa1d3NmdNNkVlcC1XZWM2VTBVbTRPMWJrMnRRN2lnelgtZ2UwS3F0aU9OdDhMbkw1TzUyc0RWc1JIZzM5clBwS3RHUTVDRmU1WW5tRG1UUjFBTQ?oc=5",
-   "quelle": "Südkurier",
-   "datum": "2026-12-19T03:16+00:00",
-   "kat": "markt"
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlTy1hbWVPakxubFlZTGR4QlRRX2tWZGhhdTBkM1FRaUdzcVI5Skd5aVF1MDFYS3FfQm45OGcwS01WSlpFdWpaRnN1NlJoUFJxc3UzZ3dvRnE2OWVHOTR3bXBNYVNUZVd5ek1lV0UzcEZzUkZja1dsZFFJMVA?oc=5",
+   "quelle": "Franken Fernsehen",
+   "datum": "2026-12-18T23:12+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Proteste in elf europäischen Städten fordern Freilassung des Journalisten Ahmet Polad",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0oxUHlRSWM2Zmlwb0tzMDBwN0hCVzFGZlBfd1pNcXJ2QzN6TmlzVFJ1WG52VTZXSF91SC1ybG03a2VSRThNZk1HQ2MzOHA3N0VGRWJDRDZkNXI3V1ZEemEzZ2laRzUxQk5KSmpUYTYyX2xrelFUX0RVaHpWN1JILWhwWk9waTdORDR1alFlQk44YThzUnk1ZjVhbVk2VXA1a3JlN0xFMEtvbmgtNm5ocE1wam16bjVHbTJuMk1kbFlVWDVwVEE?oc=5",
+   "quelle": "Perspektive Online",
+   "datum": "2026-12-18T18:30+00:00",
+   "kat": "hersteller"
   },
   {
    "titel": "Streit um die Ausgetaltung: Der Verbrenner-Streit zeigt Europas Misere",
    "text": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnozRzZISHZlRUZHcWZRS21TZDRicW1kbGNwcHNNQmpCUzhDa0hTTXRYcmVUdmdQSHc4U0VRbXF3VkViMXNMRzdnUlR6Zjg1R3lUS3R0SlI4VTlaWVJOaElFSGJ6SWl6TkRRN3lTaVVUZzBGY3FiMFZ3eF9TY0tlb25NSFBYeHU0Si1OZ3YtbFBfdzMxY3hkSTRrRzY5TkxBZXg0LThVcWphMTRyeTJ5bWFGZmdGUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbWN2R19rbVpGREhMTVYyUURsZHZfSS05X3NyMDZicXZEcmFrb2VtM0NtTVI0OE4zWHM4UGRHcTNodHE2amw1V1JQZXZLUGJpTHAyTjZybFV4UTEtVDZSbk5nNkZCWlhzLS1oQ1RnMWJaTWhBeC1uZkR6TjJCY0RHMmotTmNYdzlmaVNqZy1mWnhkMXY0YVg4MWFQRUlKWXBkS3NpX2VCQTAyLXFXNjNtaEVkU1FDck44MkE?oc=5",
    "quelle": "RP Online",
    "datum": "2026-12-18T17:31+00:00",
    "kat": "politik"
@@ -892,20 +1012,20 @@
    "kat": "markt"
   },
   {
-   "titel": "ACEA: Pkw-Bestand in der EU war 2025 zu 2,9 Prozent elektrisch",
-   "text": "Der europäische Herstellerverband ACEA hat einen neuen Bericht zum Fahrzeugbestand in der EU veröffentlicht. Im Jahr 2025 waren demnach 2,9 Prozent aller Pkw in der EU rein elektrisch. Auch zu Vans, Bussen und Lkw gibt es neue Zahlen. Klar ist: Auch wenn die …",
-   "url": "https://www.electrive.net/2026/12/17/acea-pkw-bestand-in-der-eu-war-2025-zu-29-prozent-elektrisch/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T08:13+00:00",
-   "kat": "politik"
-  },
-  {
    "titel": "An der A7: EnBW eröffnet ersten Megawatt-Ladepark für E-Lkw",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDlQb3NUNThtVUVSSm9CSG1OSk1DQmhVeWFUOUJTVThvMWpvanM5NnhMWkZld2t0aVZkT0g4M0o2dHhFMEJXVEdoSF9sVlJHZU9YZm9Scnh1bVNhOFZCTzBpdTVWaWFWdnVDWllObk1zTU1CcmxYR2VOSnptY0lsc3dZNHZveF9lN1ZqOWxyV0I1UVdGcDNIdDBR?oc=5",
    "quelle": "Logistra.de",
    "datum": "2026-12-17T08:13+00:00",
    "kat": "markt"
+  },
+  {
+   "titel": "ACEA: Pkw-Bestand in der EU war 2025 zu 2,9 Prozent elektrisch",
+   "text": "Der europäische Herstellerverband ACEA hat einen neuen Bericht zum Fahrzeugbestand in der EU veröffentlicht. Im Jahr 2025 waren demnach 2,9 Prozent aller Pkw in der EU rein elektrisch. Auch zu Vans, Bussen und Lkw gibt es neue Zahlen. Klar ist: Auch wenn die …",
+   "url": "https://www.electrive.net/2026/12/17/acea-pkw-bestand-in-der-eu-war-2025-zu-29-prozent-elektrisch/",
+   "quelle": "electrive",
+   "datum": "2026-12-17T08:13+00:00",
+   "kat": "politik"
   },
   {
    "titel": "EnBW: Erster öffentlicher Megawatt-Ladepark für E-Lkw an der A7",
@@ -1033,126 +1153,6 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNW4tTEx0Ym5PdGRLQ3hBY2NrakhlTjFKbmxfNGdiZ05ZdTI2bEhQWDhqNDY2aEItYXpyc25fSzJpNHItNVZiLVdWLTF6VWZtZkM1SU9qZ3NpVEZxYlhDUEl0eHU2d2p1MC1KTXdGbnpTc0tyZkc2eVljVVFnX1pQbi1RRERITmQ5V3B6dG55MWw1QmF1QmR6TzZaT2hKTUMzbFF3bUlDZjZDc1dQYmg4dGNzNHRhRHU3MVhoZEpQbERUeklaSzZMNVQzODM4ZzZ6QUlHUjFiTVY2Y0ZtSFFMNzh5cVBpNXNQ?oc=5",
    "quelle": "FinanzNachrichten.de",
    "datum": "2026-12-16T16:23+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "„Mutter aller Deals“ – EU unterzeichnet Freihandelsabkommen mit Indien",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX0xvU0gyOE5DN3RiTkVhYTRHWllSRzd0aU9Qb0tHTWM4LWtVTGtmS252MGNuMjFWRjBmRmUxTWxkVDR0VE9jZ1gxNGZ1QlpNQjFZUkM3Z2huelNYU0VfamktMzFkRzMxWXVVUDFKSXI5LUp3M2VtNi0yTEZ4ZkhCcEdWNXZDNjhNWks5S2hFeG5wUzhSVXE3NWNDbVBEbWthQS1xNzIxaENWYm1JRmRYY0RtbWxmZDR2X3RFZUFsSTIxLU1JTnRKYnpFM3NhYVVLMnFLMklfdnpmbHRvOEZSNkNyeDB6Ri05RmNj?oc=5",
-   "quelle": "Stuttgarter Nachrichten",
-   "datum": "2026-12-16T16:22+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Verbrenner-Aus besiegelt? Warum die Autoindustrie nicht jubelt",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjZhVTg1QmlDOFY2TUsxVFMtU1VxY0E1anhLajNaRlp4WXU5NEdtVVA3VzdzNEVJWjhoU3VXYXVRZGpkbDA3a2k4eWN4UXNiMklsYXN5cUUyYUkzakw4YzU5WHpnbWlCQmJneHczaU9yaTYwbWthalJIU3hMaFJwenlGcjFmT0FJN1ljbEQ0eUJwX0hCRlhONjRXX2stOXAwajd3QzdpdlQzV3VoeGV3?oc=5",
-   "quelle": "Berliner Zeitung",
-   "datum": "2026-12-16T16:20+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Saab-Halter müssen ohne Kostenübernahme in die Werkstatt",
-   "text": "Derzeit bekommen Halter eines 9-3 und 9-5 der Baujahre 2005 bis 2014 Post vom KBA. Flensburg gibt ihnen bis Ende Juni 2027 Zeit, einen evtl. verbauten japanischen Fahrerairbag austauschen zu lassen. Auf die Halter kommt einiges zu!",
-   "url": "https://www.kfz-betrieb.vogel.de/saab-halter-muessen-ohne-kostenuebernahme-in-die-werkstatt-a-8d196bcef553223fb5f0f875f18b942b/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T16:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "VW, BMW und Mercedes: Europas Autoindustrie kämpft um ihre Zukunft",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkVlLWlnenFYYWJGOXZjREN3aGNKVW56UmFESDVmcWR4WGFBNjJ5YXNxcnA2QXJYcGU5RnNBWDlhNE1VS2FkcHZDYzNiakllYjJIbFhmdkxyOUcyYzllUHhteHFrRjBBbFpTMm1BTU9pZXVJMkFKeFN5T0UxR192T1JFSmJ4Wlg4WHI5ZXRGTlhKcGNfVnJ4ZXd4T09WYUlnd1dtSm0yQ0xTam5welNpVjBCSDhCVFUtdXRXQTZyc2U?oc=5",
-   "quelle": "wallstreetONLINE",
-   "datum": "2026-12-16T16:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Porsche-Holding-Chef erwartet \"ordentlichen Preiskampf\" in Österreich",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdU8xVmo0eEhjLXBsT3ZWYkxsMkx2U2gwd2R4LTZBQmVUd1VqZWZGcEVfMlpRQ3BQRlhMLW1udmw4SnVlNFg4N1U4dzFaLUtVcHNpbVJvb3RJZmtTT05oV0F1aGExcHQ1MU5jUmE5SFBIMTBZOHJmTmJBcHFQMDFZdFlBMzAzanNsaDhOOWNqczUyeFU5SlhvaTh4REpuVklVYS1NYUZnTFZrd0JNWEw1dDNZdWkzdw?oc=5",
-   "quelle": "derStandard.de",
-   "datum": "2026-12-16T15:52+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "ZDK begrüßt digitalen Fortschritt: Führerschein aufs Handy",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONktReE96ckNyTnh0RmFkWlQxUnZlRWwzS2h6djgyU3VWbUU4eW1kdXVGbkNQeWRxM3Myd1RGclo5eDZTSHRSUUNjb3Zxd0otbm8yU09wOV94SW9xckdhM25CejgwOFJrRktnRnQ1YUJmaW1Lc0FJM0dtOU0xVW1IbHhPUE1aek5yOWw3STI1Vk1peVNUNnlxbW92TkhLZVlFUFY2UkVhVWNKNTFnbTFLakRRRnU4dV83VVlYSUh3RWN0MENOQVJlV055VzhrczJ2RkZuQUxWLTNuSjNXU3J1UmtR?oc=5",
-   "quelle": "lifePR",
-   "datum": "2026-12-16T15:40+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Händlerrendite fällt unter 1,0 Prozent",
-   "text": "Die Lage ist problematisch: Vor dem Jahreswechsel liegt die Umsatzrendite im Autohandel in Deutschland durchschnittlich bei 0,9 Prozent. Steuer- und Wirtschaftsexperten warnen Händler vor Eigenkapitalverzehr – und raten Geschäftsleitungen zu schnellem Handeln.",
-   "url": "https://www.kfz-betrieb.vogel.de/haendlerrendite-faellt-unter-10-prozent-a-d3ee747c4bf7d033c98511c724194428/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T15:39+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "“Elektromobilität wächst, die Politik bremst”",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGtoNk5CekNEV0s3YW1zbmhwQkZtWmlZRlJUeWppeENvcURINHpra2U3LUpoQllRazZLcXJ4Z09fa3RfSFFYaHQxcjNoWEo5WXpRaDhZaDVtYWYyTzRWZXFJZndwanFZUzZKejZlOWdmaUlDWFpuQ2hvSHFqMGpVek1MRGhIc3Ji?oc=5",
-   "quelle": "Südtirol News",
-   "datum": "2026-12-16T15:36+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Kempower streicht jede zehnte Stelle",
-   "text": "Der finnische Ladegerätehersteller Kempower hat seine im November angekündigten Verhandlungen zur Firmenumstrukturierung abgeschlossen. Als Ergebnis werden weltweit etwa 90 Stellen abgebaut, darunter 60 in Finnland. Das sind rund zehn Prozent der …",
-   "url": "https://www.electrive.net/2026/12/16/kempower-streicht-jede-zehnte-stelle/",
-   "quelle": "electrive",
-   "datum": "2026-12-16T15:30+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Gewerbekunden sind zurückhaltend, aber zunehmend elektrisch",
-   "text": "Zwei ganz unterschiedliche Marktsegmente treiben derzeit den Neuwagenmarkt: die Privatkunden und die Vermieter. Im gewerblichen Bereich bleibt der konjunkturelle Zündfunke weiterhin aus.",
-   "url": "https://www.kfz-betrieb.vogel.de/gewerbekunden-sind-zurueckhaltend-aber-zunehmend-elektrisch-a-e80fd91bc4c287daf3883c3c7e0b07de/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T15:11+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Microlino-Hersteller plant flexiblen Feldweg-Stromer",
-   "text": "Mit dem Microverdi will das Schweizer Unternehmen Micro ein neues Leichtfahrzeug in SUV-Form bringen. Geplant sind Versionen mit 45 und 90 km/h, Reichweiten von rund 100 bis 200 Kilometern. Sogar eine Allradversion könnte es geben. Jetzt braucht es aber …",
-   "url": "https://www.kfz-betrieb.vogel.de/microlino-hersteller-plant-flexiblen-feldweg-stromer-a-e0ccf06fbee865d5843f1eda4b055c40/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T15:06+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Neues Unternehmen für die Kreislaufwirtschaft",
-   "text": "Der Ingolstädter Hersteller setzt bei seiner Nachhaltigkeitsstrategie auf das Prinzip der Kreislaufwirtschaft. Mit einer neu ausgegründeten Tochter soll dieser Bereich nun als eigenes Geschäftsmodell erschlossen werden.",
-   "url": "https://www.kfz-betrieb.vogel.de/neues-unternehmen-fuer-die-kreislaufwirtschaft-a-26f2b229b0564693cff15e175f8ea2bf/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T14:44+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "Neue Leitung im Aftermarket-Vertrieb bei NTN Europe",
-   "text": "Seit November 2026 leitet Axel Zarges den Vertriebsbereich Automotive Aftermarket bei NTN Europe. Er bringt Erfahrungen aus mehreren Stationen in der Automobilbranche mit.",
-   "url": "https://www.kfz-betrieb.vogel.de/neue-leitung-im-aftermarket-vertrieb-bei-ntn-europe-a-d3ecd0c158e670f8416345913885eea2/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T14:42+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Kälteschutz zur Miete",
-   "text": "Niedrige Temperaturen und raue Witterung verlangen im Arbeitsalltag nach Schutzkleidung gegen Wind und Wetter. Mit der Winterkollektion von Strauss stellt die DBL die passende Ausstattung bereit, um Beschäftigte durch die kalte Jahreszeit zu begleiten.",
-   "url": "https://www.kfz-betrieb.vogel.de/kaelteschutz-zur-miete-a-efa9ed33b9583b56ccdd236fa41bc889/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-16T14:39+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "BMW drosselt Ladeleistung bei iX3 und iX5",
-   "text": "Bei den neuen Elektromodellen BMW iX3 und iX5 kann die Ladeleistung nach wiederholtem Schnellladen deutlich sinken, um die Batterie vor vorzeitiger Alterung zu schützen. Eine Verbraucherkanzlei hinterfragt nun, ob Käufer ausreichend über diese Einschränkungen …",
-   "url": "https://www.electrive.net/2026/12/16/bmw-drosselt-ladeleistung-ix3-ix5/",
-   "quelle": "electrive",
-   "datum": "2026-12-16T14:30+00:00",
    "kat": "hersteller"
   },
   {
