@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T12:56+00:00",
+ "stand": "2026-12-22T12:40+00:00",
  "quellen": [
   {
    "name": "kfz-betrieb",
@@ -19,7 +19,7 @@
   {
    "name": "Google News: Kfz-Gewerbe",
    "ok": true,
-   "anzahl": 11
+   "anzahl": 15
   },
   {
    "name": "Google News: Autoindustrie",
@@ -34,15 +34,495 @@
   {
    "name": "Google News: Hochvolt & Diagnose",
    "ok": true,
-   "anzahl": 4
+   "anzahl": 6
   },
   {
    "name": "Google News: Kfz-Ausbildung",
    "ok": true,
-   "anzahl": 11
+   "anzahl": 14
   }
  ],
  "meldungen": [
+  {
+   "titel": "Ulm und Neu-Ulm starten mit 74 Elektrobussen ins neue Jahr",
+   "text": "Daimler Buses hat die Auslieferung von 37 Elektrobussen an die Stadtwerke Ulm/Neu-Ulm (SWU) abgeschlossen. Zusammen mit den Fahrzeugen aus einer früheren Bestellung und denen des Subunternehmers Bayer stehen ab Januar 2027 insgesamt 74 Mercedes-Benz eCitaro …",
+   "url": "https://www.electrive.net/2026/12/22/ulm-und-neu-ulm-startet-74-e-busse/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T12:30+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Brandgefahr: Jaguar I-Pace erhält Akku-Sperre für Laden über 90 Prozent",
+   "text": "Jaguar Land Rover hat tausende I-Pace-Fahrer darüber informiert, dass die nutzbare Kapazität ihrer E-Auto-Batterie dauerhaft eingeschränkt werden muss. Der Grund ist eine Brandgefahr, wenn der Akku über 90 Prozent aufgeladen wird. Für manche I-Pace-Besitzer …",
+   "url": "https://www.electrive.net/2026/12/22/brandgefahr-jaguar-i-pace-erhaelt-akku-sperre-fuer-laden-ueber-90-prozent/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T12:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Bundesrat beschließt Neuregelungen für Auto und Verkehr",
+   "text": "Kurz vor Jahresschluss hat der Bundesrat noch einige wichtige politische Weichenstellungen gebilligt. Sie haben für die Kfz-Branche ab Anfang 2027 direkt oder indirekt Relevanz: Sonderrechte für E-Autos, den Spritpreisdeckel und die 12-Uhr-Regelung sowie die …",
+   "url": "https://www.kfz-betrieb.vogel.de/bundesrat-beschliesst-neuregelungen-fuer-auto-und-verkehr-a-0810c781a9ac67796eebb5869c60c321/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-22T11:56+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Marktanteil chinesischer Marken klettert auf über sieben Prozent",
+   "text": "Im November wies das KBA 18.900 Neuzulassungen chinesischer Pkw in Deutschland aus. Damit kletterte die Marktanteilskurve wieder nach oben und erreichte 7,2 Prozent. Vor allem Privatkunden schlugen zuletzt zu.",
+   "url": "https://www.kfz-betrieb.vogel.de/marktanteil-chinesischer-marken-klettert-auf-ueber-sieben-prozent-a-73ab27e4a45310df2dfda44120a74eb1/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-22T11:36+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Hamburg will bis 2030 weitere 280 E-Busse beschaffen",
+   "text": "Die Stadt Hamburg stellt rund 255 Millionen Euro aus dem Sondervermögen „Infrastruktur und Klimaneutralität“ des Bundes bereit, damit die ÖPNV-Betreiber Hamburger Hochbahn und VHH ihre Busflotten weiter elektrifizieren können. Konkret sollen mit den Mitteln …",
+   "url": "https://www.electrive.net/2026/12/22/hamburg-beschaft-280-elektrobusse/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T11:30+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Umweltminister Schneider erwartet anhaltenden E-Auto-Boom",
+   "text": "Die Nachfrage und die Auftragseingänge lassen eine anhaltend hohe Nachfrage nach Elektroautos erwarten. Auch der Bundesumweltminister sieht einen weiteren Hochlauf. Doch nun könnten die Fördermittel schneller als gedacht knapp werden.",
+   "url": "https://www.kfz-betrieb.vogel.de/umweltminister-schneider-erwartet-anhaltenden-e-auto-boom-a-7f35bfdd96ee3b8e7c31f2b7879f9037/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-22T11:06+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "EU und Großbritannien wenden Zölle vorerst ab",
+   "text": "Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
+   "url": "https://www.kfz-betrieb.vogel.de/eu-und-grossbritannien-wenden-zoelle-vorerst-ab-a-2b3476bbf036fb748ab83f6aa7502535/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-22T10:51+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "AUTOHAUS Jahresrückblick 2026 – Januar bis März",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVF9YWWFaV3NiVnI5VzdGYUdLajRrR3RjeWFITEJFMFhqSU13U1FvS0pUb1NDN1RCZnBObl9TVG5KeGZEWWRoWl9GZ3NVNXlfZVRtRVRVODVGX2lXaEc0dmZ0d194M0k0VTR3ZktodFZiSkcwX25QUzk2Ui1xU2g5Wm4zcjhTdVIyMGJDZUJmYkhOU1E?oc=5",
+   "quelle": "autohaus.de",
+   "datum": "2026-12-22T10:42+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "ACEA verzeichnet erstmals über 300.000 neue E-Autos auf Monatsbasis",
+   "text": "Für November meldet der europäische Herstellerverband EU-weit 305.625 neue Elektroautos. Über die Schwelle von 250.000 Einheiten ging es zuletzt schon häufiger. Aber im Vormonat kletterte die ACEA-Zulassungsstatistik erstmals auf über 300.000 Stromer. Die …",
+   "url": "https://www.electrive.net/2026/12/22/acea-verzeichnet-erstmals-ueber-300-000-neue-e-autos-auf-monatsbasis/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T10:30+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Autokrise bei Mercedes, Audi und VW: Heilbronner Experte fordert radikalere Schritte",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX05sT2txNjg3TGFzMkR4UDM1VG1pWGNUdTY5VnlZRnVMcERCVW5aTm1TNlEwLVhqd2h4THV1bjM2cENTZEFvbnZwU2J4eUJFZC1QdmlscGx3Vk1wU0ZsaDh2UlRhQl9jS0FaYm5jNFBrV0o5NEVqZGY4d3hYWUNuQXFMYlI1Yld4ajZjVFNhdHVsOG12ZmtsYVZfM2wyYVpsQmNmbGV2Q1k0dlU?oc=5",
+   "quelle": "Stimme",
+   "datum": "2026-12-22T10:19+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Bei Deutschlands Autobauern werden Jobs abgebaut, Tesla will tausende schaffen – wie geht das?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZDNaNGFYY2kyQ3VwWThvQlBtZjJQdDZuaEQ5UnBhS0g2YkZMRGlmU3VtWmpLV05oZDFKOHhhbW40YTN2YkhlY0pVWktTVHViTHNCUl83WVFDMjRpaDQ5dTVpRUEyMUlXbGdWcVZfd1p0cmtvMUFkTU5rQ3hQQkV2SWlfX1hJaF9VN2xuU3h0V2ZNelIweWtPNTVBM2dZQkFULU5Ca1NreDFEbktWcDQ2d0xmNTNaNFNKTjk2WEZsLWxkZWx5OGVEN1hoYkZvbF9HQUNR?oc=5",
+   "quelle": "Der Standard",
+   "datum": "2026-12-22T10:09+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "EU-Kommission genehmigt Toyotas Einstieg bei Cellcentric",
+   "text": "Die Europäische Kommission hat den Einstieg von Toyota beim Brennstoffzellen-Joint-Venture Cellcentric von Daimler Truck und der Volvo Group ohne Auflagen genehmigt. Künftig sollen alle drei Gesellschafter jeweils ein Drittel der Anteile halten. Der Abschluss …",
+   "url": "https://www.electrive.net/2026/12/22/eu-kommission-toyota-cellcentric/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T10:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Elektroautos 2026: Die Top-Marken bei den Neuzulassungen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWUzejVKYnpLamcxVy11M25HUDFvUkt4ZEo5cktENkI0YS00LVZsQVI5dHVadm93VzQxS183b3BuWlRWNFNldGNJYkVsRnM5ZVBpaW1jQnJKdHBYRjV5LUNMTk5nVV9LT3djMEJRcV9XRTNWZ2xFSG1XSVpRd2ZRMWYtUlJWNnhjbnoxMjRjQS0wTncwNmhmQVJLUGhUNzFL?oc=5",
+   "quelle": "Capital.de",
+   "datum": "2026-12-22T09:42+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "„Ich warte auf meine Batterien“: Renault-Chef verliert bei Verkor die Geduld",
+   "text": "Renault hat nach längerer Verzögerung die ersten Batteriezellen von Verkor erhalten. Jedoch lässt der Start der Serienproduktion in dessen neuer Fabrik in Dünkirchen weiter auf sich warten - und Renault-CEO François Provost verliert die Geduld: \"Ich warte auf …",
+   "url": "https://www.electrive.net/2026/12/22/enault-chef-verliert-geduld-verkor/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T09:30+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Werkstatt des Vertrauens: Blick auf die Aktion 2028 |",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGlidjYtUEx6OC1UZHZHVlpnNDZqcjhnNTJoQjFPUkxhTU16NnIzallNYW9sZGZVRkwwdVJTVTJaSWdkdzJ3WlZjVWpGUTY2R0N5MVVoMmV5NmEyZkNnWlBlQnRadFYzeWpxdE1rOGZCZkRtbUY4empkN3lfOXpjNTdGeU0tMllCdXJ2aQ?oc=5",
+   "quelle": "AUTO & Wirtschaft",
+   "datum": "2026-12-22T09:26+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "ZdK-Präsidentin bekräftigt Distanz zur AfD",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1RVZXBfb0t3QmJfY0swbUJSa2ZkaEgtNS1DWm5lZ1JhTW9yQ1lSUUd3V01PWDF1ZXQyM29paWdpcWxNNld3ZFh4LURia0s3TlMzS2NCS3RRSFROdDJNSC1sTUg5XzZmUW9QQ1FKLUVKYmEzdWZteDRka1VSaWZjczh2S3lWajlvODVXWFBwUzZ5c2RkZHo3R3czcno0Rm5xS090a1I0eGVFVjZ1UkE?oc=5",
+   "quelle": "Oldenburger Online Zeitung",
+   "datum": "2026-12-22T09:22+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "ZdK-Präsidentin bekräftigt Distanz zur AfD und schließt Rechtsextreme aus",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVks4RXlmb051WGk4UWhjd0c2UmZhcHlRVDB1U04xSVgzRmhjYVhrOTkxRW9sSExEZ1N1clRXQmJrN1VaS3lRZXZPSG12UDgzcU1DTHFlaERmTzA3QklxOHZEb05HRnlDeTZFdGhEYkVaNjdlbFp0dm5fajhpSVY0bmNQekVEUHdQMXMzeE5FS1h2ay1abmUwMHc1Z3JJZjh1N2pqeTJXd2tFWWptaTJ5N0d5MUlhMmYyUC1CUA?oc=5",
+   "quelle": "AD HOC NEWS",
+   "datum": "2026-12-22T09:21+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "BYD in Ungarn: Stahlauftrag für Linz, Millionenstrafen auf der Baustelle",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGRFUVVuRGRSZUc0dnJEaENQYjd6WnFPU0NEMlFJZ0JwVjdKQUE0QlF2bm1UNmFuNkhlcndfUXpfaS0xT01BdzFIUE1RNC1yQ1F4ZzhISTNfS1hIT0NtV0dQeXdoMjk4NkpKN2NpSDRqSkhEQzZ0YmRkd09qOVRBWHA5TGlmOGYyWGxWblZn?oc=5",
+   "quelle": "Industriemagazin",
+   "datum": "2026-12-22T09:17+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "E-Lkw für Jordan: MAN übergibt eTGL an ersten Kunden in Deutschland",
+   "text": "MAN Truck & Bus hat den vollelektrischen 12-Tonner MAN eTGL in Deutschland den ersten Kunden ausgeliefert. Die W. & L. Jordan GmbH setzt das Fahrzeug als ersten Elektro-Lkw ihres Fuhrparks rund um Berlin für die Belieferung von Handwerksbetrieben ein.",
+   "url": "https://www.electrive.net/2026/12/22/e-lkw-fuer-jordan-man-uebergibt-etgl-an-ersten-kunden-in-deutschland/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T09:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "EU-Neuzulassungen im November: Elektroautos fast gleichauf mit Hybriden ohne Stecker",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0RwWFlOY3dTcG1nT0JEdmNGYWt4dTNoTnFwNFFpS05NYTVBTlU5bm5UQjV0ajBhbFU0cmpGNW9jSjBlcDI5el9TZXlRY085RlYxTS1BNUI2dGhrdWUtdU9JcFM0VWlxWEZYRzJ2b3JGRHMxMFlYRE5RSjE2RmdTRjlsSEF2Qjc4R3BaVXpJSnVkUC1HR3Q0?oc=5",
+   "quelle": "Mein-Elektroauto",
+   "datum": "2026-12-22T08:59+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Januar bis November 2026: Elektroauto-Anteil in der EU bei 24,2 Prozent",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkU4NjlIRDhzWXprMnM2M3lOdmJMUUNyQ3ZLeWJodWoyU3R2Q1lxTjREdjBSNTRFU2FiUlVhMlZEbFl4WXExbkNqcEV5SDJPQ1E5TTNZM2xnOE9OY2FBVGFoNjlhWTlwSHFqNFRsamRBRUpMZDJMbVBiYU8wOEt6bF9xWEpmcjN5S2hIa2o4azFoak5QVjRMSldvYTdoM19EdUxUWQ?oc=5",
+   "quelle": "ecomento.de",
+   "datum": "2026-12-22T08:28+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Keine Brexit-Zölle auf E-Autos: EU und Großbritannien melden Einigung",
+   "text": "EU und Großbritannien haben sich auf den letzten Drücker geeinigt, um gegenseitige Zölle in Höhe von 10 Prozent auf Elektroautos abzuwenden. Eigentlich sollten im Zuge der Brexit-Vereinbarungen zum 1. Januar 2027 verschärfte Ursprungsregeln in Kraft treten …",
+   "url": "https://www.electrive.net/2026/12/22/keine-brexit-zoelle-auf-e-autos-eu-und-grossbritannien-melden-einigung/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T08:08+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Hamburg stellt autonomes Shuttle-Projekt ahoi ein",
+   "text": "Das Hamburger Projekt ahoi zur Integration autonomer On-Demand-Shuttles in den öffentlichen Nahverkehr wird zum Jahresende eingestellt. Grund dafür ist die fehlende Verfügbarkeit geeigneter Level-4-Fahrzeuge innerhalb der Projektlaufzeit. Die bisherigen …",
+   "url": "https://www.electrive.net/2026/12/22/hamburg-autonomes-shuttle-projekt-ein/",
+   "quelle": "electrive",
+   "datum": "2026-12-22T07:32+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Werkstatt, Weltreisen und 65 Ehejahre: Gerda und Hans-Karl Krause aus Lahde feiern Eiserne Hochzeit",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcFJTTURlLWw1bThBRjF0akNid0hZVnQ1R0xBMkpQLXlkWWZ5LVA2aFpKTnZWeGxOblotLTFlYjBteDFTbC1BbzlsUGtqUnU4UFk4bDcxM1M2OFJkOWNkRDZGeFprb0pIYVV5ZWR2VmxvY3Bnd0plOFhTRS1OazQzRFBvdXhWWTEzVkp0dFV5RUYzWTFYTmF6ZlVpdVhZWTNwcHNvSmExSE9pMTZnSk9hUENSa1Yyb001ejNnRXZWdS1RUWR5NXA2UmdoR0t2SDZfU1MtYWI0N1Qyd1RKU3o2VjVGdw?oc=5",
+   "quelle": "Mindener Tageblatt",
+   "datum": "2026-12-22T07:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Rad löst sich nach Reifenwechsel: Gericht klärt, ob Werkstatt haften muss",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDJydXF2SHhzZ0J6bEFzMy15OXBPY25SY3NqUHJqMEIzbTd4eGJNUndQdUY2RVBoaVJpWVhEZnlwS0FoeUhnREdZbXZNZU80cllxOVVXVmd2ZThveENYQUZrbW1XWTc3TnZwaGU2YTNuRURRZkRFcFd0MXF0WDFFaGM3MHRqcDN0bHpSTHRSUzRJM19KU25HVXU0RGhDSWlKR0RldW1kRl8waU01cmlFVHBnMGl3LUxtREIyYWhqQjlZOURGQ2JlRGN6VUF4emR6dE51VV9jNWJqM2txZG9KVDhn?oc=5",
+   "quelle": "CHIP",
+   "datum": "2026-12-22T06:50+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Tankpreise: E-Auto-Marktanteil in EU legt zu – BYD und Tesla profitieren",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQblJ0cnFtWkExLVlrRmZPVUh6T0YtN1NqYmZheEZJcU4tNEhBeE1faVRNTEtpSjM2MjZoMHdyN2tuMEVwMXMtVTNxTFUxQ2pBSUIxYkZVOFEyYzZyQkdVN3dCVENNLVl2TFdSWGN3V0lXNmJOWkZ3LVpfVXVabHh0ajg4SkZqa2hPdHNzWmdBb09GLUprZGVQcGdrSEd0T3JCVjl5Qi1pemROQTJzbEpTZ0s1T2RVMGYzakRNSTZR?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2026-12-22T06:39+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Elektroautos setzen Benziner und Diesel in Europa unter Druck",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlJtMF92U05YZzN6ckMwZ0ZNS2VwN2hJbjV1d1Z6dEJhTUpYUDFRNDB1TU1rQkFBSFRXdGktX3EydnVGdjhKc0JsTjVhSjVHQUZLWEFMVGVfOW5Cc2lqcEtmV1VteXp1U0lXQnhGbjhydVZOTk5FXzlKSlNhV244RDhYSERrVl9ud2N3cmZva9IBlAFBVV95cUxOUGhmNlJOZWwxZVlyZ0VCWXZvQlowNElxNUMybnFfdjVHekVaRzNlNk1EUkthQkwzLTBCSEdrQkVFLXA2UHUyQmxXT1E2OEtXcUtNRWhxT1VCNFV6emxnOC1yME1lMWRhb2NlZ05iVUkweVR3aGhZX2JSb25salNqeEZGWjB4ZkNEUmJuLWxxUVBLZXVF?oc=5",
+   "quelle": "mobiFlip",
+   "datum": "2026-12-22T06:20+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "EU chancenlos: So wandert die Autoentwicklung nach China ab",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT242Mzg1M1pUY1czNUJ3bEN4MHdRTmNaeU9ud0k4YjNIdTNzcTFLYVdkSnVUSVNLZHN3Yy1NLVF5bGd5Q2ZIbmtndTJlcTFhZEIyYjV2LWQta2tteXZ5X3plOUxhb3hpdThEeUltbURoM2ZlUUFLbzhwLVlibzNvVVFkaGtvN3REYkZCWG1uQ09LNnlWRlNTRlNlSUQyYTg3U0ZHWUJDTXRicThLcGM2a2JiN245YXBKaHlhUG9R?oc=5",
+   "quelle": "Auto Motor und Sport",
+   "datum": "2026-12-22T06:20+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "„Starke Händler sind im Interesse der Hersteller“",
+   "text": "Die Wirkung der E-Prämie und der Zuwachs chinesischer Marken verändern den Automarkt. Thomas Peckruhn spricht über neue Chancen und Herausforderungen für das Kfz-Gewerbe.",
+   "url": "https://www.kfz-betrieb.vogel.de/starke-haendler-sind-im-interesse-der-hersteller-a-cd2a8a78018b7ad849513c040b710d49/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-22T06:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "E-Autos in der EU gefragt – BYD und Tesla legen stark zu",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0NqMWZZMENDMDd4Y0t5SV9fcVBvQ1RWSFZxVUtYeUlJWXY0UHZ0Y0JLSWhKX3dDRmItWFotLWRTT1hCZ1FNN2ZHUFBhYTEwb3RtdndpZVp0WHJZQjVKWDVqbnI0T253cGVCSEtMcGRRTVd0NnpTd3VHSVQ5dC1fbnFIdWNTZzN0eE5BOVFUYzlLV3Zva2ctZkZJS1FCNUFnMEZCbnRTQmV5SzA?oc=5",
+   "quelle": "blue News",
+   "datum": "2026-12-22T05:49+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Källenius: Mercedes legt im November um 15,2 Prozent zu",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNENpUEZMOTZ3X1NoMFFubm4xdlJTMWRocnBVcC1LaGdLd25qbEtuMTdfb0tfMUJyTTdiREVKazhvZTdxZ0J6M3VpTm1HWGxveDJZYXRqTjcxaFFDSFRXSzB2SGVvYmlQTkU3b1BPVnlEdUdOU1hCeG5VbHpSRXV4ZTVB?oc=5",
+   "quelle": "Netz Trends",
+   "datum": "2026-12-22T05:31+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Milliardenmarkt Patente: Wie die Autoindustrie damit Geld verdient",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWdBazRfLUhkY3dPSEd6ZzVCUWJqZ1ktdjJVYmxJbFNyNmVUXzNaTU1BeHktMVNfQmwtUHZXdm43dW9TVG55ekRreG1ESUlqM1Y3UHZpUjNGYXIzQWhNQjF4YWw3N212enVJbUROQ2Zac21PcTdUcmVfS3AyV2dTUXVNajdnREQ2X0h1N1U3VUJOLXBPVDhlV2JnRHYyYW5pWm93UVhGVnlmY1lrVWJDVkVsb0Zndw?oc=5",
+   "quelle": "Automobilwoche",
+   "datum": "2026-12-22T05:12+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "EU-Neuzulassungen: E-Autos boomen, VW-Konzern verliert 3,7 %",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Tem53UHJKNXN2X0lEVU0tYl9DUVhtUkJmcmNEdjlnYjhQT1dSQ0ppX2dSeFN4cXZNcWNCOFlRQ0hEa3RRWGN4aHdRbW5Ha01pRFY1LVBQalhSaHNvWVRsS3BkRXlwb1JzSjJPdjFmVQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-22T05:11+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Elektro-Offensive in Augsburg: So sollen bald Hunderte neue Ladesäulen entstehen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRlFUSUhzY1dWSzgzSGRPazVkbk1UXzdzbHk3UndoSVpjcXpTRnIzR3JqWXoybnI5QmlEVURpTWhTZnRwdnlEXzJ4ZGdpZVBWbGlUSm5mUHFuOEJZaFJ6SVhmZmhVdFktUW9QLVQwdmlVSWFkMXljQlNnQ211SWpiZk9ZMUp3bXNQcUdVODRrVW1UeG9NQUxwS2hKQWd2Rmc3ejdhMmNpLWhJeXNvbU1QMTNrUHVoanBNcXVPVElMdmpnQUpVMlhhVkg1Z2MyWWJrTHlDX3ZBejRYQkJOYjFTOEk5N2F1eHUtaFVTcE5n?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-22T04:56+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Mobilität im Praxis-Test: Wie gut ist das Ladenetz ausgebaut?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWN1LWlWZlhzaHU0MDBSQ3oyZlV0eGhRV2xvRkJyTFZLd0dRNkJYVWgyRWFsZEMxSDFxQUxwNUhGTXd5cDJnM2tXOV9HY1JyczRmdVJuaXViOGVWbmpUR1V4YjdwYl9KUXo1Mlc3YnVsVVFJWlBOSFB3RmN5Qk9RbVBxUjlBZ1NueTdQMFVmeGFaUjVsd3l1ZHJTNmd0WW1qaEkzd2liTlB1ZjVyUVFBVnZaUFVaQzhQcG5PS3JFWQ?oc=5",
+   "quelle": "Südkurier",
+   "datum": "2026-12-22T03:15+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Stellenabbau in der Autoindustrie: Wie Mercedes und VW abbauen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXF0cGhlYktsWWZqZEVrSWVrNG1ib01ObjdvRDQxN0UxU05ZODlHd19OODZocUVfcG4yZVBJT3gwbUF0R0NlOUZ2VlRkSUQ3b280SDhDQ1Z3bjEwSEdWMm9Fdjc4Ukp1RkwzeUQ3bWlrQ1F2Zy03UmVJMzJhLXpBVlhTaHdkMzhaTDZ5QXB0dG9rNGtaYzdNNFBGOHlMZmd6T2dRX1NzSQ?oc=5",
+   "quelle": "Dosya Haber",
+   "datum": "2026-12-21T23:04+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Streichlisten statt Wunschlisten: Warum der Stellenabbau in Deutschland 2027 weitergehen dürfte",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3RXODdlZVBaZmNmNUd2WUNsS0w1NHFiOF9wMGUxTWVoOHE2dVJEdVVBMUl6NjE0Wk5ydExjdTZReWFBbktyWURrU042NXRWdENBa1dCcWd1OXpWRVFYNTRabU43SDRmUHNoRW9Id0xaMFhsSVp6cGQ1T0V4TTd5Xzh3ZlRiMWZSYVFMaGNuejRGTWJRd0FfWXRYMWtCZGc4bzdKSTdHQktFUQ?oc=5",
+   "quelle": "HNA",
+   "datum": "2026-12-21T21:02+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Überdimensioniertes E-Auto-Versprechen: Politik-Plan von der Realität überholt",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDhRZzNiM0tQUk5MNDhQNGttM0dDZGdWMjVhMnV3M2NneHN0MFdTaVJnRFV0d1p2UmdJdGxyak1ocXdBWVpzd1BOY1ZUczI3dEk5QmlCOGZXemVSVjVpUU9nLWhPOWdQc3dxNnBfZ3VYbk44WEN1UGhCZldIVnJrcXByTlJLOGNTS292Q01lZEdqaEpYcGE2NG1EMUZzendkRkdUS1NXbXl4UXgwc0Fj?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "datum": "2026-12-21T20:59+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Traditionsreiche Autohaus-Kette ist insolvent: Neun Standorte betroffen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUnhaMDV1b3hrdXBCSHVjelhUYVR3TEV1S2Z1bEdrNWpIM0FSbWUtUjdxaW9PS29nQ2NjZ2ZXT1YydGNoM0xPVHV6bXRsVi1Vak5MSlo5WC1QWUhIWlc4ZmZxblJ6bVdxdGp2MTFKUkVDNFRHSnNnMEVfenNXY1lYcHNmWlVUSFpIRFNLY01BQzNySUF4NkpnTGxvZC1VQVl6WGdQd0dLRWNsY25sMWlfaXExemY4WnlLMWc?oc=5",
+   "quelle": "Merkur.de",
+   "datum": "2026-12-21T19:01+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "„Wir haben 2027 einige Hausaufgaben zu erledigen“",
+   "text": "Geely hat 2026 sowohl im Vertrieb als auch beim Händlernetzaufbau seine Ziele übertroffen. Die beiden Deutschlandchefs Zack Zhang und Philipp Hempel schildern ihre Strategie für das kommende Jahr.",
+   "url": "https://www.kfz-betrieb.vogel.de/wir-haben-2027-einige-hausaufgaben-zu-erledigen-a-b016de90ea5daffd674439edcaf6ef07/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T17:12+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Ifo-Beschäftigungsbarometer: Deutsche Unternehmen wollen laut ifo-Umfrage mehr Stellen abbauen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzhwY05Sam1iRHcxcXdoUmNoVDdCR19ZZVZQTXY2dmpTY3NKckYtVFhqOXhfUzNGaFd4ZWJ4Si1UaC01RXg2R1FIR2RCT28teEpmUHpfYklOakJ6eXA5Wkg1ZGRVVmRhM1dZV2VraS1rbXNNclkzV0hvVmt4Tlo3V3BuMDZwb2Fwc1VWTEc2MDdXR0Z3eEJrc2JUTVpGZklLYkJOM2ZR?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-21T17:04+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Premiumzulasser wickeln knapp zwei Millionen Aufträge ab",
+   "text": "Die Genossenschaft Premiumzulasser hat 2026 so viele Zulassungsvorgänge bearbeitet wie noch nie. Die 60 Mitgliedsbetriebe kamen auf rund 1,965 Millionen Aufträge. Bis 2030 soll das Volumen auf 2,5 Millionen steigen.",
+   "url": "https://www.kfz-betrieb.vogel.de/premiumzulasser-wickeln-knapp-zwei-millionen-auftraege-ab-a-5ec867d610c8e8ea2d1f77ad4c62b25d/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T17:03+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Kleine Autos – ganz groß",
+   "text": "Smart baut wieder einen Zweisitzer, Nissan bringt einen Stadtflitzer für knapp 20.000 Euro und VW arbeitet am elektrischen Nachfolger des Up. Die Kleinen feiern 2027 ein großes Comeback. Am anderen Ende des Marktes kommt eine große Marke zurück.",
+   "url": "https://www.kfz-betrieb.vogel.de/kleine-autos-ganz-gross-a-03adb31082b5f1f1bd538535b5ec0267/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T17:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Pneumant kehrt 2027 auf den Markt zurück",
+   "text": "Die frühere DDR-Reifenmarke bildet künftig den Einstieg in das Programm des Sumitomo-Konzerns in Europa. Als erstes Produkt ist ein Ganzjahresreifen geplant.",
+   "url": "https://www.kfz-betrieb.vogel.de/pneumant-kehrt-2027-auf-den-markt-zurueck-a-c9995429b2ee72625014199f00803b0d/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:59+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "GVA warnt vor neuen Hürden für den freien Kfz-Teilehandel",
+   "text": "Der Gesamtverband Autoteile-Handel (GVA) hat Vorschläge zur Überarbeitung der EU-Typgenehmigungsverordnung vorgelegt. Er warnt vor neuen Marktzugangshürden durch Fahrzeughersteller und fordert transparente Verfahren sowie eine wirksame Durchsetzung der …",
+   "url": "https://www.kfz-betrieb.vogel.de/gva-warnt-vor-neuen-huerden-fuer-den-freien-kfz-teilehandel-a-9012537246fa3ee369a6dd7e4bbaa31a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:56+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "BMW schließt Niederlassungsbetrieb in Hamburg",
+   "text": "Der Münchner Premiumhersteller strafft sein Netz eigener Handelsstandorte. Zum Jahresende schließt der Konzern in Hamburg seine innenstadtnahe Filiale City Süd. Die Tür für weitere Veränderungen in der eigenen Retail-Struktur lässt BMW offen.",
+   "url": "https://www.kfz-betrieb.vogel.de/bmw-schliesst-niederlassungsbetrieb-in-hamburg-a-8f988e71f34b25640575c54deb262850/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:55+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Brüssel erlaubt Toyota-Einstieg bei Cellcentric",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGNiZHJVcDVLVWtuVE5lcklDWGRWZ0hrclh1VUFCbllJVVlDN3RrTDYyRlJ5b0hoMFJPZUpTTU5WN3B1clZ3UHhmZnl4T2NDOGxmX0IwX0k2eVlMUHJmdTBhbkJZR1FhanJGUVluMXRnZ1FDRkpuM21ZNEpjVHdtMFJhVDBGLVVkUUZRdkFjS2VCVktlTUE?oc=5",
+   "quelle": "Nau",
+   "datum": "2026-12-21T16:50+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Vertrauen in Fahrassistenzsysteme sinkt",
+   "text": "Weniger als die Hälfte der Bundesbürger hat Vertrauen in die Zuverlässigkeit von Fahrassistenzsystemen, zeigt eine Umfrage des TÜV-Verbands. Im Vergleich zum Jahr 2024 ist dieser Anteil um sechs Prozentpunkte gesunken.",
+   "url": "https://www.kfz-betrieb.vogel.de/vertrauen-in-fahrassistenzsysteme-sinkt-a-f8a7cce9f48a6c4ba077ea28aaa24575/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:43+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Porsche AG Aktie: TMC holt sich Software und Verträge",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmRzd0hWZU1LUWVoejA2ZkhUcktfOGxhN25fTndBbi1zUTlhOEZPck5aLVo2ODNYdzVIWU43TUJmdXVpS05heUhuMXpTNWFjdzFpZmZkdDVtSF9VcDl6MEVHUFVzRk95OG12Mlp5Q3l1aUdQQTNaRk43LXBBQWhDVl9MS3JZSWc4Y0s0?oc=5",
+   "quelle": "Finanztrends",
+   "datum": "2026-12-21T16:34+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "AVAG übernimmt König-Betrieb in Gera",
+   "text": "Nach der Insolvenz der Berliner Autohausgruppe König ist ein erster Standort des Unternehmens verkauft. Die AVAG führt den Standort Gera weiter.",
+   "url": "https://www.kfz-betrieb.vogel.de/avag-uebernimmt-koenig-betrieb-in-gera-a-36e32249294b34278bd589f9d35369aa/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:25+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Chery-Konzern bündelt Verantwortung auf dem deutschen Markt",
+   "text": "Patrick Reimers, Country Director von Chery Auto Deutschland, übernimmt künftig zusätzlich in gleicher Funktion auch die Verantwortung für die Schwestermarken Omoda und Jaecoo in Deutschland. Unterhalb seiner Position bleiben die Organisationen getrennt.",
+   "url": "https://www.kfz-betrieb.vogel.de/chery-konzern-buendelt-verantwortung-auf-dem-deutschen-markt-a-8608ae915d1776bcd81a0e14e98f5ea8/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:13+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Autodiscounter wächst auf 40 Standorte",
+   "text": "Mit zwei Neueröffnungen im Dezember ist der Autohändler weiter gewachsen. 40 Standorte sind für Vorstandschef Christian Lindner „ein Meilenstein“. Zum Start verkaufte Autoland 69 Fahrzeuge an die Besucher.",
+   "url": "https://www.kfz-betrieb.vogel.de/autodiscounter-waechst-auf-40-standorte-a-c1a76a5e81126629dca54a18eee4d13f/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T16:06+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "Deutschland verliert jeden Tag 137 Autojobs: Diese Regionen trifft es am härtesten",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeUFsU0hMcmVNeXNHWTc0eE5hUE9hOWdIQjFXaFVVSHpuVUtpMVNGY18yOElsX0t6RUZ5Zkh6WkJ3UFZEOWlFRU10c1ctTmM1S3dpOFVTSFJuanhlekpsMFFLV0hyRWxhaElRaDI4aXRCNFQ1Um5yUk16WjZubFhYQlBqWUFWeDZOQW5SRGVpUFFxNUpvMFUyM2xYT00xV0R3eGxhQmZrV0NMVjAyVTh3Vm10cmdyTXZkY1JJWVJnMEZndTZmbExrc0VUTQ?oc=5",
+   "quelle": "Berliner Zeitung",
+   "datum": "2026-12-21T15:08+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Umbruch bei VW: was in den kommenden Tagen zu erwarten ist",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGEtbnZnOV9WYnNUUEt5SGotODhMYkxXZjlNNFc0SEVHNGs0N2JTSDdYYklKMkJTUUpiajNpSlFyek03V3NxWnJCZ3IzX1FJU2ZNRjVKNDZIODB1cFhrTW1KMW9CWU56N0Q4cFdJbmp2eS1FVzZVTEJsR2lNODlBd1Z5Uk1iaGlNOEhlaXE1VHhSTTM3b3VldXhWOURoVXA0?oc=5",
+   "quelle": "NZZ",
+   "datum": "2026-12-21T14:50+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Sieben Dinge, die uns am KGM Actyon Hybrid aufgefallen sind",
+   "text": "Der KGM Actyon Hybrid stellt die Spitze seiner Baureihe dar. Das 204 PS starke, elektrifizierte Modell kommt immer in Vollausstattung. Wir haben das Auto unter die Lupe genommen.",
+   "url": "https://www.kfz-betrieb.vogel.de/sieben-dinge-die-uns-am-kgm-actyon-hybrid-aufgefallen-sind-a-b764504006521de433c96e79ac80c828/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T14:50+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "E-Auto-Prognose 2027: Schneider erwartet Boom, VW +2,1%",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXRJOFc4SXdRR3dmVDRqYnJHbW1FYWpaWlkzdjNCYlNuSEFRUlV6TVhULXJuSURsdjRSLUNWZ2Fsakx4SHZPVktpb09IZ2FnNnpLRE9GdDg4TjUzZDBBSEswMGV1OUIydVlqYUpOem8zaUs2bVJ6MnFXOE4tcXBKcnNuZU9wNEpWT2lObFU4alpKYVVnd2MtbElXbHNRZ2tOVi0xcQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-21T14:45+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Deutsche Elektro-Kaufprämie: Subvention für Chinas Autoindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnRQWnZhaFQxS2FPTktnQ3JUUERXYjFndWFfVl9xem1pQkpiTmxBQVZCTTBrTEx2bktueUhzMVVtRTI1dURXZEtRaWwtVXFwa01jdW5HQ3JScVI0TlFrUV82bHpMQVZjQmUyWmpkdENGUVpGOURjZS1LRHN1V1VxOTZIWnZnd1BoNHp4RVNSdnEwVnFDdk51MnQ2MXo2bFdqSWxjNzNEajY5YTFlN2c?oc=5",
+   "quelle": "24auto.de",
+   "datum": "2026-12-21T14:41+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "The Mobility House kauft Sonnen eServices",
+   "text": "The Mobility House übernimmt Sonnen eServices, das Energiegeschäft des Heimspeicherpioniers Sonnen. Mit der Akquisition will The Mobility House die Stärken beider Firmen bündeln, um die Stromkosten für Auto und Haus auf null zu bringen.",
+   "url": "https://www.electrive.net/2026/12/21/the-mobility-house-kauft-sonnen-eservices/",
+   "quelle": "electrive",
+   "datum": "2026-12-21T14:30+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Opel in Rüsselsheim: Burghardt fordert EU zum Handeln auf",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdGxoYm5PQXhFWFhVdzZ2YWlGTGtQbEo3Qm1uNG41NlRMRFVJU0ZVd2x5OEtjcmFESUVLMmVwU0dJMHdCVlVoT2JyeU1tQmlkYzBzSWdoQlZJV3FHcFE2bEZIZ3RXN05fT1BNSEYtTHpxYll4VVZfZ1R4Ym4tRXF6TGRrSzlMRXFwVDVUNFFhbVdsbjdqMlpHQ0ltUWhHQU9ncTVzaGVHR011T0Z5WU1jQmx3Nk0yREtXNVF3bV9lZmJDTUxOc2c?oc=5",
+   "quelle": "Main-Spitze",
+   "datum": "2026-12-21T14:17+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Sozialklimaplan: Kroatien und Niederlande führen eMobility-Förderung ein",
+   "text": "Die EU-Kommission hat die Sozialklimapläne von Kroatien und den Niederlanden gebilligt – die in beiden Ländern auch eMobility-Förderungen umfassen. In Kroatien sollen u.a. Kleinstunternehmer von Zuschüssen für E-Fahrzeuge profitieren. In den Niederlanden wird …",
+   "url": "https://www.electrive.net/2026/12/21/sozialklimaplan-kroatien-und-niederlande-fuehren-emobility-foerderung-ein/",
+   "quelle": "electrive",
+   "datum": "2026-12-21T13:00+00:00",
+   "kat": "politik"
+  },
   {
    "titel": "EU-Staaten vertagen Entscheidung über Aus vom Verbrenner-Aus auf 2027",
    "text": "Die Mitgliedsstaaten der Europäischen Union haben ihre Abstimmung über die Veränderung der CO2-Vorgaben für neue Pkw und leichte Nutzfahrzeuge vertagt – und damit auch die Entscheidung über die Aufhebung des de-facto-Verbots von neuen Verbrenner-Fahrzeugen ab …",
@@ -76,12 +556,28 @@
    "kat": "hersteller"
   },
   {
+   "titel": "Aus vom Verbrenner-Aus muss in die Verlängerung",
+   "text": "Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Sie sind weiter uneins. Der erwartete Beschluss zur künftigen Regelung des Verbrenner-Aus ist weiterhin nicht gefallen.",
+   "url": "https://www.kfz-betrieb.vogel.de/aus-vom-verbrenner-aus-muss-in-die-verlaengerung-a-71426d750a174111b8ec0f7ae351860a/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T11:35+00:00",
+   "kat": "politik"
+  },
+  {
    "titel": "Neue eCitaro für Freiburg: VAG bestellt 25 E-Busse bei Daimler Buses",
    "text": "Die Freiburger Verkehrs AG hat bei Mercedes-Benz 25 weitere Elektrobusse bestellt und damit den nächsten Schritt Richtung vollelektrischem Linienverkehr gemacht. Nach der Auslieferung bis Ende 2027 soll das Unternehmen im regulären Linienverkehr …",
    "url": "https://www.electrive.net/2026/12/21/neue-ecitaro-fuer-freiburg-vag-bestellt-25-e-busse-bei-daimler-buses/",
    "quelle": "electrive",
    "datum": "2026-12-21T11:30+00:00",
    "kat": "hersteller"
+  },
+  {
+   "titel": "Mit vibe die Lieferzeit überbrücken - Wenn das E-Auto auf sich warten lässt, soll ein Abo die Lücke schließen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzNuYU1PRm1HVVRCby1QSGRaYzhsRUsyQmozRVhWaVdldkk5Y2VmMVlNTzRDbG45QV9CclJKLWRNUWN2MlZrdHBDRzBvVmw1NU52b1lGczFTTXp3LUM1UmpVenU3UE9LOE5wNExtSEpmZmgtNzNjYUlqY2I1Mms5eHpocmd6ZWZjb3k5TmU2UU1CcTlWSnZZM3hlOExMMUpaVDhCU2NCTnM?oc=5",
+   "quelle": "Leadersnet",
+   "datum": "2026-12-21T11:30+00:00",
+   "kat": "markt"
   },
   {
    "titel": "USA vor Importverbot für chinesische Autos: Bleibt Mercedes-Benz zunächst verschont? - News",
@@ -148,12 +644,36 @@
    "kat": "politik"
   },
   {
+   "titel": "Aktuelles zu Elektrofahrzeugen – Australiens Ladeinfrastruktur steht vor einem massiven Ausbau",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3R0RTNIZkRINEhzOGVlTU1CM2VVRWIxNHk1WHBNbndpSkVRZ0VzMUtGeE1qSjNrMGRmbkM2VUxwRlktTmdqb0RJanFQdVZmLXFVS21qQlVBUlRMTzJaUzZVdkFCWTFDWmM4Q1RuV3puZDk2NmFwZG16bUMyQkpPWC1tS2VfR3oyS2g3ZTFZMjFpakN2UUlHNnppZER5c3I3M2RSQTV5b2xxWkZLVUswNW5GS3dIbTVkRzhzbXhqU1FxaW1KWVIwN1h30gHPAUFVX3lxTE9uWEUxdEdId0tFV2pSc2lPV0pRQ21oRnVrLXNFMzJaOVZsZ3YwSE1FMXEwaTFEZ3JKaF9TWE83a3haWU9WLW1sblJHLUpqeXE3WmlMcU5CZDJXZ0ZmaWNQUzZsUTdGN2k1VXJya29idWhVeUxOT0dMU19tVTBRZk5vNXdOOVFBRUhZNUFOMFZXNWRQd016YmVNUXhWSGFJOVFsMHlPMHpCSmZ5ZHlqMHc5UEtvc0t4dXpJc1d3MnFkRHJrcmxSQUh0QzhNZFBkTQ?oc=5",
+   "quelle": "Simply Wall St",
+   "datum": "2026-12-21T10:09+00:00",
+   "kat": "markt"
+  },
+  {
    "titel": "Posco Future M schließt Graphit-Vertrag über rund 295 Millionen Euro",
    "text": "Der südkoreanische Werkstoff- und Chemiekonzern Posco Future M hat einen langfristigen Liefervertrag über Graphit-Anodenmaterialien für E-Auto-Batterien im Wert von 420,9 Milliarden Won (rund 295,4 Mio. Euro) geschlossen. Informationen darüber, wer der Kunde …",
    "url": "https://www.electrive.net/2026/12/21/posco-future-m-schliesst-graphit-vertrag-ueber-rund-295-millionen-euro/",
    "quelle": "electrive",
    "datum": "2026-12-21T10:00+00:00",
    "kat": "markt"
+  },
+  {
+   "titel": "Neue Funktionen für Service und GW: Nextlane baut KI für Autohandel aus",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3J3RzJwM0hKU1g1Z2pKOHA5LUNDSzNjSTFjbnJ5NGttV09DbXdibUdCUWlUZW4tQ1Y3VWgxSzIteFJoR3dSOHQtVGUwQmgwUTg4cGZYTW1SWlI4QVo3RnQ5UzhrcHJzWFktWmpUMG5URG1Ga3NacGNERnBKb1hxRlhDWWh4RGJIaTg5NGNiQWdCWDNSVnh5S1I4dHZMbVdlWDIwRy1ZZk1GUlFzSC1kTy1WLWR2Y00ydTRETzFJLUphSXVyY0RiSlFnNElERVRyRV9v?oc=5",
+   "quelle": "autoservicepraxis.de",
+   "datum": "2026-12-21T09:57+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Die Cybercab-Pläne aus Grünheide werden konkret",
+   "text": "Noch ist unklar, wann die autonom fahrenden Taxis von Tesla überhaupt fahren dürfen, doch der Autobauer schafft Tatsachen. 2029 sollen die ersten Autos in Grünheide vom Band rollen. Andere Meilensteine stehen früher an.",
+   "url": "https://www.kfz-betrieb.vogel.de/die-cybercab-plaene-aus-gruenheide-werden-konkret-a-3590735e5f7f8fa6af6de0bf8687e2bb/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-21T09:51+00:00",
+   "kat": "hersteller"
   },
   {
    "titel": "Bundesrat fordert „Made in Europe“-Regel für E-Auto-Förderung",
@@ -164,20 +684,20 @@
    "kat": "politik"
   },
   {
-   "titel": "Der Börsen-Tag: Mehr Stellenabbau in Deutschland - vor allem in der Autoindustrie",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTNabmJaUzdFdHJqZks2a0llRlZIajlrRDBXdDFndndoTnN0d1lQQVA3UDQtcW9icGIyaExrOTljMWdhWTdmcEc0dWJOem9ITTkzOFdiSHRxYTNqd2c1SzlTSFY3THE5NHRDRVIzYXRPaUhrc1pFSzBMOHM3ak5yMUZwSGp3V29fZWpNSmVMdjFKREJHYTFncDJndWIxQUw4amhiVXhLSTdtRng1dExfYUt3ZlprY0t2dzJfd2VhaDBXUVFj?oc=5",
-   "quelle": "n-tv.de",
-   "datum": "2026-12-21T09:00+00:00",
-   "kat": "hersteller"
-  },
-  {
    "titel": "Nios Batteriewechsel- und Ladenetz erreicht 10.000 Standorte",
    "text": "Nio beziffert die Gesamtzahl seiner in China errichteten Lademöglichkeiten auf 10.000 Einheiten. Diese Marke setzt sich aus 4.346 Batteriewechsel- und 5.654 Ladestandorten zusammen. Beim E-Auto-Absatz legte Nio im bisherigen Jahresverlauf um ein Drittel zu.",
    "url": "https://www.electrive.net/2026/12/21/nios-batteriewechsel-und-ladenetz-erreicht-10-000-standorte/",
    "quelle": "electrive",
    "datum": "2026-12-21T09:00+00:00",
    "kat": "markt"
+  },
+  {
+   "titel": "Der Börsen-Tag: Mehr Stellenabbau in Deutschland - vor allem in der Autoindustrie",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTNabmJaUzdFdHJqZks2a0llRlZIajlrRDBXdDFndndoTnN0d1lQQVA3UDQtcW9icGIyaExrOTljMWdhWTdmcEc0dWJOem9ITTkzOFdiSHRxYTNqd2c1SzlTSFY3THE5NHRDRVIzYXRPaUhrc1pFSzBMOHM3ak5yMUZwSGp3V29fZWpNSmVMdjFKREJHYTFncDJndWIxQUw4amhiVXhLSTdtRng1dExfYUt3ZlprY0t2dzJfd2VhaDBXUVFj?oc=5",
+   "quelle": "n-tv.de",
+   "datum": "2026-12-21T09:00+00:00",
+   "kat": "hersteller"
   },
   {
    "titel": "MAN besiegelt Tarifvertrag für Milliardeninvestitionen",
@@ -188,20 +708,20 @@
    "kat": "hersteller"
   },
   {
+   "titel": "Der Gott des ZdK ist nicht mein Gott!",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5HbmRybm9HYkxqTUtUZWJDNHBGMjhUZktuM0VZRkFkMU9sN2hrQURNRTN1c1FidzM1ZERONXVPVy0?oc=5",
+   "quelle": "kath.net",
+   "datum": "2026-12-21T08:05+00:00",
+   "kat": "politik"
+  },
+  {
    "titel": "ATE verrät zum Jubiläum fünf Trends für den Aftermarket von morgen",
    "text": "Das 120-jährige Firmenjubiläum bietet der Aumovio-Marke ATE den passenden Anlass, um den Blick in die Zukunft zu richten. Eine aktuelle Analyse zeigt auf, welche technologischen Umbrüche in den kommenden Jahren auf Kfz-Betriebe zukommen.",
    "url": "https://www.kfz-betrieb.vogel.de/ate-verraet-zum-jubilaeum-fuenf-trends-fuer-den-aftermarket-von-morgen-a-49b81689eb45468500b011a74d67b647/",
    "quelle": "kfz-betrieb",
    "datum": "2026-12-21T08:04+00:00",
    "kat": "werkstatt"
-  },
-  {
-   "titel": "Der Gott des ZdK ist nicht mein Gott!",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5HbmRybm9HYkxqTUtUZWJDNHBGMjhUZktuM0VZRkFkMU9sN2hrQURNRTN1c1FidzM1ZERONXVPVy0?oc=5",
-   "quelle": "kath.net",
-   "datum": "2026-12-21T08:00+00:00",
-   "kat": "politik"
   },
   {
    "titel": "Volkswagen: Achim Schaible übernimmt Europa-Vertrieb",
@@ -276,22 +796,6 @@
    "kat": "ausbildung"
   },
   {
-   "titel": "Elektro-Offensive in Augsburg: So sollen bald Hunderte neue Ladesäulen entstehen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbkQxZXM0U2JwN1k3R01yamhXUXc3ZERBWTNrT3lHVmNvRjVnWmlGWm0tclRHWUxtcVB6WkVjc19Rb0xENnRjQUFpNGJidmhvbnVZVzVBTlFMTXAwYy1zdUFleWVmclEyeVlpWEdZRkJCQVRxNW5NeGJYRjhOaVlyeFAzTk9rNndNRHB6OFdTS3FoQnl4cXBBTXY1OVBONWE5RDdNWkJHY0RxLXlsQVhZcExiWEktbWQ5Q3Y0eFNNTjhTQ1haSUJJU2I0bUhrZkFpeWxpa3pvejBtYm9zdXFwZDQ2SVZlN25iMjFXb0dn?oc=5",
-   "quelle": "Augsburger Allgemeine",
-   "datum": "2026-12-21T04:55+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "E-Mobilität im Praxis-Test: Wie gut ist das Ladenetz ausgebaut?",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT25BbjdUTjNINjFveldtaWZOYUhvcU5vV0pyVk4zMGJ3U2dFM0Z0YXUtZ2h2V3c3LVVuenVibS01dVhjWDJmSmJHa0lRd2ZiYkVhT2ZDV2w3cGtYX1gtWDVGeVpvaVFYWVhrbm9fTTdiTlJabDJvazdOZTVoclJlYnBQNVVOLUhvQmF5V2EycXJaeFVxLU1OWTE1QmgwRTZnbDBMendoaS02RzhnZ3k2Q2pIWEN5bHQzeXZIWGxkdw?oc=5",
-   "quelle": "Südkurier",
-   "datum": "2026-12-21T03:16+00:00",
-   "kat": "markt"
-  },
-  {
    "titel": "Vier von zehn Neuwagen in der Schweiz sind Plug-in-Fahrzeuge",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM05ObmNrRXNpVXp0WTNlbXZfNzBZMzUwYkRKYXh5VzdrNGtPYWc5V0VHVFdKY1dmMkhZcWdfRDFfTmQxcnVGUmV4TXUwd24zUEpjNHZFUV9rMzh5ZDhuSkU5QnZRSTU4czlTZXNvMmNacy1iNjBmMEtEQ1J4TW9pU0x0czhsYXB0?oc=5",
@@ -337,6 +841,14 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVGtKalluMlFJUGtVTFF3NmpxcUpPZlpkVV9ZYk8yendMNzlJcENLSEIwdVRqeTdoR2J1OVo2c0xKdUpvOEhBSWxmTVBoQnVtbEpjcUNFcFFCWlZSeEQ4R2ZR?oc=5",
    "quelle": "UNTERNEHMEN-HEUTE.de",
    "datum": "2026-12-20T13:42+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Neuzulassungen: Österreichs Dieselautobestand schrumpft, Elektroautos legen zu",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazBEbUF4ZDFRZkVabUJydkVHbkhHeGNpSWI2OVdVQnlFOWttMDN2bWlxNmdYWG4xb2stM3Q2cWwzX3p2T2gydTdZNm5xOHBRakNQRDBQWGF6Si1XXzBlNVVldWI2NmlCWXdXR3JlQUZyQXBCc0NMVmg1ZTBjSnRQRlNwNXJJd3haMnhVTE5oQkUzWFl0eGgwMjN0dVQzMzc5b0FLTXk3TklIckNvVHNV?oc=5",
+   "quelle": "MeinBezirk.at",
+   "datum": "2026-12-20T13:00+00:00",
    "kat": "markt"
   },
   {
@@ -620,14 +1132,6 @@
    "kat": "werkstatt"
   },
   {
-   "titel": "Aus vom Verbrenner-Aus muss in die Verlängerung",
-   "text": "Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Sie sind weiter uneins. Der erwartete Beschluss zur künftigen Regelung des Verbrenner-Aus ist weiterhin nicht gefallen.",
-   "url": "https://www.kfz-betrieb.vogel.de/aus-vom-verbrenner-aus-muss-in-die-verlaengerung-a-71426d750a174111b8ec0f7ae351860a/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T12:35+00:00",
-   "kat": "politik"
-  },
-  {
    "titel": "Geodis und Sennder: E-Lkw-Korridor für Castrol nach Belgien und Deutschland",
    "text": "Geodis und Sennder betreiben für Castrol einen vollelektrischen Straßengüterkorridor zwischen Belgien und Deutschland. Die Strecke verbindet Gent, Elsdorf und Evergem. Nach dem Start mit zwei elektrischen Lkw der 42-Tonnen-Klasse wächst die Flotte nun auf …",
    "url": "https://www.electrive.net/2026/12/18/geodis-und-sennder-e-lkw-korridor-fuer-castrol-nach-belgien-und-deutschland/",
@@ -692,494 +1196,6 @@
    "kat": "hersteller"
   },
   {
-   "titel": "Exporterwartungen für Deutschland deutlich gesunken",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWN4aU05SkxLb2FxUnE5QzczOE95X3B5cGJlSkprdG10SHFMV3R3NkNqRHlkWE5JTFI1YXBfZzVuMXEyeEthT1cwUmpqVFRqV1FOaGtVcDJYQkJKakEycTMxcThWcWd5WWFtQTUyNkM5bWtaempSUmZpQ0hDYmtMVmhuNGt5aGRWREdMbjZNSGlyYXZ3b3liTHE1QQ?oc=5",
-   "quelle": "Nau.ch",
-   "datum": "2026-12-18T10:35+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Deutsche Elektro-Kaufprämie: Subvention für Chinas Autoindustrie",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMERSbUx2RkRkOXdmem5aNTJzZnhaaU5oem1CQVBaXzVMMF9USjQ2RGtqWnRDb1NOY2tQTkh3cC1JVzlRSHFBMGJ1Q2Zvd1hLbWJKNy1YanF3M1RpQkxoamhnXzRBR2FnYy1qRDF3UEloYkkzYVhvVEZhenpoaUVaeVFPbmVrN3hiVDFIa0J0NWU2TE9VSVY5bWhiZGUzY1VKTTJUZEdYN2Q3YS1MSXJPVW4yQXQ0Zw?oc=5",
-   "quelle": "Automobilwoche",
-   "datum": "2026-12-18T10:15+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "25 Millionen Euro für Candela: Fertigung der E-Fähre P-12 soll weiter wachsen",
-   "text": "E-Boot-Hersteller Candela hat eine Finanzierungsrunde über 25 Millionen Euro abgeschlossen, um die Fertigung der elektrischen Tragflügel-Fähre P-12 auszubauen. Damit beläuft sich das gesamte Kapital seit der Gründung des schwedischen Unternehmens auf 155 …",
-   "url": "https://www.electrive.net/2026/12/18/25-millionen-euro-fuer-candela-fertigung-der-e-faehre-p-12-soll-weiter-wachsen/",
-   "quelle": "electrive",
-   "datum": "2026-12-18T10:00+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "Auch Lidl gibt Stromsteuersenkung an Ladekunden weiter",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1JlVnNQLU01S0cwVzBiZFRIWVR2NVExRnh3YnN5LU1yUTF1VmRTUzlGUkFrcGYxSlBLQmJScjBHVFVHTWs5aTNRRjhJNC1oNXhqMEdtS1FMMjBOUTVlcGZDRlJMWVNOMGhBeDU4SGVTUS1Pb1V0bVFxNUJDeXpfZ3luVW9faElWa2RuNVV2REx4S1pQZlRvbzE5aGY3SWM?oc=5",
-   "quelle": "VISION mobility",
-   "datum": "2026-12-18T09:49+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Gemeinsam auf Solarkurs",
-   "text": "Axalta verlängert seine Kooperation mit dem Innoptus Solar Team für weitere zwei Jahre. Das Unternehmen unterstützt damit die belgischen Ingenieurstudenten bei der Entwicklung eines neuen Solarrennwagens und fördert so den MINT-Nachwuchs.",
-   "url": "https://www.kfz-betrieb.vogel.de/gemeinsam-auf-solarkurs-a-b8c6067b0899a9b5e5a54544a19ee572/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T09:30+00:00",
-   "kat": "ausbildung"
-  },
-  {
-   "titel": "Rückschlag in der Autoindustrie drückt ifo Exporterwartungen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGtqQjZ3ZUt1MU82THNETnBKaVR5V2RZR21aRHdpd2IzYnRWSWxfekpuak9MMnVKWEs0YkYxS0s1WTVEbl9tMUdUTWJpUmx1QzI5SnprU2hXdWJRbEhVV2ZQQVNBT1VDRldTN1hIajBncVFvTXowRUowdHdkVEZhdWJkbW0wQ1dQMjg2NndfelFpV3RHOGdNU09QNTE4ZVpha0VrRVJPMGZXb0diYnFtcXloYWpzWG1QemVJMFF0Y2h0Y09DZVE?oc=5",
-   "quelle": "EU-Schwerbehinderung",
-   "datum": "2026-12-18T09:26+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "US-Autoindustrie: Schutz vor Chinas E-Autos könnte schaden",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY18yYnd0R1lEbWJ0eGxXTnhSVkhHbFRJcXdsZHpwYkwyQjhlLVozNW05RXFvVkg4WDFlRXBFcXdONkhwcmZNTE1tTUU4WjBkR1ltY25FYjVyTzA2UXdpSG5fNzRYM0dTZGNMbWxrbEt6NkRYdWhUTFdITHRvTUQ5Q0ozUFhMamR3NXM2TEZlX3gzNlRJS05yTlg3VnFUS1VOQlRHNHMyWmplQ1k?oc=5",
-   "quelle": "Berliner Zeitung",
-   "datum": "2026-12-18T09:14+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen wird in China hergestellt",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdvU09Qd2xXODlBTnZLUGQyNjEtcmVtTGJ1dFc4T2tXT29RNWJJN3NMN2NUZ3RWUTdtMUFsMzN2QUNLRXNKZmRMY0c0X2h0aTd4T0dTTTRncUtSLW9PczNQaDZUajRSNm42S0p4U3lkanVyMnBLLWhYc1hzZGtpcUtaTzlCRGxvV3RhY2NLa01iSmpOb0sxMmRleVZvQUF3Z1F5WDlWR045Mm40WlBsNDN3bHNXdU9sV28yODBHTThhR21kZnE2WmpUNVlyd0xlcGdIcTdR?oc=5",
-   "quelle": "Spiegel",
-   "datum": "2026-12-18T09:13+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "EMP und Foxconn gründen Joint Venture für E-Auto-Werk in Polen",
-   "text": "Das vom polnischen Staat unterstützte Unternehmen ElectroMobility Poland (EMP) kommt mit seinen Plänen für ein Elektroauto-Werk im südpolnischen Jaworzno voran. EMP und der taiwanesische Auftragsfertiger Foxconn haben dafür nun das Joint Venture EMP Auto …",
-   "url": "https://www.electrive.net/2026/12/18/emp-auto-gegruendet/",
-   "quelle": "electrive",
-   "datum": "2026-12-18T09:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Übernahme: Traditionswerkstatt in Simmering startet mit neuem Inhaber durch",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2JSTTBsb3BHeWY1V2FRd3o4VW1GOUp3dHB6SHFxd0QtSWV6RkNxc0RBMGNPMGE2OThuV3kzejRjM091TEZCOUdaSzV4WVVVNTFfX1dYamg4SVliOFcwbXJWazJTVDgzWFpfZjV1LXZJYzRIb243VTlPMEpFS3JRelpPNm41YzdQT0xQTEhvQ1cxSVA5dzhCZjZBbFFncjBYMmgtYWVhWV9UNllyVTFDVWtJSmpYV0x5?oc=5",
-   "quelle": "MeinBezirk.at",
-   "datum": "2026-12-18T08:59+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Mani macht den Job",
-   "text": "Er soll tun, was in der Werkstatt keiner wirklich gern macht: Räder wechseln. „Mani 1“ ist das erste Produkt des Start-ups Manatop. Im Praxistest muss der Roboter ab 2027 zeigen, was er draufhat.",
-   "url": "https://www.kfz-betrieb.vogel.de/mani-macht-den-job-a-d0a40f9b2d767b8a20295340bae0f711/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T08:59+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Traditionswerkstatt in Simmering startet mit neuem Inhaber durch",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1U0THotbTE2Y0MyTWFSejdxVTBZbkxwY3lIdFRzNkpmR0lxZ3RVRDljYjhSVngwSG1YM0NvVW5kV1BqTG45ZHlvYnplb0JSV1E3WE12Wm5jQmNsMG5aZC0zV2ZvU3otTGM4YnBza3NUQ3dBSXp3UlFJdlhTLUxpcnJtaDZBYnh4WmJSZ0Y4cUdkV21meC1XWjctdDhRMnNIc3d3dThCNUlJdnNjMHZUZWhYQkc4d2Jo?oc=5",
-   "quelle": "MeinBezirk.at",
-   "datum": "2026-12-18T08:59+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "SuperPanther vertraut bei Ersatzteillogistik auf DHL",
-   "text": "SuperPanther beauftragt DHL Supply Chain mit der Lagerung und Verteilung der Ersatzteile für den E-Lkw eTopas 600. Dazu hat der chinesische Hersteller nun zunächst 1.300 Quadratmeter Lagerfläche im niederländischen Holtum angemietet. Parallel wächst …",
-   "url": "https://www.electrive.net/2026/12/18/superpanther-ersatzteillogistik-dhl/",
-   "quelle": "electrive",
-   "datum": "2026-12-18T08:30+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Ich bin ein Luxusauto aus China gefahren – sein Preis dürfte die US-Autoindustrie nervös machen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON19GRkYtSE1JUXVTM05JUlNOZng2SzFrcG52MDI2aFZQTGhBSjN2dTM0X2JweEU1Y0gwYzFFbWR2WDdTUUlBZ1gxWWNDeS1wZDdPNFBzbzRkVGJWWWFaYWpUY1FJaWJMTWhyMVUxUW5STHVlc05nOTRuSGR5dTNCdVpvb0tTVk1nQWozRXJYQjUzbTg1M2lCOGlBOU5FclVkQ0xaZmJQZDV0SWZhOE4xNHdQd3M1bk5RMmw0XzBHT0VGLWVycUZqZmN1aFltdnFHNDg2RGpKY2c?oc=5",
-   "quelle": "Business Insider Deutschland",
-   "datum": "2026-12-18T08:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "DAT will SoH per Telemetrie ermitteln",
-   "text": "Die Deutsche Automobil-Treuhand entwickelt gemeinsam mit der Hochschule Esslingen ein neues Verfahren, um den Batteriezustand eines E-Autos berührungslos zu ermitteln.",
-   "url": "https://www.kfz-betrieb.vogel.de/dat-will-soh-per-telemetrie-ermitteln-a-6f01a0a019d44272c46a840c8ab2b797/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T08:13+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Kim Long Motor eröffnet Batteriewerk mit BYD-Technologie in Vietnam",
-   "text": "Der vietnamesische Fahrzeughersteller Kim Long Motor hat in Hue eine Batteriefabrik eröffnet, die auf Technologie von BYD basiert. Die jährliche Produktionskapazität soll zunächst bei 3 GWh liegen und in einer zweiten Ausbaustufe auf 6 GWh steigen. Das …",
-   "url": "https://www.electrive.net/2026/12/18/kim-long-motor-batteriewerk-byd/",
-   "quelle": "electrive",
-   "datum": "2026-12-18T08:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Von Kfz-Werkstatt bis Familienbetrieb alle 53 Fachbranchen klar gegliedert",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnBiXzdScWh1aWduYUJZX29GdjcxY3pxSmxFXzl1X3o0VnAyUWJETDFmV1I2SkY0eW5tYXlSMjBUdTlyNklNeEF2T3VHcXQ5ME9UNWFLam1Sd2JtanUyYTVxSTM5MHJRTVQ4VVc0cGV1NmVlcjNqSXhQSmduZGNGS0tRakZvNXNWODhyQ3BhYndIYXRuU3kzQUlIczRiQW9lendMaVRWblNXdy1URWloczRzcVg?oc=5",
-   "quelle": "openPR.de",
-   "datum": "2026-12-18T08:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Porsche AG Aktienanalyse: ifo-Dämpfer trotz 6,9% Marge",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTdJR1pfR3lzYThiX3ppTGdxRndsWnZRb2p4dU5jMmNhMlpPQ2xXTTdPVlhKZEQwU0hUSVpJTG1iUC01bjk4WjBYRUFqT1VQOFYxZzRqb2dSRExEWXZNbm51QXBSczhVbUFHTWEtZDFwN0o2T2ZJYTJrSTd6Y204NGFjTDQwZmZoNmdz?oc=5",
-   "quelle": "AktienCheck.de",
-   "datum": "2026-12-18T07:57+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Kaufprämie: China führt bei E-Autos und Plug-in-Hybriden",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPemc5d3REc3l2X0hXZWExenI1VGUtTlNCa1hMaVQwdk14c2p3RTgwZHM4QTI4TmFCWGhzQzdPMnFZUlpuMFNyVWlMa1NMa3RhLXRZZWp5ZExVRmhSOU1fYWFIdENPb3VCQjJvZVpGRkRibEM1WjV5bHh2clFpLUpERXcwTWg1UFNQajhmbkVZY3NWNzJUQ2RzLTg3NTlKX0ZGbENjWlVfMVNWXzAwbGhBR0RIc3NRNEs4RDg0QnpMc3p2VlhGci1LMUwyMnoweWFST1BiQUxrWFdZT2M?oc=5",
-   "quelle": "elektroniknet",
-   "datum": "2026-12-18T06:32+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "E-Auto-Prämie: Rund jedes vierte geförderte Elektroauto aus China",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0FZNTc2ZTJvbWhfZ09GOHhWS1F2UFU1MC0yR0J4cXJYc1FsVGZqS3RLa2txR1pQQjh5OUZjZGZEaU83U0ZyX2xWSlA1WnRMSjRRdFM5ZG1MU0RQOU9SRlFXbU5ITXRtZ0dHQkM2bTE4QjlPOWRGOW1SMVJhQktRODBDakhYbk5rRWl1V1lCYVcybHZIei15dWxrUTJkeS12emFLSXd4ZGllS21WWHUxN2diR1ZBNmgyRXc?oc=5",
-   "quelle": "WirtschaftsWoche",
-   "datum": "2026-12-18T06:25+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Beresa – Mit Weitblick wachsen",
-   "text": "Die Münsteraner Handelsgruppe nähert sich der Umsatzmilliarde, erweitert ihr Markenportfolio mit Ford und Genesis und treibt die Digitalisierung ihrer Prozesse voran.",
-   "url": "https://www.kfz-betrieb.vogel.de/beresa-mit-weitblick-wachsen-a-48a92028bb2769190491668b24d00458/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T06:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Kompetenz aufbauen, Können zeigen",
-   "text": "Nur 35 Prozent trauen freien Werkstätten zu, ein E-Auto uneingeschränkt fachgerecht zu reparieren. Beim Hochvolt-System ist das Zutrauen noch geringer. Wir zeigen, wie die Lage aussieht, was Einsteiger und E-Profis jetzt tun können und welche Neuheiten bei …",
-   "url": "https://www.kfz-betrieb.vogel.de/kompetenz-aufbauen-koennen-zeigen-a-d3abd1aba64652284bcc6e4609876ed8/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-18T06:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Der Übergang zu Elektrofahrzeugen erfordert eine synchronisierte Ladeinfrastruktur.",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15cmJyWWFMZGd6SUNSTXlQNjVXSFRWZnA0VGdoX2RiQVdDcTRQYWVUMDktcmVTZ184bEU0TXRpTW5kVzFZd0pVWEtrYVVVSGs1TEtqa1E2d1FKRHE3OTZtRU16bEhaN0Z5WGRTZ3lIV2xKUjhKbk1GS3lUYw?oc=5",
-   "quelle": "Vietnam.vn",
-   "datum": "2026-12-18T05:11+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Autoindustrie - Lufthansa und Mercedes fordern Korrekturen in Klimapolitik",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmV3lBWjBNX0phaE5NQVN1Q0FiQmY0ZW1yaVBhZ2VQTHdmYlZsZDhaaWl1dmpqTktQd2phd2NHT0gwMWhvNV9HLUZGenlkVk94UF9jelV0aWZlS3RxQjhBUTNB?oc=5",
-   "quelle": "UNTERNEHMEN-HEUTE.de",
-   "datum": "2026-12-18T05:10+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Mehr Elektroautos trotz Gegenwind aus Brüssel",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWV2ejI4b0lST1g0blotY29FY0lCWEtmUVFKeGJ2eVQ2T0g0UlRtN0JjRnl3eGdYWmVGQnVXNG9VOE5VMmVRd1BKM3VrM0syQVA4LUMtVE1yckdNbUQ3Zk8tSEN2Wlo4OU9UNVphWHp4cjdwZkVPQjRvXzVRREZCUTdB?oc=5",
-   "quelle": "Elektroauto-News",
-   "datum": "2026-12-18T04:56+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Länger arbeiten für sichere Jobs?",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yUjhZRkhiRHdsenJmQ3djQ0NaWW0tXzR3TmpTY0c1R0NJVzRRb0ZqRDVpZm1heEk3eHNKVmtWUTNIRmpxWWpObTlNWjN5VzhsUVBuUG1MakJhU181eG9wVkE4bnJRcjNsRkRGWS0zRFNRSEZEaTFJaDF3?oc=5",
-   "quelle": "workzeitung.ch",
-   "datum": "2026-12-18T04:38+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Alte Mehrfamilienhäuser stehen vor der Herausforderung von Ladestationen für Elektrofahrzeuge: Die Einhaltung neuer Vorschriften ist nicht einfach eine Frage des Geldes.",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORE5tbW9HWkV0Q09Zc3VoaEFFLVVGbUJjRG02dThZTlN4MHdZVjNmTkFjVFlCZ2xQTzNMWldFRG56b2xxNWZyZzNxbldjX09tUDlyRnZpOGtQa3pRX3FVRlVWaGhwWTl2WHBJUkVyTms1NS1ydlYzUEduYjRfRkd1VFpWdnU0T0x5dFFwbE1yb29vSGl4UEFMM243UktQeEx6dFFLMjRpQlRDRFVVV3QyNV9RZ2hDSDRyZnd0SXE0azFONWZDSDVXa05B?oc=5",
-   "quelle": "Vietnam.vn",
-   "datum": "2026-12-18T01:47+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Häusler-Gruppe trauert um ihren Inhaber",
-   "text": "Manfred Freiherr von Forstner hat den Münchner Traditionshändler Häusler Automobil über Jahrzehnte hinweg geprägt. Bereits im November starb er im Alter von 78 Jahren.",
-   "url": "https://www.kfz-betrieb.vogel.de/haeusler-gruppe-trauert-um-ihren-inhaber-a-865beb966b2d8d4b01a48f8c69f9370b/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:48+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "ZDK begrüßt Votum für mehr Technologieoffenheit",
-   "text": "Die Transformation muss technologieoffen gestaltet sein, deshalb begrüßt der ZDK die Entscheidung des EU-Parlaments, das Verbrenner-Aus aufzuweichen. Die E-Mobilität bleibt aber weiter wichtiger Baustein.",
-   "url": "https://www.kfz-betrieb.vogel.de/zdk-begruesst-votum-fuer-mehr-technologieoffenheit-a-79c5b25d2824f70c7e94359921d9edab/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:41+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "ZDK begrüßt digitalen Führerschein aufs Handy",
-   "text": "Ab sofort können Autofahrer ihren Führerschein digital mit sich führen. Der ZDK begrüßt die Einführung der i-Kfz-App, fordert aber mehr Tempo beim i-Kfz.",
-   "url": "https://www.kfz-betrieb.vogel.de/zdk-begruesst-digitalen-fuehrerschein-aufs-handy-a-ee2a2546848aa66aaeba876ae76fe46a/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:41+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Cloppenburg wird Volvo-Händler",
-   "text": "Die schwedische Premiummarke hat weitere Lücken in ihrem Händlernetz geschlossen: Die Düsseldorfer Autohausgruppe Cloppenburg eröffnet 2027 gleich vier Volvo-Standorte in Rheinhessen und Franken.",
-   "url": "https://www.kfz-betrieb.vogel.de/cloppenburg-wird-volvo-haendler-a-3fdf44c8969d4510f8d78ad2134fc670/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:39+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Rhein-Gruppe vertreibt Omoda und Jaecoo",
-   "text": "Die bislang auf BMW und Mini spezialisierte Handelsgruppe wird Partner von Omoda und Jaecoo. Rhein verkauft die Autos der gemeinsam vertriebenen Marken aus dem Chery-Konzern künftig in Würzburg und Heilbronn.",
-   "url": "https://www.kfz-betrieb.vogel.de/rhein-gruppe-vertreibt-omoda-und-jaecoo-a-d4273adfc4d6ffc00049e67db2a530fa/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:37+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Motor Center Heinen leitet Sanierung in Eigenverwaltung ein",
-   "text": "Die Dortmunder Mehrmarken-Autohausgruppe Motor Center Heinen befindet sich im vorläufigen Eigenverwaltungsverfahren. Die Gründe für den Liquiditätsengpass sind vielschichtig.",
-   "url": "https://www.kfz-betrieb.vogel.de/motor-center-heinen-leitet-sanierung-in-eigenverwaltung-ein-a-fb57e1e17360e6e496fe5ffa15b78f13/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:35+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Citroën- und DS-Spitze neu besetzt",
-   "text": "Nach dem Wechsel von Thomas Goldboom zu Opel rückt im Februar Benedikt Wiesmann an die Spitze von Citroën in Deutschland. Die Aktivitäten von DS steuert Anna-Elena Jung.",
-   "url": "https://www.kfz-betrieb.vogel.de/citroen-und-ds-spitze-neu-besetzt-a-47480ad09fe05103d1d95951913735b3/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:34+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Huettl bleibt vage",
-   "text": "Die Stellantis-Partner tun sich schwer mit ihrer Unterschrift unter die neuen Händlerverträge. Noch immer ist nicht klar, wie viele an Bord bleiben.",
-   "url": "https://www.kfz-betrieb.vogel.de/huettl-bleibt-vage-a-4bdd02085869d3b837ed765fe357a1bc/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T17:13+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "US-Senat stimmt für verschärftes Verbot von Autos aus China",
-   "text": "Der US-Senat hat einem weitreichenden Verbot von Fahrzeugen und Fahrzeugtechnologien aus China zugestimmt. Allerdings muss das Repräsentantenhaus noch einmal über die Vorlage abstimmen, bevor sie US-Präsident Donald Trump zur Unterschrift vorgelegt werden …",
-   "url": "https://www.electrive.net/2026/12/17/us-senat-stimmt-fuer-verschaerftes-verbot-von-autos-aus-china/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T16:30+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "Mehr als nur Basismobilität",
-   "text": "Das zum chinesischen SAIC-Konzern gehörende Fabrikat MG ist auf Wachstumkurs. Gleichzeitig will sich die Marke auch technologisch nach oben entwickeln. In China konnten sich Händler informieren, was MG an Produkten und Technologie im Köcher hat.",
-   "url": "https://www.kfz-betrieb.vogel.de/mehr-als-nur-basismobilitaet-a-076df4db4f4d96cbcfe9a3773b600851/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T16:00+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "Renault Twingo spart sich die Sterne beim NCAP-Crashtest",
-   "text": "Euro NCAP hat die Sicherheitsbewertungen von sieben neuen Elektro- und Hybridmodellen veröffentlicht. Während sechs der sieben Fahrzeuge zumindest mit optionaler Sicherheitsausstattung die Höchstwertung von fünf Sternen erreichen, muss sich der neue Renault …",
-   "url": "https://www.electrive.net/2026/12/17/renault-twingo-zwei-sterne-euro-ncap/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T16:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Mennekes stellt Amtron-Angebot ab 2027 auf AFIR-konforme Geräte um",
-   "text": "Mennekes nimmt zum 31. Dezember 2026 die Wallboxen Amtron 4You 100 und Amtron 4You 300 aus dem Programm. Stattdessen setzt der Hersteller ab 2027 auf die AFIR-konforme Amtron 4You 400. Zum 1. Januar 2027 übernimmt zudem Wolfgang Dotzler die Vertriebsleitung …",
-   "url": "https://www.electrive.net/2026/12/17/mennekes-stellt-amtron-angebot-ab-2027-auf-afir-konforme-geraete-um/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T15:30+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "Audi erweitert Produktion in South Carolina - Wirtschaft - SZ.de",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50TmtYUXJfU3dYTzVxb2lOdEJoSmJkdHZHc1VVd3JQbHlhZDlwREJObUNnSm5DenFDSjNUUDEyU0M4aXlIb2o5ZTlCUERyRHJiN3NISkh2Vi1nMndqei1Ncjk3SWN2aVA2Y05oenZzZ01zVnhsYVFvQkR3?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-17T15:09+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Hyundai macht Porsche-Manager zum neuen Entwicklungschef für Europa",
-   "text": "Dr. Ingo Albers wird neuer Chef des Hyundai Motor Europe Technical Center (HMETC) in Rüsselsheim und somit zum Leiter des europäischen Forschungs- und Entwicklungszentrums. Albers kommt aus der Forschung und Entwicklung bei Porsche und hat dort u.a. …",
-   "url": "https://www.electrive.net/2026/12/17/hyundai-macht-porsche-manager-zum-neuen-entwicklungschef-fuer-europa/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T15:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Tesa und Trumpf wollen Ausschuss in der Batteriezellfertigung reduzieren",
-   "text": "Der Klebebandhersteller Tesa und der Laserspezialist Trumpf entwickeln gemeinsam Verfahren zum Aufbringen und gezielten Ablösen von Isolierklebebändern auf Batteriezellen. Damit wollen die Partner Nachbearbeitungszeiten verkürzen, Prozesskosten senken und …",
-   "url": "https://www.electrive.net/2026/12/17/tesa-trumpf-laser-batteriefertigung/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T14:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "ZDK begrüßt Lockerung des Verbrennerverbots",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTF4cmU0cElNcy1DbUVMNlUyTExISWFJNmFFbUktVDgzaGRHLUVDOWlMZ283VkpuT3gtU0NqX2ZRRkJacE5UV2xMSUtyRVk0dTAtZTAtb2d0Tmx0OVQ4SDYyeWlFVHNMOGlIc2ZIYkJuaUtVNGd1My02SllMeWkzNUFUdHRUeEROa0hQY1NzTVhhamlBaWo4?oc=5",
-   "quelle": "Deutsches Handwerksblatt",
-   "datum": "2026-12-17T14:13+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "ZDK begüßt Lockerung des Verbrennerverbots",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTItWjBzd2NZWTRMRU8xTDJrR0oxd0dJTER0VFBnMTBnTUpzTTNCZEhaRjVVN0V6dlBDc1g2WmtvUUtHYmR2ZGlWY1EyWUFpR3RUcHZaT2dnVnNXWWdyVk9oeXJkd2w3c29jc3BnWE9DbWxCd1R2LWdWbnZVMmdDNmhicm1LMHpCbi1Ham1Ub1FDYnRMSWc?oc=5",
-   "quelle": "Deutsches Handwerksblatt",
-   "datum": "2026-12-17T14:13+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Stadtwerke Leipzig reduzieren ihre Ladepreise",
-   "text": "Die Leipziger Stadtwerke gehen mit ihren Ladepreisen herunter – und zwar in allen Tarifstufen um etwa 2,3 Cent pro Kilowattstunde brutto. So können Kunden, die zum Vorteilspreis laden, nun Strom für knapp 43 ct/kWh an AC-Säulen und für 53 ct/kWh an DC-Ladern …",
-   "url": "https://www.electrive.net/2026/12/17/stadtwerke-leipzig-reduzieren-ihre-ladepreise/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T14:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Die Fabrik als Wettbewerbsvorteil",
-   "text": "Virtuelle Testfahrten, autonome Roboter und digitale Qualitätskontrollen: Wie Kia die industrielle Basis für seine Nutzfahrzeugoffensive schafft.",
-   "url": "https://www.kfz-betrieb.vogel.de/die-fabrik-als-wettbewerbsvorteil-a-e5c552a4a1b1a0db3f8e8a2df888b452/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T13:54+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Drei Elektroauto-Schwachstellen: Es sind nicht die Batterien!",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmswUnF0SnJwbzNJb3M3R1FnNXlKWE5Mb1preTVFbFhtTEtUQ0lVSHhWZHFvRWdvMHpiWEdkNFM3YkhQSFZpa1ZTWFZnWXNLTVJ3QkZVTjQxNlY2SzU3ZFhaS2F0d3VGTUJrVXFnN0dwZEhpTkFqRDFUd29RV21qX0stZEJybWJrMkppbDQybldGQQ?oc=5",
-   "quelle": "Autobild.de",
-   "datum": "2026-12-17T13:31+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "CATL treibt Feststoffbatterie-Entwicklung mit sieben Patentanmeldungen voran",
-   "text": "Der chinesische Batteriehersteller CATL treibt die Entwicklung von Feststoffbatterien voran. Sieben neu veröffentlichte Patentanmeldungen befassen sich unter anderem mit dem Kontakt zwischen Kathode und Elektrolyt, der Überwachung des Zellzustands und der …",
-   "url": "https://www.electrive.net/2026/12/17/catl-patente-feststoffbatterien/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T13:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Opel prüft Kooperationen im Werk Eisenach – andere Hersteller könnten dort Autos bauen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd256R1JXR2lxQzhMV3lSLThjV0l1RDFvZ2FxNGo1YzQtLVktWWZWcDk2UlVVUm05X1B3eTlhQk9DU2RWaG5zZjJtalJwTzFGMEx4RlRsV3NNcDJRY2FLQmd5SjEtb2lLdThxeFQ2R2VmRFJfTEZHRUNuckNYUnpZVDRGVGpiWWxDc1lULVYzRTFsbDN3NGJFNnRQV3BTMk1vQnNtX1lUQmFoNVpteEJoNXhYVEpqQQ?oc=5",
-   "quelle": "Main-Spitze",
-   "datum": "2026-12-17T13:30+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Keine Angst, das ist nur ein Yoke",
-   "text": "Der RZ ist das bisher einzige batterieelektrische Fahrzeug von Lexus. Und noch etwas macht ihn besonders: das Steer-by-Wire-System mit dem Yoke-Lenkrad. Was das beim Fahren bringt, haben wir getestet.",
-   "url": "https://www.kfz-betrieb.vogel.de/keine-angst-das-ist-nur-ein-yoke-a-c6a3b021b60521fa227f2330241bcbb8/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T13:06+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "WOW – Aufrüstung für die Diagnose",
-   "text": "Die Würth Online World (WOW) bietet für seine Diagnosesoftware ein weiteres Software-Update an. Die Aktualisierung umfasst neben der Prüfung des Batteriezustands auch Anpassungen bei den Ausleseprozessen.",
-   "url": "https://www.kfz-betrieb.vogel.de/wow-aufruestung-fuer-die-diagnose-a-c255a79e8f71b1867dfa4c9a3aaa2601/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-17T13:01+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "G3 Holding übernimmt Voltfactory: Über 30 Prozent Umsatzplus erwartet",
-   "text": "Durch den Erwerb sämtlicher Anteile an der Voltfactory Holding GmbH gehört die Voltfactory GmbH nun zu 100 Prozent zur G3 Holding GmbH. Alleiniger Eigentümer der G3 Holding ist Stefan Gaigg, der die Voltfactory GmbH als Geschäftsführer leitet. Der …",
-   "url": "https://www.electrive.net/2026/12/17/g3-holding-uebernimmt-voltfactory/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T13:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Volkswagen: Konzernspitze will Sparkurs noch weiter verschärfen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaW02T1hueS1uWTFCN3NzbzdGaXBRWWxzWlVWSEtMXy1sTnFBeFdNdWtmUGdxZFFCajNIQXYxMGswcG1LaWxJR3hCOVgtb0QxSTQ5NXBscVFSY3BhcUsyNUE1Szh2RDY5ZFlfRmRzSWNROVNUd29BQnVLNmlxRWVVMWF2MXp0cWtjMWI2T2t2MzJRUDZPckNVWHhQck5fS0xuQzVBc1NhRHQzNVBUekRMTA?oc=5",
-   "quelle": "autohaus.de",
-   "datum": "2026-12-17T12:43+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "26 neue Schnellladepunkte: EnBW nimmt Ladepark in Giengen in Betrieb",
-   "text": "Die EnBW hat im Giengener Industriepark A7 in Baden-Württemberg ihren größten Schnellladepark Süddeutschlands mit insgesamt 26 Schnellladepunkten eröffnet. Erstmals im Schnellladenetz der EnBW stehen dort öffentlich zugängliche Ladestationen im …",
-   "url": "https://www.electrive.net/2026/12/17/26-neue-schnellladepunkte-enbw-nimmt-ladepark-in-giengen-in-betrieb/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T12:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Volkswagen gegen Toyota: Warum die Japaner mehr als doppelt so profitabel sind",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHdHZjZvc0tyc085RHJHWnp0WGZuRW9GOVBUZDdOSkg5N2kzU2lHVUtFSUVjYTh0cXl3NGJKVUZtVV9vR05tOWhCcERPNHdhazEwbm0tUGcwZkEtQ3ctZHRuM2Nvb3E3YWtPa0piSlU5Zlg0WS1kaU1QUnJtMEJWbHhYbDBIbHJI?oc=5",
-   "quelle": "Industriemagazin",
-   "datum": "2026-12-17T12:30+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Aufgeweichte Flottenziele in Brüssel beschlossen: Der E-Auto-Markt erreicht neue Spitzenwerte",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMkQ1Z3NfY0psMkxHZnlaZm1qWFltWW96b3NxQmdESEZzS1d1YTRpMDFhaDR2RFlhQjRpOTg2bEFFVXBIdFE4djk4dVh1NHFkOG5ZRE9kMmNYOUJxUnJ2RmhneVl1VzhKcmprd01PWmh1dmVoaTR4dmNYTElNcXktNVU2aXgtOUJPTUpCR3hnN0dBS2lhSzhmSG03NXBRdWZNZHc3eWM1bEVqblZENnRHTUNpbV8xVnZDQm9iYUpPT1RSN3k5UDVCQUVBTWVJVWZNOXNLVkZYdnctVzdYeG9MaE45bmg?oc=5",
-   "quelle": "Leipziger Zeitung",
-   "datum": "2026-12-17T12:02+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Hyundai integriert Tesla Supercharger in seinen Ladedienst in Europa",
-   "text": "Der Ladedienst \"Charge myHyundai\" des südkoreanischen Autoherstellers ermöglicht es Kunden in Europa ab sofort, die Schnellladeladestationen von Teslas Supercharger-Netzwerk zu nutzen. Dadurch erhalten die Nutzer Zugang zu mehr als 20.000 zusätzliche …",
-   "url": "https://www.electrive.net/2026/12/17/hyundai-integriert-tesla-supercharger-in-seinen-ladedienst-in-europa/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T12:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Grab beteiligt sich an der Veranstaltung zur Umstellung auf Elektrofahrzeuge und unterstützt Fahrer beim Wechsel zu Elektrofahrzeugen.",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1VUcGY3d2ZkMHZyTXM5dS1Yd0JKSkpQMWI2Z3JYaXlzVW5pbHdadVN6UVkxdm5TQVBLTWZWVk9RcmNMY24za1pZUUYwTUhxYl9qT3FSOXFkSFlqTHN5ejF1eDFvc2tBdnloU1dZekQzaVZsNXJGUEpKcGNoNUtHZmV2SEdpR0NOUWcwb2RzVGRIU3FpYUhYXzN1Nm5jUQ?oc=5",
-   "quelle": "Vietnam.vn",
-   "datum": "2026-12-17T11:56+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "P3 Group: Nicht die Ladeleistung entscheidet über den E-Lkw-Hochlauf",
-   "text": "„Der E-Truck ist ready. Da sind wir 100 Prozent von überzeugt.“ Mit dieser selbstbewussten Einschätzung eröffnet Markus Hackmann von der P3 Group bei unserer Online-Konferenz electrive LIVE den Blick auf die nächsten Schritte bei der Elektrifizierung des …",
-   "url": "https://www.electrive.net/2026/12/17/p3-vortrag-e-lkw-hochlauf/",
-   "quelle": "electrive",
-   "datum": "2026-12-17T11:30+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "E-Auto-Service: Freie Werkstätten müssen um Vertrauen kämpfen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1NiVi0zR2tRMjYxZE5aQjZPTEZNNTlIb3RSYW1tS2ZIZkVTaTRTRlZuTjV0d2J3WS03MlF6eTFCeEdqdUlHN1QwRjd4SGNPU0tIejdiUnBwWWltTmNWOHVkc0JuNlF4RHN3N1hWaVd4X0hxMjZ6bEtvLWRYOVByMW9NZHZES2JYMDhweW5kNU5zWXdRcFpzTmptVjFfOTBPM05KcUFVbzd2RE04Skowbm5GUFdkcjB4SFpkS2ZPVURneDRnZlduLXZ3?oc=5",
-   "quelle": "autoservicepraxis.de",
-   "datum": "2026-12-17T11:19+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Mercedes-Verbot in den USA? Der bizarre Machtkampf um Deutschlands Autoriesen",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWJqb3dPZjFoYk9hc0FEbzdCUFFuSjhQSTh0S1hpNlZNZXBqN2ZtVXQzSENXZW8wM1FMN3FPVHBGSmlGeEs1Q09hdXJjN0tGbUc4aG13X3RKOUYyeWZyWXI1Z20tVnNsSzd1Y29HT1hRa1l3eUdEcmR5ZV96emhFRg?oc=5",
-   "quelle": "Industriemagazin",
-   "datum": "2026-12-17T11:11+00:00",
-   "kat": "hersteller"
-  },
-  {
    "titel": "Audi: IG Metall sieht bis zu 12.500 weitere Stellen bedroht",
    "text": "Nach Angaben der Arbeitnehmerseite fordert Audi den Abbau von bis zu 12.500 weiteren Stellen in Deutschland sowie Einschnitte bei Entgelt, Zulagen und Ergebnisbeteiligung. Dazu gehört auch ein Einstellungs- und Übernahmestopp für Auszubildende bis 2031. Es handelt sich um Maximalforderungen; die Verhandlungen sollen in den kommenden Wochen beginnen. Bereits im Vorjahr hatte Audi bis zu 7.500 Stellen streichen wollen.",
    "url": "https://www.onvista.de/news/2026/12-07-laut-ig-metall-bis-zu-12-500-stellen-bei-vw-tochter-audi-bedroht-0-10-26588247",
@@ -1232,24 +1248,6 @@
    "datum": "2026-12-02T06:00+00:00",
    "kat": "markt",
    "unterricht": "Gute Vergleichsrechnung für Azubis: Kosten pro 100 km für ein E-Auto (Heimladen vs. Schnellladen) und einen Verbrenner mit 6 l/100 km."
-  },
-  {
-   "titel": "Euro 7 gilt seit 29. November für neue Typgenehmigungen",
-   "text": "Neu typgenehmigte Pkw und leichte Nutzfahrzeuge müssen seit dem 29. November 2026 die Abgasnorm Euro 7 erfüllen, ab 29. November 2027 gilt sie für alle Neuzulassungen; Bestandsfahrzeuge sind nicht betroffen. Erstmals gibt es Grenzwerte für Bremsabrieb – auch bei E-Autos. Antriebsbatterien müssen nach 5 Jahren oder 100.000 km noch mindestens 80 % und nach 8 Jahren oder 160.000 km mindestens 72 % ihrer Kapazität haben.",
-   "url": "https://www.autoservicepraxis.de/nachrichten/autobranche/abgasnorm-euro-7-neue-regeln-in-kraft-3943795",
-   "quelle": "AUTO SERVICE PRAXIS",
-   "datum": "2026-12-01T06:00+00:00",
-   "kat": "politik",
-   "unterricht": "Schöne Brücke zwischen Abgas-, Bremsen- und Hochvolttechnik: Warum regelt eine Abgasnorm plötzlich auch Bremsstaub und Batteriealterung?"
-  },
-  {
-   "titel": "Gericht: Wer zu oft fehlt, darf nicht zur Abschlussprüfung",
-   "text": "Das Verwaltungsgericht Gießen hat im Eilverfahren entschieden, dass ein Azubi mit 83 Fehltagen in der Berufsschule und 339 im Betrieb vorerst nicht zu Teil 2 der Abschlussprüfung zugelassen wird (Az. 8 L 4527/26.GI, nicht rechtskräftig). Hohe Fehlzeiten schließen eine Zulassung nicht automatisch aus, entscheidend ist, ob das Ausbildungsziel noch erreichbar ist. Gute Berufsschulnoten reichten dem Gericht dafür nicht.",
-   "url": "https://www.handwerksblatt.de/betriebsfuehrung/wer-zu-oft-fehlt-darf-nicht-zur-pruefung",
-   "quelle": "Handwerksblatt",
-   "datum": "2026-12-01T06:00+00:00",
-   "kat": "ausbildung",
-   "unterricht": "Gesprächsanlass im Kurs: Warum zählt für die Prüfungszulassung nicht nur die Note, sondern auch die tatsächlich erlernte Praxis im Betrieb?"
   }
  ]
 }
