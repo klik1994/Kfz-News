@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T13:38+00:00",
+ "stand": "2027-01-02T12:11+00:00",
  "quellen": [
   {
    "name": "kfz-betrieb",
@@ -19,7 +19,7 @@
   {
    "name": "Google News: Kfz-Gewerbe",
    "ok": true,
-   "anzahl": 11
+   "anzahl": 10
   },
   {
    "name": "Google News: Autoindustrie",
@@ -34,15 +34,127 @@
   {
    "name": "Google News: Hochvolt & Diagnose",
    "ok": true,
-   "anzahl": 2
+   "anzahl": 1
   },
   {
    "name": "Google News: Kfz-Ausbildung",
    "ok": true,
-   "anzahl": 12
+   "anzahl": 11
   }
  ],
  "meldungen": [
+  {
+   "titel": "ifeu-Analyse: E-Lkw kann im Fernverkehr mit Diesel mithalten",
+   "text": "Der E-Lkw ist in vielen Bereichen weiter, als manche Debatten vermuten lassen. Im Fernverkehr kann er unter bestimmten Voraussetzungen bereits mit dem Diesel konkurrieren. Das zeigt eine aktuelle System- und Kostenanalyse des Instituts für Energie- und …",
+   "url": "https://www.electrive.net/2027/01/02/ifeu-analyse-e-lkw/",
+   "quelle": "electrive",
+   "datum": "2027-01-02T11:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Autoindustrie: BYD wächst trotz Auslandsbooms kaum noch",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVlnejdoNThHdHVKQ3J1X1VVWmxRa2NTQ3FsbF9YdDh1YkFJdzIzUnkzc1NBZDk5WVI0Sm9yVFRQMkY1S2gwZ0NBT2ZtUGhwZ2xUdjdjRmREZDM1SmR3OS01azlCN3NoaWNncWRlSlRuNlR2ZmE4MDF4SHdBamhEYnR1X1h5NzdIVEJvd2pvTTNnc3NyR1g0QV9JM1dpdHRyT2NmVGZERnE0MGs?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "datum": "2027-01-02T10:17+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Autowerkstatt und Techno-Beats: Wie Sintia Melar gleich zwei Männerdomänen meistert",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWm5HcXBjY25YZm1idzhPNjlBeGFTbk5sYWthcGdYdEM5U3VoanJOY3htdVo1dHBwOGswLVUzaDZ0cnpTaWcwWVNnenNBZFhJV2U1anZkcF9tQURrdWRpcm1kQnoxSEFjXzBNSTgzMFhuSjZLSnItZXFfeGhqLW1tV0g0NVpzendoVVY2S3NaZUFGVlpVd1I2dDl6RHBWMjBEc2g3MVVIc3dhZm5mNGRLTEVHYk1nVjdTSlVDWVQwX2FfdkduQTYwaUtaWWZES1NmLU9vaHk2clVTZHlzTHBDb0JCakVyVWQ0S0NJ?oc=5",
+   "quelle": "WAZ",
+   "datum": "2027-01-02T08:50+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Kestenholz-Gruppe Deutschland – Ein Stern genügt",
+   "text": "Die Kestenholz-Gruppe hat die Mercedes-Benz-Niederlassung Aachen übernommen und investiert kräftig in bestehende Betriebe. Zusätzliche Marken sind für die Schweizer kein Thema.",
+   "url": "https://www.kfz-betrieb.vogel.de/kestenholz-gruppe-deutschland-ein-stern-genuegt-a-bc53ae3af2e86ca826a257cdd1066fcd/",
+   "quelle": "kfz-betrieb",
+   "datum": "2027-01-02T06:00+00:00",
+   "kat": "hersteller"
+  },
+  {
+   "titel": "Der Wettlauf um Ladestationen beschleunigt sich, doch die Infrastruktur konnte mit dem Wachstum der Elektrofahrzeuge nicht Schritt halten.",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdlVkT210bUx4U1JtX00wdktZdVh1Q3EtQXdSWGo5UjRIR3BsTVp6VkpJdDdmZzNteEhadjBuN1ptbC14MDI4TmQ3N3VBY2JMSDhOakRvMmwybnUzRU5HeVMtSEN4NmJ1azdDNkdSazh3MDBObzBGcGZEbm9KcU1zdlNYdGdKZEo1ZE1Dc3lHOGVTdWhmV0pkVC03WHU3Zw?oc=5",
+   "quelle": "Vietnam.vn",
+   "datum": "2027-01-02T04:02+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Autoindustrie fordert E-Auto-Prämie nach Kaufdatum",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWVja081c1NFTmpLTno3UTRkZ1pMbHRyVGRrWi13S2ZLenJCX1ltV1F2TUFUZ242SzROcEIzdGtmM3pNVUtlZTFTeEtzbTZRalZGSUt4X29NeUlkTlNMMnFzTjBMbVRTeFNNV0dMbnFKc19xUHE4Z3hpQkNMcXZEMnViLTVmc2RicUFDcHJESUJkbFplaVFPUXdEelo?oc=5",
+   "quelle": "MMnews",
+   "datum": "2027-01-02T02:31+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "E-Auto-Prämie soll laut VDA nach Kaufdatum statt Zulassung gelten",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHBNUEFPYmhDZHp3SGs2dVczdzJoa3BHUWIzdlduRGxXdzRRQUZORFJwejJtNU1Gb3R2WU1MYWdCRldZWE9JOWdhZk93aEdwbUVRTVdHaWJoLWtzamdXUjQ0YkhKWnlzUXhhQWF1SGFtdzhTMVhuUTE5cGJqc1RZTFBzM3BLQWk5eVlXVW1DaUMwSlIzdnNfNngyLTBfSXJCV0MxU08talFGOG51WllhT21PVQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "datum": "2027-01-02T02:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Autoindustrie - VDA erwartet 2027 fast 50 Prozent E-Autos bei Neuzulassungen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84elVJR2lIYXFxY0Fua1VZYTN1aFRzakprUi1RdmQ4NnNORWd2b01oQUhaSzlBZDJSbzhWdlVKRVFLQ09rMFhockNSMGpDYzJBWVV6anpaS3NxV2RDWlk1NUxB?oc=5",
+   "quelle": "UNTERNEHMEN-HEUTE.de",
+   "datum": "2027-01-02T00:05+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Automobilindustrie: VDA erwartet 2027 deutlich mehr neue Elektroautos",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORW9UTHhzb0RSVVF6WEswRUlJWVRCUnExemJ5b1JQbEVZQTEyczNwVzlfZFc3ZDE4SUdvQ0JhZ1U4XzBjM1ZJQ3NtbXpGU1cwd1poMXJfdEotcVNxc2ZBX29kXzlBUC1CcjJzUGhKV1JkZzhwUDE3M1puZTlBd0hSSXVlTXROcEMwUEZiWTJucXJBeURYM3JRRFdndElGal9QSldmMVFmbFk1ajQ2VHFORkRUdHA3OF9sU2h5eE9QNDRFdVdhYXRWUFpPbmgxUFhtSmx2WE8zYw?oc=5",
+   "quelle": "News.de",
+   "datum": "2027-01-02T00:02+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "VDA erwartet 2027 in Deutschland 1,62 Millionen E-Auto-Zulassungen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1RtQUNsdVNKODZIdDNabzlNZXVMMEcyNzJCYUxsY0FNR2FueUtGWDNHWTlJLV9scElhd185TTJOVmpXcVR1MHZXa201UENLR0lCSDV3QWlRQTdrTEJKbmVzT3dGN3FsSER2ZXJseGJQZUhtSF9SZm8ySFpRZjdxWjVBRUR3SEJnRUlqR0hyWVVYTGY0NFVBdGZ4R2xFelZsVWQyS3FkZG1LOFpRU09sS3dEUQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "datum": "2027-01-02T00:00+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Rochade in Otzberg: Fiat-Autohändler zieht aus, eine Werkstatt zieht dafür ein",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSnJ0RzE5ck4zbmpyQ1BvZ0JsMmpWdmx3NTRZdkRTYVZCMWliN3gwVVE2Nl9tYkZOajVoOVFTejlLanhVTUwxWjIyNHMyYWhJWkNZZDR5bEpvNWQzRm1MWHdWRkVnVlA5UngwU2VlbnBXcFctb2FFLWJEV3d6MGd1VzN4UWRfTGtISGVHR2otSUpRbGc5WUljbXBrbklubzBfZXJOUUlzUm9JY3J5WGU1bGR5ckhJM0lDc2pMcGVrc0lUZVVMdjZLLWc0Z00xYUxF?oc=5",
+   "quelle": "Echo Online",
+   "datum": "2027-01-01T14:00+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Flaggschiffe auf Abschiedstour",
+   "text": "Vom familientauglichen Kompaktvan bis zur repräsentativen Luxuslimousine: 2026 mussten zahlreiche Automodelle ihren Platz im Schauraum verlassen. Dabei hat es auch vergleichsweise unkonventionelle Fahrzeuge erwischt.",
+   "url": "https://www.kfz-betrieb.vogel.de/flaggschiffe-auf-abschiedstour-a-574f1724116b9e4adcb82255bbfee080/",
+   "quelle": "kfz-betrieb",
+   "datum": "2027-01-01T13:09+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "„Starke Händler sind im Interesse der Hersteller“",
+   "text": "Die Wirkung der E-Prämie und der Zuwachs chinesischer Marken verändern den Automarkt. Thomas Peckruhn spricht über neue Chancen und Herausforderungen für das Kfz-Gewerbe.",
+   "url": "https://www.kfz-betrieb.vogel.de/starke-haendler-sind-im-interesse-der-hersteller-a-cd2a8a78018b7ad849513c040b710d49/",
+   "quelle": "kfz-betrieb",
+   "datum": "2027-01-01T13:05+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Nach Insolvenz: Autohaus Reinhard wird von Auto Frank übernommen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVdSZUNydFRBTHhPNnFORmcxVFBWTWhEWmpXdTZzN3pqS195UkxyR09qTjVjVV9tX2pIRC1RQVR2QzVIdFRDNVE5SnJXeFVBSDh4cUJXMm4xZjVUc3lERGNacmRWRlJPVTNyTDd5NXBwTFpaRENLVHJPUENSTXpHRWN3WjZTN29tSDR0S2dBQXFfYlRhN3o4Tk9ITDZ0VDZkbDgzZWctZFQ?oc=5",
+   "quelle": "Osthessen|News",
+   "datum": "2027-01-01T13:02+00:00",
+   "kat": "markt"
+  },
   {
    "titel": "Nach Insolvenz: Autohaus Reinhard Buttlar wird von Auto Frank übernommen",
    "text": "",
@@ -52,18 +164,18 @@
    "kat": "markt"
   },
   {
-   "titel": "Handelsstreit eskaliert: Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGlXMjNjclZnaXZNSF9VdjN2bGFLdVpzWWREOU4yMFMzdzYtVUxNbW5IQ1AyMkhFMkZuZWRpbWtHZlJ1LW1oQXRBUFFUdk5sdGI0dHFPb0kta3ZiekVnVUdqNVpoem93c1RPRnVFVWZJcEpaMVlTUWpONzJkNjE3SE91R1ZjSWNnTThzanZDQTdJeHRnNUt0X0ZkM1FEM2FTNEZqT3dRS2JQNDlibnh4blhEdVJFTzRNSUF0WGd6bXRvODJwd2VlSndB?oc=5",
-   "quelle": "WirtschaftsWoche",
-   "datum": "2027-01-01T12:26+00:00",
-   "kat": "politik"
-  },
-  {
    "titel": "US-Kanada-Zölle steigen bei Autos von 25 auf 35 Prozent",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2lpc3d5U1hrSWxWWDBwMVhkemIwYlFhbTBNSno5M0s4UkRrT1pjNnhzN21LbHhkRFU3RWFiN05rLXUwZUxVRlp6ZVVEREJNWU5aZVlpVE9UNDAzbUNVMlJHbF82M0Rfd2JUVWdXT1NDdm5nQVh6dHZzbnQzY0R5Z0xzZjhnazJYWmxyWUdueHI0bnNpYTlfaXlya3dOZG9Sd2J1WG5R?oc=5",
    "quelle": "AD HOC NEWS",
+   "datum": "2027-01-01T12:26+00:00",
+   "kat": "politik"
+  },
+  {
+   "titel": "Handelsstreit eskaliert: Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGlXMjNjclZnaXZNSF9VdjN2bGFLdVpzWWREOU4yMFMzdzYtVUxNbW5IQ1AyMkhFMkZuZWRpbWtHZlJ1LW1oQXRBUFFUdk5sdGI0dHFPb0kta3ZiekVnVUdqNVpoem93c1RPRnVFVWZJcEpaMVlTUWpONzJkNjE3SE91R1ZjSWNnTThzanZDQTdJeHRnNUt0X0ZkM1FEM2FTNEZqT3dRS2JQNDlibnh4blhEdVJFTzRNSUF0WGd6bXRvODJwd2VlSndB?oc=5",
+   "quelle": "WirtschaftsWoche",
    "datum": "2027-01-01T12:26+00:00",
    "kat": "politik"
   },
@@ -92,6 +204,14 @@
    "kat": "politik"
   },
   {
+   "titel": "Trump sperrt chinesische Autos vom US-Markt aus – Peking droht mit Vergeltung",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXNuVnJBZW5yajE3XzkyZnZWMVduZ2lJY182YjVFX1hYaEgxcjN5eTFXcVlxclY5WHVveFk5NjRVZEFZMlJqRGdjOTJGcHh6ME1XbnE0YkxhUHM3aDA0NGJhdFp6QTBhMDQ5RUZCY0FIUHpRdlhoRTlzcGdyRTNHWkVTNDhYQnJ1THFoTVRaSkhFbEc4Wk95UDd1MFNKekl0QVI1bnRuUQ?oc=5",
+   "quelle": "Berliner Zeitung",
+   "datum": "2027-01-01T10:50+00:00",
+   "kat": "markt"
+  },
+  {
    "titel": "Donald Trump erhöht Autozölle auf 35 Prozent – Kanada spricht von Wortbruch",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlg3RXRRb0VCajdKNWRFNG5LNzNsVnpkekRLMU1ZeUZqcEZYVWFFYWQzRm1uZThfNVFEenVxUGlDaHBodlF6eElVVjVrbmV6UE45NFk1VFcxTTB3OVJmWFkzamdNSHlpb3kwQW1hVk0taUlZMnZ3cERfYkdJRjhVbU9CZVg4M04tNHNfeHNoai1XSjBVdDVrUlp5M0JHYmhBT01yV3FGUmdBZ0lLZXN3QjVMcHNWNFZtTkk0STFuVHY5QzI1bzN2STVKbEhnUUdWZlJheVptSzZLYWJTVlFKYlBNZVo5eXFiS1FR?oc=5",
@@ -116,6 +236,22 @@
    "kat": "politik"
   },
   {
+   "titel": "Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUVtOVVQTnk2OTQ2YWlVeW1OZ3NHbnhfbFNKQ1ZtbkV5VWFLQkhBME8zbzhhNmFYbkxCS0JfVGI1cDVHeEh6b1ZVOUpwbWg5S3hDS0ZmN1Vqam5aMnNxYk82OXNYZ1BacDMxRWdSalhINlpINkVuTGFQbzlTdkQ3TDVSTFRRS1I1?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2027-01-01T08:17+00:00",
+   "kat": "werkstatt"
+  },
+  {
+   "titel": "Bundesrat beschließt Neuregelungen für Auto und Verkehr",
+   "text": "Kurz vor Jahresschluss hat der Bundesrat noch einige wichtige politische Weichenstellungen gebilligt. Sie haben für die Kfz-Branche ab Anfang 2027 direkt oder indirekt Relevanz: Sonderrechte für E-Autos, den Spritpreisdeckel und die 12-Uhr-Regelung sowie die …",
+   "url": "https://www.kfz-betrieb.vogel.de/bundesrat-beschliesst-neuregelungen-fuer-auto-und-verkehr-a-0810c781a9ac67796eebb5869c60c321/",
+   "quelle": "kfz-betrieb",
+   "datum": "2027-01-01T07:56+00:00",
+   "kat": "politik"
+  },
+  {
    "titel": "Autoindustrie: BMW und Mercedes rufen in China rund 772.000 Autos zurück",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOGlqaUdVcjd4aFpUUi1KdXJmbE01ZVdHOGQ0Q2Z1UXRxMGtHZTNSaE1MMTQyeUtvUEstTHhhS1Z4eDdpcWR2andpM2xHS09zRmFiVG1qYmU2c0ViLTFJT29vb3Q1UXVMdUJteVdFS1E4Y3pEMWU1aVVoODczS3lLNmE1UUJIblJGdXhqcVY1VFJERVd2NUliSThXV2h1NXRaZkFtRFRYcmNWbkNXdTNRTVZ3V2llbkZKWWtEdXI1UllMU3YxNWs0SDFpLWNVVlNTeUcxeTNydW1aR25MQWY4a19nS2l4MEFNQ05iaFQwcjNBVnozR2pzTjItaXYwdkdCVjUxZ0VB?oc=5",
@@ -130,6 +266,14 @@
    "quelle": "Frankfurter Rundschau",
    "datum": "2027-01-01T07:19+00:00",
    "kat": "politik"
+  },
+  {
+   "titel": "Bosch XC China Präsident intern: Chinas Autoindustrie Wachstum 2027 unter Druck – Auslandsexpansion als entscheidende Chance",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HQ1VKNUR4SVZ3Nm1xYXZvS3RiQ1RzM19wTWRjSWFlNEJZQnFSS0l3b1NwODJpSmZOeFlrSFR4VXFTVkFOdlFzSjVCVEh6alZ2cHRR?oc=5",
+   "quelle": "36Kr",
+   "datum": "2027-01-01T07:05+00:00",
+   "kat": "hersteller"
   },
   {
    "titel": "Kaltenbach-Gruppe – Eigenes Glück schmieden",
@@ -180,6 +324,22 @@
    "kat": "politik"
   },
   {
+   "titel": "Zehn Dinge, die uns am DS-8 aufgefallen sind",
+   "text": "Elektrisches Reisen à la française. Das soll das im vergangenen Jahr neu aufgelegte Marken-Flaggschiff bieten. Wir haben Licht und Schatten erfahren.",
+   "url": "https://www.kfz-betrieb.vogel.de/zehn-dinge-die-uns-am-ds-8-aufgefallen-sind-a-ce3934f1292361aa177fb835df0989a1/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-31T17:34+00:00",
+   "kat": "sonst"
+  },
+  {
+   "titel": "BMW schließt Niederlassungsbetrieb in Hamburg",
+   "text": "Der Münchner Premiumhersteller strafft sein Netz eigener Handelsstandorte. Zum Jahresende schließt der Konzern in Hamburg seine innenstadtnahe Filiale City Süd. Die Tür für weitere Veränderungen in der eigenen Retail-Struktur lässt BMW offen.",
+   "url": "https://www.kfz-betrieb.vogel.de/bmw-schliesst-niederlassungsbetrieb-in-hamburg-a-8f988e71f34b25640575c54deb262850/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-31T16:55+00:00",
+   "kat": "hersteller"
+  },
+  {
    "titel": "Hongkong schreibt 2.510 Quadratmeter großes Grundstück für Ladestation aus",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjlXQ0c3Z1ZqeF9yc3JDN1NIYV9uS3VxM2M3VVlCSF9hUHlCcTV2SjdqUzRoUklKYnlwRzdjTEl3RlpCdVUtN1dwR18wcHloOU5xUERRWWM4enhHQWUxQkJyS28yUkJzVThPMFBiYVB1VmM3dS02U1EtVmhrTUQzbkloU1JTMHJ4U1JrQnYtd0dXakVaamJRN3FzOThnbmtqSUt4cGlR?oc=5",
@@ -196,7 +356,7 @@
    "kat": "politik"
   },
   {
-   "titel": "E-Autos 2026: Bilger meldet mehr als 800.000 Neuzulassungen",
+   "titel": "E-Autos 2026: Bilger meldet über 800.000 Neuzulassungen",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqblJmczRNMUhZNmZCLWdWcUJ6Y1Jqd3JIVmRwdjNnaEhHQTVEaTk4TTRGamh6bE43ZWNkR1doYVExZC12a2s5aU5RbThrUFRvd25FYU1OUi1Oek84elJudVpFT1ZnVENoTmx0RXh5TQ?oc=5",
    "quelle": "Netz Trends",
@@ -204,12 +364,12 @@
    "kat": "markt"
   },
   {
-   "titel": "Flaggschiffe auf Abschiedstour",
-   "text": "Vom familientauglichen Kompaktvan bis zur repräsentativen Luxuslimousine: 2026 mussten zahlreiche Automodelle ihren Platz im Schauraum verlassen. Dabei hat es auch vergleichsweise unkonventionelle Fahrzeuge erwischt.",
-   "url": "https://www.kfz-betrieb.vogel.de/flaggschiffe-auf-abschiedstour-a-574f1724116b9e4adcb82255bbfee080/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-31T14:09+00:00",
-   "kat": "sonst"
+   "titel": "E-Autos 2026: Bilger meldet mehr als 800.000 Neuzulassungen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqblJmczRNMUhZNmZCLWdWcUJ6Y1Jqd3JIVmRwdjNnaEhHQTVEaTk4TTRGamh6bE43ZWNkR1doYVExZC12a2s5aU5RbThrUFRvd25FYU1OUi1Oek84elJudVpFT1ZnVENoTmx0RXh5TQ?oc=5",
+   "quelle": "Netz Trends",
+   "datum": "2026-12-31T15:10+00:00",
+   "kat": "markt"
   },
   {
    "titel": "Autoland setzt den Fokus auf chinesische Neuwagen",
@@ -234,14 +394,6 @@
    "quelle": "kfz-betrieb",
    "datum": "2026-12-31T13:39+00:00",
    "kat": "hersteller"
-  },
-  {
-   "titel": "„Starke Händler sind im Interesse der Hersteller“",
-   "text": "Die Wirkung der E-Prämie und der Zuwachs chinesischer Marken verändern den Automarkt. Thomas Peckruhn spricht über neue Chancen und Herausforderungen für das Kfz-Gewerbe.",
-   "url": "https://www.kfz-betrieb.vogel.de/starke-haendler-sind-im-interesse-der-hersteller-a-cd2a8a78018b7ad849513c040b710d49/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-31T13:05+00:00",
-   "kat": "werkstatt"
   },
   {
    "titel": "SEO 555",
@@ -348,11 +500,43 @@
    "kat": "markt"
   },
   {
+   "titel": "Warum so viele Deutsche ihr Auto bis zum Ende fahren wollen – es liegt nicht am hohen Neuwagenpreis",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzE5elVFTXFmYTZnV2J6c0ZfcjZGMjJXclk0VGhFWHA0RFRVVVp0b0RrTmQ1MlBFc0ZzQW9weG10WjdhSkhjcDNTX0pFM00tWFpubGl0MXJaYXhDWWdVSXBKalF1YWw4YlI3ZlVWODFDQnR4dkFMYjhBZkg4OTJBdml3UnptSVZ2bVN6b0FQZXJrb3VMZjAxOWQ0TElFS3ZNVzlpbXA3NXY1RFJjMnowX3VVTTRsMEV5MHo5OGlqN29qY08zVmRGTW1QM01WelEtd2JCVA?oc=5",
+   "quelle": "ka-news",
+   "datum": "2026-12-31T05:31+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Mehr als 800.000 E-Autos: Bunderverkehrsminister sieht Zulassungsrekord",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0o3YkxGRUZEUUx5cmVnNC1TcEdjWHNpbnB0bEQxNE5aVEN0RzdGa1IydFJKc21LQVZzZ1hnOWNRY0FvYXIzOVRiRUhhOF9FUnVld1cxSDA1bHM1X2FYRk0wOGxtYWhVZExLbXFlYnhDSVF3aXFxZlFLV1pDUkVwOVQtaDJ1akZoQUF4MVR4M3A2Q2pmYUZUREs0Q0dpaXhuLWc?oc=5",
+   "quelle": "Caschys Blog",
+   "datum": "2026-12-31T05:00+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0NKMmo3MGxpbHZTMEF3bXR5WDExOFRJZ1FfcE9zbk1XTVV6YmdWZ0x5dnJMZm11UTNLT0ViUmN0NHptN1JIYTZvNjFJTnRjNGdkR3duOGhjX2I3ZGRMeW8zZkNET2FLTkYyaVE3ZjZjbW5lV1hrbDlQd09QblBvUXRJZkcyOThtMnZ5cDhya3AwQjM1ZFJqeEIxLVY3MW1mNjNYRHUwaV9IQ3hocWRJTTdocFFCUG5GWmg2WG8yMGVoVDhIVE5J?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-31T02:39+00:00",
+   "kat": "markt"
+  },
+  {
    "titel": "Mehr als 800.000 neue Elektroautos 2026 zugelassen",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGVYT2RUVldfaGRYdGg5bVpQYmhDandTTGloT2xFWFo2SFhPdmlaWXJ2bjdUYXhlc1JsS0dla1doZnQwLU5OQ1g5OFd6Y2tZSWUyMjVqaFZzRjlXUUlBZkJ5NTV4WG5kOERXM05QeFI4ZVQ1cWlQR0ZELUxLdVVxTDVvS0prZUZHQ3lBSnBMNmVBUkdWQkoyaVdHQzZjTk9yVFg3WWlqdE1YeUREZk9lQTZjN1FQWE1PakNZQWpkUk0?oc=5",
    "quelle": "Spiegel",
    "datum": "2026-12-31T02:39+00:00",
+   "kat": "markt"
+  },
+  {
+   "titel": "News, Vermischtes: Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen - tixio",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFhGaHRpRVlibGF4U0VoaEtkRHZmbXg2MzEyam1ud0RjRUpkWGU4WG9TSnNUd2JPY3ROdUFlbVhaVlMxZXdaTmZ0LVZXSTZBQjBuWi04RmpYMzZHLThJbXVSTm12czNUTzhGdkZKS2FENFVMR2ozRWljdVprS2VUN1ExWEY0YW1HMEp2WjZ3Tk1EaTFISWVsMkJraVFkOUE?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "datum": "2026-12-31T00:38+00:00",
    "kat": "markt"
   },
   {
@@ -500,14 +684,6 @@
    "kat": "markt"
   },
   {
-   "titel": "Hofmann Automobile – Wandel mit Strategie",
-   "text": "Neue Zentrale, KI-Pilotprojekte: Hofmann Automobile treibt den Wandel voran; trotz schwacher Renditen, Rabattschlachten und der Verschiebung des BMW-Agentursystems auf 2028.",
-   "url": "https://www.kfz-betrieb.vogel.de/hofmann-automobile-wandel-mit-strategie-a-9286296bd754820d0606d3d80f7f5525/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-30T06:00+00:00",
-   "kat": "hersteller"
-  },
-  {
    "titel": "Hülpert-Gruppe – Neu ausgerichtet",
    "text": "Hülpert nennt es eine „massive Investition in die Zukunft“ – es ist aber auch der sichtbare Abschluss einer langjährigen Umstrukturierung: Die Dortmunder steuern ihr Unternehmen bald aus einer neuen Zentrale.",
    "url": "https://www.kfz-betrieb.vogel.de/huelpert-gruppe-neu-ausgerichtet-a-5726617cd99ac4c0fbce571701c0e59a/",
@@ -516,19 +692,19 @@
    "kat": "politik"
   },
   {
+   "titel": "Hofmann Automobile – Wandel mit Strategie",
+   "text": "Neue Zentrale, KI-Pilotprojekte: Hofmann Automobile treibt den Wandel voran; trotz schwacher Renditen, Rabattschlachten und der Verschiebung des BMW-Agentursystems auf 2028.",
+   "url": "https://www.kfz-betrieb.vogel.de/hofmann-automobile-wandel-mit-strategie-a-9286296bd754820d0606d3d80f7f5525/",
+   "quelle": "kfz-betrieb",
+   "datum": "2026-12-30T06:00+00:00",
+   "kat": "hersteller"
+  },
+  {
    "titel": "Sechs Dinge, die 2027 beim Laden wichtig werden",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzNBdUVPU3Jfb3pQa2I3RHBkNUtsT3VOSVp5a2lZdmQ5OHZabTM4ZTNuNkI4a2kyODRabEV3aXIzNTJtWmRCSnp4TmFTdUZyMW1WOUt6UURvY3ZsNWdtQ1F0LU9xYVAyNVhVeEN3Z1FhSHZNV1ZVamtIajNPLU1nWGpMcEwtQkdRMG1wRDJR?oc=5",
    "quelle": "Elektroauto-News",
    "datum": "2026-12-30T05:13+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Warum so viele Deutsche ihr Auto bis zum Ende fahren wollen – es liegt nicht am hohen Neuwagenpreis",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcGhva3Nwb3hkVGtFbEN0VTFXRVM5MDFOcTFTbF9nVTZUS1lFQkhNM1piZGgzTVo5ZFByalZpVnpFaTFiLXZzVGE0eU5wN1Z5eG5vUVYzMVBpUEpBZG5DTkY2QUJ4dXl5aFE3OTVEMzlvYl9jUmNLdFV5NENsdjFrWDN0ajZHV1ZCTUtmcGI1SldRa1VjN0VSM3JpQllNcXpFTkxWX1VEQ2htWllhdE53UW9EdDFtd21SbzBReUxPVEE5eXZYV0p4Yi1WTTdVMUhPa0Vj?oc=5",
-   "quelle": "ka-news",
-   "datum": "2026-12-30T04:18+00:00",
    "kat": "markt"
   },
   {
@@ -578,14 +754,6 @@
    "quelle": "SWR",
    "datum": "2026-12-29T23:00+00:00",
    "kat": "ausbildung"
-  },
-  {
-   "titel": "Zehn Dinge, die uns am DS-8 aufgefallen sind",
-   "text": "Elektrisches Reisen à la française. Das soll das im vergangenen Jahr neu aufgelegte Marken-Flaggschiff bieten. Wir haben Licht und Schatten erfahren.",
-   "url": "https://www.kfz-betrieb.vogel.de/zehn-dinge-die-uns-am-ds-8-aufgefallen-sind-a-ce3934f1292361aa177fb835df0989a1/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-29T17:34+00:00",
-   "kat": "sonst"
   },
   {
    "titel": "Citroën Saxo Electric feiert seinen 30. Geburtstag",
@@ -676,6 +844,14 @@
    "kat": "politik"
   },
   {
+   "titel": "Bund beendet Förderung für E-Lastenräder vorzeitig",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM21BVVNpbVEtUWxEd296cE9reFJtTldwb2tseUxoejEtV0luUlgwYWVYNjg5THBvdlJ2eDExVDJJSnBtYUg3SVd6ckRZY1ItdlJYRFJJZTFBSkF1dWdOZGRZaVB4VFlSNnMweHBKNXc4VVhtdmN3eHhKTlpvaXVMUnZsVVVicG1QbDFnN3cxWnU3WHFoei1MYjFfMUM0SVpQRVE?oc=5",
+   "quelle": "Deutsches Handwerksblatt",
+   "datum": "2026-12-29T10:13+00:00",
+   "kat": "politik"
+  },
+  {
    "titel": "85’000 verlorene Stellen in einem Jahr: Europas Autobauer hängen sich selbst ab",
    "text": "",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEtTeFJERGpsRVBfMzFhTGFaS1A5cV9yTndlRVZZbncxU3E2NlhreDY0WmRoRnU3aXoxekRkYkFCcEVGbHRWc2duNlhoTnplSk5NX2gyNDg4NUxOMHpZcVBJb3B1RjBianBXRFhMa2JJUkhsZk1wUENBY0duQ3FweUhDWTVqUjBFb0JZ?oc=5",
@@ -706,14 +882,6 @@
    "quelle": "electrive",
    "datum": "2026-12-29T08:30+00:00",
    "kat": "hersteller"
-  },
-  {
-   "titel": "Bundesrat beschließt Neuregelungen für Auto und Verkehr",
-   "text": "Kurz vor Jahresschluss hat der Bundesrat noch einige wichtige politische Weichenstellungen gebilligt. Sie haben für die Kfz-Branche ab Anfang 2027 direkt oder indirekt Relevanz: Sonderrechte für E-Autos, den Spritpreisdeckel und die 12-Uhr-Regelung sowie die …",
-   "url": "https://www.kfz-betrieb.vogel.de/bundesrat-beschliesst-neuregelungen-fuer-auto-und-verkehr-a-0810c781a9ac67796eebb5869c60c321/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-29T07:56+00:00",
-   "kat": "politik"
   },
   {
    "titel": "Mercedes erwartet in Kürze neues EU-Auto-Regelpaket",
@@ -1074,174 +1242,6 @@
    "quelle": "T-Online",
    "datum": "2026-12-27T08:00+00:00",
    "kat": "politik"
-  },
-  {
-   "titel": "BMW-Rückruf wegen Brandgefahr: Fehlende Ersatzteile gefährden Reparaturfrist",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanF5VG1ud2xLSUJEVlIwMHJtQlNOREdaNGZJR3B1YU4ydGplZ0hQVm94Z2ZXR251V1E5X3JISnBmdFdBdVBBbUxvNEpCZTZRSEFCOHJYQ3BCc3I3bk9yUW1maHRGR3dHREJhS3l1Q0JFYkFZMUlJVVhpWGIxd2dmb0luMjJ6OVY0SWZNMDBRSUV5Zw?oc=5",
-   "quelle": "Tuningblog",
-   "datum": "2026-12-27T07:54+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Zwei der besten Azubis kommen von Everllence: Was macht das Ausbildungszentrum besonders?",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSlVMRjhUQkdUOWIxMEFWWldNZ3VFWmRLeVcxbGt2Zkg2ZjdEMHMya1JzVUJpblI4MnNQZ3RLMXZNM0wtdlAxU3E4em90NmdnLXJhWTJvVVlKY0prU2xMMWoyNzZXdGVQcUNDMlk3TXRaM0dMT3hnSGJGbGhDNXBFMXpITWlzdVItbzBQcmtEVVNXRHhUV05WcWVSVXZ4d1p2UlhHUXlVLTZ5TEx4blQzeGZqeFFRdkxmYmY2TUt5S1FDV3BGUkhNLVlR?oc=5",
-   "quelle": "Augsburger Allgemeine",
-   "datum": "2026-12-27T06:08+00:00",
-   "kat": "ausbildung"
-  },
-  {
-   "titel": "Gottfried Schultz – Auf Kurs",
-   "text": "Gottfried Schultz sieht sich auch 2026 erneut auf Kurs – obwohl die unruhige Welt- und Wirtschaftslage an der Gruppe mit Sitz in Düsseldorf nicht spurlos vorübergegangen ist.",
-   "url": "https://www.kfz-betrieb.vogel.de/gottfried-schultz-auf-kurs-a-7be171073b546d47fa90f97cad774e9a/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-27T06:00+00:00",
-   "kat": "sonst"
-  },
-  {
-   "titel": "China: Gewinne der Autoindustrie sinken um 28,5 Prozent",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODI2MVhGXzRtbjBsdWlpbWJHeDVBSjNsRlpHVFMxbVVVbHV3d2FZd3loTXpZc21ELTUza19TQUQ4Z3FSZ3hjbUNYYjEzcVlPWG5OU1VtbGN6M3lwbktFUGhDSkl4LXRZVlI0a2JGMXNuLWRwSDdmREtXTHpQU3FpWUVlR2xibXd3T3hXaG9uQ2J0SVJ5X2I1RWdob0lIZWR3bVhN?oc=5",
-   "quelle": "AD HOC NEWS",
-   "datum": "2026-12-27T04:22+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjVsNXN2d1pyZVFxRXMyUlExX1BZUUpfakZCaF9OQnYwaUZhZFJQdEhKbEN0YmRxX1dRdXhTVmV4MHJ6YWNRR1pFMUFoR3hPakZ2X2hETGxjUDVMcnBMYUpHdS1yUnpCclNSMWFjRE5DNnc0ZDdrWXBGajhUb01obTNVeVRrZjRUbUZXUDVkaVM3ZmU1ZFlMMG9CTk5MWlE?oc=5",
-   "quelle": "Der Patriot",
-   "datum": "2026-12-27T04:22+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Gewinne der chinesischen Autobauer brechen ein",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONVVya0p1QTRTNDhOcVhzZTBManBHUWMzanREaDA1aGcyWTFoUThtVHE5VVVmT0p4RW4tTUpSV3Z1LWxFRVJHLWJUbnhFdlNZVzVPY01EbmdxQ0Y4RmVQaWlTd1RHUDBlOEdDQWR2ZlRSY1BuUC1MOGpWY0poMFF0WXdUT2lmUzJQNmc0eUZ2dFlIQnBYSnl2YQ?oc=5",
-   "quelle": "Börsen-Zeitung",
-   "datum": "2026-12-27T01:45+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Autoindustrie: Operative Gewinne brechen um 33,1 Prozent ein",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUFvLV9zZklaUkFrcnZjeGM3djNuR0g0aFF2NHRQbDVGWUJFbHloQWlXY3JnQUUwWUVlOTEwblo5dVNENWNrR05EcW04QjZuZk5YMDJiZUhiZ1lkQThKcHlRQWRBUGhrT1NScjNpeXo4eUZQT0lJVEZMQU53TXdXU2gyU2VXWElPVVFpUzZxV2dWNlZXdkhSVENkR25YRkRWZVo2WXZfVlhjZw?oc=5",
-   "quelle": "AD HOC NEWS",
-   "datum": "2026-12-26T21:42+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Pickerl 2027 in Österreich: Wer später in die Werkstatt darf und was gilt",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkNjZnNMOGV4V0wwVGxfcWhGdWhrdy1TUGFwaGlsaUhtYjJXMDFGQXh5cFJwM1dxUU9NUVk1RUE4cEpxU3ZMQzBuczBmRU5OczhlcnNlRlJnR3YxWERPUTN6RjAyTXVBd185VVZLXzFmWGZ0VTJqWkdmZC1mMzFfQ3pBZFp3RDVpMVY4OEw0SDdSc1NsZ08wZGZqM3dWZnZGTGVuSWU2dzFjb2stcmVKZnpPQWYwQ0dwT3RnUWRR?oc=5",
-   "quelle": "5 Minuten",
-   "datum": "2026-12-26T15:59+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "DAX-Gewinne: Ohne Autobauer 14 statt 2 Prozent plus",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHJDTld5LW5udDNOZXVkOGFQVkFQcTRrbHA1d1VDS052a1JlM01rc2w3UDZ2SExQQ1BvQ21fMGhfejlMRWtOa1lCaGxQdGxLVEpDVlVjWUVfYy1MYWp6Q0c2RDZscmNsQnFpRDNqa18zTWpHWno2SjFJd1pvV2ttemM1RUp3akNwN1J6bW94ajY?oc=5",
-   "quelle": "AktienCheck.de",
-   "datum": "2026-12-26T13:37+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Droht noch mehr Autowerken die Schließung? Experte ordnet ein",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGRlS190Y1FiNFBjQXRXN2hzWEY4cUlRRWtWdTlINXZ6RGozSXB1dHV6cDh0dmoyVno3b1EzZEcwY2o0T1dwLXk5SlNOYmd1emc3VThDY0p5THNxVC05YmFvdDkyUmk0SXpSaHlmOEZfdzRtaks1YXQwZzdUTVdnRE9SaFpwN2RXaTJYYzFiZ3UxWlBqODVxS0xJdXMwOExEWnlpQjRJbFRQS1V3OTBoMUV0aG1rZ0NhdlE?oc=5",
-   "quelle": "Capital.de",
-   "datum": "2026-12-26T13:10+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "ZdK fordert von der Bundesregierung mehr Einsatz für Menschen in Gaza",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNME5selpBN1RGbGJNZkJJNjdhQjZvSm1Mbm9VZGQ2YngxbV9Ca3dlRnVzOTBGR3g2YlRaZUpiTDhyWFdzeXBSbTJyU25Td1prSi1IU09vekFSeG9hWk45UWpiRFl2QWJNWFJXaENjY2lvc1kwNzdKMS05LVI5Qm5fRFpmZ3BodDVtYU5tM0VNM2dQOGwyMzJQeWpzWVZoX3hE?oc=5",
-   "quelle": "domradio.de",
-   "datum": "2026-12-26T10:20+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "VW, Xpeng und Rivian: Warum VW dieselbe Software 2x kauft",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMTktMc1hTbUp0dnBxLUJWREpFQVZ4VEs0VF80NmxDdVRiUW00TFlCQ1VNN0dEdzhZZmVTaEozM29xOFBsaW15OUkyaFdvcVRtWXRtcndRWkF0dkVzUWhHTzBPVXJIbzlUX2RuUw?oc=5",
-   "quelle": "Der Autopreneur",
-   "datum": "2026-12-26T09:36+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Hanoi erweitert die Möglichkeiten zur Arbeitsaufnahme und Berufsausbildung für demobilisierte Soldaten.",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTV6dlpQeWtwVm5yU2VadktINjhHVzRVZHF1V0hzM0E4Y0NpOVJSb3J5N2s5cElZekFYR0k0bDFsemR6eU9hMVUteElqVWp3UVdLSzFSS0ZxbV9TX1F5ZzRLcDB6ZDl3Si1KUmxjOFBSTnV2T3ZzTHhSb0JQRzE5Uk9PSlktbUNUbGxDQWdB?oc=5",
-   "quelle": "Vietnam.vn",
-   "datum": "2026-12-26T09:22+00:00",
-   "kat": "ausbildung"
-  },
-  {
-   "titel": "Warum E-Lkw-Depots oft nicht die maximale Ladeleistung benötigen",
-   "text": "„Das Laden wird nicht nur zu einer technischen Aufgabe, sondern gleich Teil der gesamten Tourenplanung, des Energiemanagements und auch des täglichen Flottenbetriebs\", sagt Olcaytug Soydan. In seinem Vortrag bei electrive LIVE bringt der Experte von Vector …",
-   "url": "https://www.electrive.net/2026/12/26/betrieb-von-e-lkw-depots/",
-   "quelle": "electrive",
-   "datum": "2026-12-26T09:00+00:00",
-   "kat": "markt"
-  },
-  {
-   "titel": "Kosten für Pkw-Reparaturen: Warum Preisvergleiche sich lohnen – aber so schwer sind",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1dLdGh2RjFVbjVpM182WV9wYmdiakR0SlB2UFFCUG03RTJscjZjYWk0eVA2VTlMazVSMFVISTA0cHpTZ2lBUlh3LVN2WnlIX3d2LW5UOTQ3UHRuTTl0QnlVQnQ1bHl3V3FBTUppa1psa2IyanhaTF9BWG4tTDA3bG45emFyUk1SSnhJZXZmME91WjBBbmVSbVZLcWtMR0F0NHNhZXdDaVd0Zw?oc=5",
-   "quelle": "Badische Neueste Nachrichten",
-   "datum": "2026-12-26T08:11+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Verbrenner vor dem Aus: Deutschlands Nachbar hängt uns ab",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGJzcmQzQzBCV0ZwNHdhM1k3VXY2b0wweUQydDdGM3Jna2RMQVFWYWVncWY5TFM0czQwcFMxRW1sZ3dmTjJRbl9hVGE5a3gycW5scmVpXzJlU29INnR1MmhTdFJTYVotQThiektpUHliaE5KdEozZW92LUhQQzFGOU9YSWNJa3VCQlpLYWdkRTd1THlNV1ppVUpaRUU4LXJxVTJUUkhqYWlQM3l1?oc=5",
-   "quelle": "Karlsruhe Insider᠋",
-   "datum": "2026-12-26T07:50+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Glinicke – Investition in alle Felder",
-   "text": "Wachstum funktioniert nicht allein durch Zukauf. Zuletzt hat die Glinicke-Gruppe in bestehende Geschäftsbereiche investiert – von neuen Porsche-Standorten über den Teilehandel bis hin zur Kundenbindung im Schauraum.",
-   "url": "https://www.kfz-betrieb.vogel.de/glinicke-investition-in-alle-felder-a-13bbb7133510e6bd59f43d5b2a822c76/",
-   "quelle": "kfz-betrieb",
-   "datum": "2026-12-26T06:00+00:00",
-   "kat": "werkstatt"
-  },
-  {
-   "titel": "Mercedes-Chef Ola Källenius über Konkurrenz aus China: \"Wir müssen uns anpassen.\"",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaHhqT0VadU52dWYzdy02bmFDc2xNM0tzUUJUd1BxSWJhMFlWSHpkNFBVZTFiZHYyUVFiWXozaEF1VGF0YXVaUUVWZldlYUd4Nnd6TTU2Y1FuZFM4cmxNWmxGNXNVbmdQTWo3UWZjR3g0OWdseWYwa3d5cDRVYzI5WFJSZjQyenB3Y0tMSkdVbkt2Q3NFVEV2WFZxNnhXM3NrOWdTaDBtRkFzX053RDh3NjlMdkc0Q092RFRNdWd3amFEOGl2S2ZDWERnTW9SeG41?oc=5",
-   "quelle": "Business Insider Deutschland",
-   "datum": "2026-12-26T06:00+00:00",
-   "kat": "hersteller"
-  },
-  {
-   "titel": "Gaza: ZdK verurteilt Bundesregierung",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFVMcml2TTFkLWQ2N3lVb1VZaEszOFE5VTlPVlU0RV8zbFJHMmphbUlSZnZNUFdhSEwySVB5VjlaYW1JZ3VRTFFKRllLMklGNVJVS2hBSGctWG1HRy1vZE4xTXpMUHgxTjVtZkxuc3p0TXJ2YnlWZEF6ai1LM0poTGIxUi1FVDN0ZzFvYzRDV0YxbTB0bXNGX3dva21SQQ?oc=5",
-   "quelle": "WEB.DE",
-   "datum": "2026-12-26T04:55+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "News, Politik: ZdK-Präsidentin fordert freien Zugang für Hilfsgüter nach Gaza - tixio",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BJOW5zNy1rck9jdzZsVnU1R0JPcTRzMXVPM194aHNVWnJKQndZRUY4QW0xZWZyRmhXbjRmbTZIQ3ZtQWR6LXVJNXg3T2xvZUp3OEI5cWpkMGZ6UnV0WGN4UkdmNXZwRGlSNm5RcnFqV1BSazVjaGtWZ1lVUmJIdHdCdEM0ajRuaUFpbTR2ZzFibjlOLVlzU1FPbGZ4Tm5a?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "datum": "2026-12-25T17:10+00:00",
-   "kat": "politik"
-  },
-  {
-   "titel": "Mercedes-Benz Aktie: Umsatz sinkt in neun Monaten um 4 Prozent",
-   "text": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUM1Wng0TVNjNXVtano3MHlseGFNWko3VTFrclQ2NnllaDFHNmNPa0pCT3hmUDk5UlBiVzVNaDJrbkkzWDh3QmpaaW82RkFURkg1U0ZXYkR6WkZISnVhblZqcFRNeGJ2anh4WUV6SmthQzYyb0V0VDBCN1BqQlFhenBwTlptTS1pRnJYTENxMEUxM1d6NkRCdA?oc=5",
-   "quelle": "Goldesel.de",
-   "datum": "2026-12-25T16:03+00:00",
-   "kat": "hersteller"
   }
  ]
 }
